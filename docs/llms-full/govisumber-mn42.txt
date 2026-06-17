@@ -1,0 +1,24 @@
+# Govisumber — Mongolia Administrative Divisions
+
+> 3 soums
+> Code: MN42
+> Coordinates: 46.457, 108.581
+> Last updated: 2026-06-17. License: CC-BY-4.0.
+
+## Soums
+
+### Баянтал (Bayantal)
+
+Code: MN4204, Coordinates: 46.665, 108.318
+
+
+### Шивээговь (Shiveegovi)
+
+Code: MN4207, Coordinates: 46.086, 108.576
+
+
+### Сүмбэр (Su&#39;mber)
+
+Code: MN4201, Coordinates: 46.504, 108.685
+
+

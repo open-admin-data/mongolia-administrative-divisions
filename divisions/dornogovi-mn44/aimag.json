@@ -1,0 +1,33 @@
+{
+  "id": "MN44",
+  "level": 1,
+  "level_name": {
+    "local": "Аймаг",
+    "en": "Aimag"
+  },
+  "name": {
+    "local": "Дорноговь",
+    "en": "Dornogovi",
+    "slug": "dornogovi-mn44"
+  },
+  "code": {
+    "id": "MN44",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "soum": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.52",
+    "lon": "109.611"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mn/aimags/dornogovi-mn44/",
+    "api": "https://openadmindata.org/api/mn/"
+  }
+}

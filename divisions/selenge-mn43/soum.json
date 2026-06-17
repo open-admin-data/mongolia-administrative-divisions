@@ -1,0 +1,767 @@
+[
+  {
+    "id": "MN4304",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Алтанбулаг",
+      "en": "Altanbulag",
+      "slug": "altanbulag-mn4304"
+    },
+    "code": {
+      "id": "MN4304",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN43",
+      "level": 1,
+      "name": {
+        "local": "Сэлэнгэ",
+        "en": "Selenge",
+        "slug": "selenge-mn43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN43",
+        "level": 1,
+        "name": {
+          "local": "Сэлэнгэ",
+          "en": "Selenge",
+          "slug": "selenge-mn43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.071",
+      "lon": "106.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4307",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баруунбүрэн",
+      "en": "Baruunbu'ren",
+      "slug": "baruunburen-mn4307"
+    },
+    "code": {
+      "id": "MN4307",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN43",
+      "level": 1,
+      "name": {
+        "local": "Сэлэнгэ",
+        "en": "Selenge",
+        "slug": "selenge-mn43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN43",
+        "level": 1,
+        "name": {
+          "local": "Сэлэнгэ",
+          "en": "Selenge",
+          "slug": "selenge-mn43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.279",
+      "lon": "104.861"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4310",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баянгол",
+      "en": "Bayangol",
+      "slug": "bayangol-mn4310"
+    },
+    "code": {
+      "id": "MN4310",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN43",
+      "level": 1,
+      "name": {
+        "local": "Сэлэнгэ",
+        "en": "Selenge",
+        "slug": "selenge-mn43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN43",
+        "level": 1,
+        "name": {
+          "local": "Сэлэнгэ",
+          "en": "Selenge",
+          "slug": "selenge-mn43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.942",
+      "lon": "106.16"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4346",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Цагааннуур",
+      "en": "Cagaannuur",
+      "slug": "cagaannuur-mn4346"
+    },
+    "code": {
+      "id": "MN4346",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN43",
+      "level": 1,
+      "name": {
+        "local": "Сэлэнгэ",
+        "en": "Selenge",
+        "slug": "selenge-mn43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN43",
+        "level": 1,
+        "name": {
+          "local": "Сэлэнгэ",
+          "en": "Selenge",
+          "slug": "selenge-mn43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.985",
+      "lon": "105.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4316",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Жавхлант",
+      "en": "Javxlant",
+      "slug": "javxlant-mn4316"
+    },
+    "code": {
+      "id": "MN4316",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN43",
+      "level": 1,
+      "name": {
+        "local": "Сэлэнгэ",
+        "en": "Selenge",
+        "slug": "selenge-mn43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN43",
+        "level": 1,
+        "name": {
+          "local": "Сэлэнгэ",
+          "en": "Selenge",
+          "slug": "selenge-mn43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.737",
+      "lon": "106.355"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4322",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Мандал",
+      "en": "Mandal",
+      "slug": "mandal-mn4322"
+    },
+    "code": {
+      "id": "MN4322",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN43",
+      "level": 1,
+      "name": {
+        "local": "Сэлэнгэ",
+        "en": "Selenge",
+        "slug": "selenge-mn43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN43",
+        "level": 1,
+        "name": {
+          "local": "Сэлэнгэ",
+          "en": "Selenge",
+          "slug": "selenge-mn43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.868",
+      "lon": "107.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4325",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Орхон",
+      "en": "Orxon",
+      "slug": "orxon-mn4325"
+    },
+    "code": {
+      "id": "MN4325",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN43",
+      "level": 1,
+      "name": {
+        "local": "Сэлэнгэ",
+        "en": "Selenge",
+        "slug": "selenge-mn43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN43",
+        "level": 1,
+        "name": {
+          "local": "Сэлэнгэ",
+          "en": "Selenge",
+          "slug": "selenge-mn43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.05",
+      "lon": "105.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4328",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Орхонтуул",
+      "en": "Orxontuul",
+      "slug": "orxontuul-mn4328"
+    },
+    "code": {
+      "id": "MN4328",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN43",
+      "level": 1,
+      "name": {
+        "local": "Сэлэнгэ",
+        "en": "Selenge",
+        "slug": "selenge-mn43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN43",
+        "level": 1,
+        "name": {
+          "local": "Сэлэнгэ",
+          "en": "Selenge",
+          "slug": "selenge-mn43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.826",
+      "lon": "105.038"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4331",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Сайхан",
+      "en": "Saixan",
+      "slug": "saixan-mn4331"
+    },
+    "code": {
+      "id": "MN4331",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN43",
+      "level": 1,
+      "name": {
+        "local": "Сэлэнгэ",
+        "en": "Selenge",
+        "slug": "selenge-mn43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN43",
+        "level": 1,
+        "name": {
+          "local": "Сэлэнгэ",
+          "en": "Selenge",
+          "slug": "selenge-mn43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.34",
+      "lon": "105.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4334",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Сант",
+      "en": "Sant",
+      "slug": "sant-mn4334"
+    },
+    "code": {
+      "id": "MN4334",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN43",
+      "level": 1,
+      "name": {
+        "local": "Сэлэнгэ",
+        "en": "Selenge",
+        "slug": "selenge-mn43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN43",
+        "level": 1,
+        "name": {
+          "local": "Сэлэнгэ",
+          "en": "Selenge",
+          "slug": "selenge-mn43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.376",
+      "lon": "105.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4349",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Шаамар",
+      "en": "Shaamar",
+      "slug": "shaamar-mn4349"
+    },
+    "code": {
+      "id": "MN4349",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN43",
+      "level": 1,
+      "name": {
+        "local": "Сэлэнгэ",
+        "en": "Selenge",
+        "slug": "selenge-mn43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN43",
+        "level": 1,
+        "name": {
+          "local": "Сэлэнгэ",
+          "en": "Selenge",
+          "slug": "selenge-mn43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.038",
+      "lon": "106.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4301",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Сүхбаатар",
+      "en": "Su'xbaatar",
+      "slug": "suxbaatar-mn4301"
+    },
+    "code": {
+      "id": "MN4301",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN43",
+      "level": 1,
+      "name": {
+        "local": "Сэлэнгэ",
+        "en": "Selenge",
+        "slug": "selenge-mn43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN43",
+        "level": 1,
+        "name": {
+          "local": "Сэлэнгэ",
+          "en": "Selenge",
+          "slug": "selenge-mn43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.218",
+      "lon": "106.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4337",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Түшиг",
+      "en": "Tu'shig",
+      "slug": "tushig-mn4337"
+    },
+    "code": {
+      "id": "MN4337",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN43",
+      "level": 1,
+      "name": {
+        "local": "Сэлэнгэ",
+        "en": "Selenge",
+        "slug": "selenge-mn43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN43",
+        "level": 1,
+        "name": {
+          "local": "Сэлэнгэ",
+          "en": "Selenge",
+          "slug": "selenge-mn43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.243",
+      "lon": "104.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4340",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Хүдэр",
+      "en": "Xu'der",
+      "slug": "xuder-mn4340"
+    },
+    "code": {
+      "id": "MN4340",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN43",
+      "level": 1,
+      "name": {
+        "local": "Сэлэнгэ",
+        "en": "Selenge",
+        "slug": "selenge-mn43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN43",
+        "level": 1,
+        "name": {
+          "local": "Сэлэнгэ",
+          "en": "Selenge",
+          "slug": "selenge-mn43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.738",
+      "lon": "107.571"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4343",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Хушаат",
+      "en": "Xushaat",
+      "slug": "xushaat-mn4343"
+    },
+    "code": {
+      "id": "MN4343",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN43",
+      "level": 1,
+      "name": {
+        "local": "Сэлэнгэ",
+        "en": "Selenge",
+        "slug": "selenge-mn43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN43",
+        "level": 1,
+        "name": {
+          "local": "Сэлэнгэ",
+          "en": "Selenge",
+          "slug": "selenge-mn43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.72",
+      "lon": "105.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4313",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Ерөө",
+      "en": "Yero'o",
+      "slug": "yeroo-mn4313"
+    },
+    "code": {
+      "id": "MN4313",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN43",
+      "level": 1,
+      "name": {
+        "local": "Сэлэнгэ",
+        "en": "Selenge",
+        "slug": "selenge-mn43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN43",
+        "level": 1,
+        "name": {
+          "local": "Сэлэнгэ",
+          "en": "Selenge",
+          "slug": "selenge-mn43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.497",
+      "lon": "107.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4319",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Зүүнбүрэн",
+      "en": "Zu'unburen",
+      "slug": "zuunburen-mn4319"
+    },
+    "code": {
+      "id": "MN4319",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN43",
+      "level": 1,
+      "name": {
+        "local": "Сэлэнгэ",
+        "en": "Selenge",
+        "slug": "selenge-mn43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN43",
+        "level": 1,
+        "name": {
+          "local": "Сэлэнгэ",
+          "en": "Selenge",
+          "slug": "selenge-mn43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.972",
+      "lon": "105.862"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

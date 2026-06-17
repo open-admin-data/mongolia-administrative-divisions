@@ -1,0 +1,74 @@
+# Bayan-Olgii — Mongolia Administrative Divisions
+
+> 13 soums
+> Code: MN83
+> Coordinates: 48.276, 89.68
+> Last updated: 2026-06-17. License: CC-BY-4.0.
+
+## Soums
+
+### Алтай (Altai)
+
+Code: MN8304, Coordinates: 48.199, 89.623
+
+
+### Алтанцөгц (Altanco&#39;gc)
+
+Code: MN8307, Coordinates: 48.977, 90.441
+
+
+### Баяннуур (Bayannuur)
+
+Code: MN8310, Coordinates: 48.955, 90.926
+
+
+### Бугат (Bugat)
+
+Code: MN8313, Coordinates: 49.007, 90.078
+
+
+### Булган (Bulgan)
+
+Code: MN8316, Coordinates: 47.037, 91.074
+
+
+### Буянт (Buyant)
+
+Code: MN8319, Coordinates: 48.589, 89.618
+
+
+### Цэнгэл (Cengel)
+
+Code: MN8340, Coordinates: 48.774, 88.508
+
+
+### Дэлүүн (Delu&#39;un)
+
+Code: MN8322, Coordinates: 47.744, 90.592
+
+
+### Ногооннуур (Nogoonnuur)
+
+Code: MN8325, Coordinates: 49.534, 89.843
+
+
+### Өлгий (O&#39;lgii)
+
+Code: MN8301, Coordinates: 48.982, 89.965
+
+
+### Сагсай (Sagsai)
+
+Code: MN8328, Coordinates: 48.517, 89.133
+
+
+### Толбо (Tolbo)
+
+Code: MN8331, Coordinates: 48.374, 90.399
+
+
+### Улаанхус (Ulaanxus)
+
+Code: MN8334, Coordinates: 48.89, 89.434
+
+

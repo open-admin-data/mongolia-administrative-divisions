@@ -1,0 +1,33 @@
+{
+  "id": "MN63",
+  "level": 1,
+  "level_name": {
+    "local": "Аймаг",
+    "en": "Aimag"
+  },
+  "name": {
+    "local": "Булган",
+    "en": "Bulgan",
+    "slug": "bulgan-mn63"
+  },
+  "code": {
+    "id": "MN63",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "soum": 16
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.836",
+    "lon": "103.39"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mn/aimags/bulgan-mn63/",
+    "api": "https://openadmindata.org/api/mn/"
+  }
+}

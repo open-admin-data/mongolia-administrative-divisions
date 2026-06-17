@@ -1,0 +1,45 @@
+{
+  "id": "MN6761",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Чандмань-Өндөр",
+    "en": "Chandmani-O'ndor",
+    "slug": "chandmani-ondor-mn6761"
+  },
+  "code": {
+    "id": "MN6761",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN67",
+    "level": 1,
+    "name": {
+      "local": "Хөвсгөл",
+      "en": "Khovsgol",
+      "slug": "khovsgol-mn67"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.505",
+    "lon": "100.8"
+  },
+  "metadata": {},
+  "source": {}
+}

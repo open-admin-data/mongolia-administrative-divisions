@@ -1,0 +1,677 @@
+[
+  {
+    "id": "MN4607",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баян-Овоо",
+      "en": "Bayan-Ovoo",
+      "slug": "bayan-ovoo-mn4607"
+    },
+    "code": {
+      "id": "MN4607",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN46",
+      "level": 1,
+      "name": {
+        "local": "Өмнөговь",
+        "en": "Omnogovi",
+        "slug": "omnogovi-mn46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN46",
+        "level": 1,
+        "name": {
+          "local": "Өмнөговь",
+          "en": "Omnogovi",
+          "slug": "omnogovi-mn46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.726",
+      "lon": "106.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4604",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баяндалай",
+      "en": "Bayandalai",
+      "slug": "bayandalai-mn4604"
+    },
+    "code": {
+      "id": "MN4604",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN46",
+      "level": 1,
+      "name": {
+        "local": "Өмнөговь",
+        "en": "Omnogovi",
+        "slug": "omnogovi-mn46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN46",
+        "level": 1,
+        "name": {
+          "local": "Өмнөговь",
+          "en": "Omnogovi",
+          "slug": "omnogovi-mn46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.928",
+      "lon": "103.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4610",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Булган",
+      "en": "Bulgan",
+      "slug": "bulgan-mn4610"
+    },
+    "code": {
+      "id": "MN4610",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN46",
+      "level": 1,
+      "name": {
+        "local": "Өмнөговь",
+        "en": "Omnogovi",
+        "slug": "omnogovi-mn46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN46",
+        "level": 1,
+        "name": {
+          "local": "Өмнөговь",
+          "en": "Omnogovi",
+          "slug": "omnogovi-mn46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.301",
+      "lon": "103.391"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4643",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Цогтцэций",
+      "en": "Cogt-Cecii",
+      "slug": "cogt-cecii-mn4643"
+    },
+    "code": {
+      "id": "MN4643",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN46",
+      "level": 1,
+      "name": {
+        "local": "Өмнөговь",
+        "en": "Omnogovi",
+        "slug": "omnogovi-mn46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN46",
+        "level": 1,
+        "name": {
+          "local": "Өмнөговь",
+          "en": "Omnogovi",
+          "slug": "omnogovi-mn46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.805",
+      "lon": "105.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4640",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Цогт-Овоо",
+      "en": "Cogt-Ovoo",
+      "slug": "cogt-ovoo-mn4640"
+    },
+    "code": {
+      "id": "MN4640",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN46",
+      "level": 1,
+      "name": {
+        "local": "Өмнөговь",
+        "en": "Omnogovi",
+        "slug": "omnogovi-mn46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN46",
+        "level": 1,
+        "name": {
+          "local": "Өмнөговь",
+          "en": "Omnogovi",
+          "slug": "omnogovi-mn46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.334",
+      "lon": "105.122"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4601",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Даланзадгад",
+      "en": "Dalanzadgad",
+      "slug": "dalanzadgad-mn4601"
+    },
+    "code": {
+      "id": "MN4601",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN46",
+      "level": 1,
+      "name": {
+        "local": "Өмнөговь",
+        "en": "Omnogovi",
+        "slug": "omnogovi-mn46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN46",
+        "level": 1,
+        "name": {
+          "local": "Өмнөговь",
+          "en": "Omnogovi",
+          "slug": "omnogovi-mn46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.578",
+      "lon": "104.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4613",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Гурвантэс",
+      "en": "Gurvantes",
+      "slug": "gurvantes-mn4613"
+    },
+    "code": {
+      "id": "MN4613",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN46",
+      "level": 1,
+      "name": {
+        "local": "Өмнөговь",
+        "en": "Omnogovi",
+        "slug": "omnogovi-mn46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN46",
+        "level": 1,
+        "name": {
+          "local": "Өмнөговь",
+          "en": "Omnogovi",
+          "slug": "omnogovi-mn46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.328",
+      "lon": "100.731"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4616",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Мандал-Овоо",
+      "en": "Mandal-Ovoo",
+      "slug": "mandal-ovoo-mn4616"
+    },
+    "code": {
+      "id": "MN4616",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN46",
+      "level": 1,
+      "name": {
+        "local": "Өмнөговь",
+        "en": "Omnogovi",
+        "slug": "omnogovi-mn46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN46",
+        "level": 1,
+        "name": {
+          "local": "Өмнөговь",
+          "en": "Omnogovi",
+          "slug": "omnogovi-mn46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.668",
+      "lon": "104.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4619",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Манлай",
+      "en": "Manlai",
+      "slug": "manlai-mn4619"
+    },
+    "code": {
+      "id": "MN4619",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN46",
+      "level": 1,
+      "name": {
+        "local": "Өмнөговь",
+        "en": "Omnogovi",
+        "slug": "omnogovi-mn46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN46",
+        "level": 1,
+        "name": {
+          "local": "Өмнөговь",
+          "en": "Omnogovi",
+          "slug": "omnogovi-mn46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.95",
+      "lon": "107.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4625",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Номгон",
+      "en": "Nomgon",
+      "slug": "nomgon-mn4625"
+    },
+    "code": {
+      "id": "MN4625",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN46",
+      "level": 1,
+      "name": {
+        "local": "Өмнөговь",
+        "en": "Omnogovi",
+        "slug": "omnogovi-mn46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN46",
+        "level": 1,
+        "name": {
+          "local": "Өмнөговь",
+          "en": "Omnogovi",
+          "slug": "omnogovi-mn46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.389",
+      "lon": "105.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4622",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Ноён",
+      "en": "Noyon",
+      "slug": "noyon-mn4622"
+    },
+    "code": {
+      "id": "MN4622",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN46",
+      "level": 1,
+      "name": {
+        "local": "Өмнөговь",
+        "en": "Omnogovi",
+        "slug": "omnogovi-mn46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN46",
+        "level": 1,
+        "name": {
+          "local": "Өмнөговь",
+          "en": "Omnogovi",
+          "slug": "omnogovi-mn46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.737",
+      "lon": "102.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4628",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Сэврэй",
+      "en": "Sevrei",
+      "slug": "sevrei-mn4628"
+    },
+    "code": {
+      "id": "MN4628",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN46",
+      "level": 1,
+      "name": {
+        "local": "Өмнөговь",
+        "en": "Omnogovi",
+        "slug": "omnogovi-mn46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN46",
+        "level": 1,
+        "name": {
+          "local": "Өмнөговь",
+          "en": "Omnogovi",
+          "slug": "omnogovi-mn46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.703",
+      "lon": "102.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4631",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Ханбогд",
+      "en": "Xanbogd",
+      "slug": "xanbogd-mn4631"
+    },
+    "code": {
+      "id": "MN4631",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN46",
+      "level": 1,
+      "name": {
+        "local": "Өмнөговь",
+        "en": "Omnogovi",
+        "slug": "omnogovi-mn46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN46",
+        "level": 1,
+        "name": {
+          "local": "Өмнөговь",
+          "en": "Omnogovi",
+          "slug": "omnogovi-mn46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.934",
+      "lon": "107.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4634",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Ханхонгор",
+      "en": "Xanxongor",
+      "slug": "xanxongor-mn4634"
+    },
+    "code": {
+      "id": "MN4634",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN46",
+      "level": 1,
+      "name": {
+        "local": "Өмнөговь",
+        "en": "Omnogovi",
+        "slug": "omnogovi-mn46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN46",
+        "level": 1,
+        "name": {
+          "local": "Өмнөговь",
+          "en": "Omnogovi",
+          "slug": "omnogovi-mn46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.703",
+      "lon": "104.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4637",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Хүрмэн",
+      "en": "Xu'rmen",
+      "slug": "xurmen-mn4637"
+    },
+    "code": {
+      "id": "MN4637",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN46",
+      "level": 1,
+      "name": {
+        "local": "Өмнөговь",
+        "en": "Omnogovi",
+        "slug": "omnogovi-mn46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN46",
+        "level": 1,
+        "name": {
+          "local": "Өмнөговь",
+          "en": "Omnogovi",
+          "slug": "omnogovi-mn46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.673",
+      "lon": "103.85"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,104 @@
+# Arxangai — Mongolia Administrative Divisions
+
+> 19 soums
+> Code: MN65
+> Coordinates: 47.993, 100.518
+> Last updated: 2026-06-17. License: CC-BY-4.0.
+
+## Soums
+
+### Батцэнгэл (Batcengel)
+
+Code: MN6504, Coordinates: 47.88, 101.903
+
+
+### Булган (Bulgan)
+
+Code: MN6507, Coordinates: 47.193, 101.117
+
+
+### Цахир (Caxir)
+
+Code: MN6543, Coordinates: 47.98, 98.689
+
+
+### Цэцэрлэг (Cecerleg)
+
+Code: MN6549, Coordinates: 48.956, 101.071
+
+
+### Цэнхэр (Cenxer)
+
+Code: MN6546, Coordinates: 47.221, 101.706
+
+
+### Чулуут (Chuluut)
+
+Code: MN6552, Coordinates: 47.498, 100.194
+
+
+### Эрдэнэбулган (Erdenebulgan)
+
+Code: MN6501, Coordinates: 47.501, 101.447
+
+
+### Эрдэнэмандал (Erdenemandal)
+
+Code: MN6555, Coordinates: 48.369, 101.39
+
+
+### Их тамир (Ixtamir)
+
+Code: MN6513, Coordinates: 47.539, 101.043
+
+
+### Жаргалант (Jargalant)
+
+Code: MN6510, Coordinates: 48.653, 100.765
+
+
+### Өгийнуур (O&#39;giinuur)
+
+Code: MN6516, Coordinates: 47.699, 102.614
+
+
+### Өлзийт (O&#39;lziit)
+
+Code: MN6519, Coordinates: 48.097, 102.504
+
+
+### Өндөр-Улаан (O&#39;ndor-Ulaan)
+
+Code: MN6522, Coordinates: 48.028, 100.697
+
+
+### Тариат (Tariat)
+
+Code: MN6525, Coordinates: 48.242, 99.755
+
+
+### Төвшрүүлэх (To&#39;vshru&#39;ulex)
+
+Code: MN6528, Coordinates: 47.439, 102.013
+
+
+### Хайрхан (Xairxan)
+
+Code: MN6531, Coordinates: 48.55, 101.932
+
+
+### Хангай (Xangai)
+
+Code: MN6534, Coordinates: 47.76, 99.368
+
+
+### Хашаат (Xashaat)
+
+Code: MN6537, Coordinates: 47.461, 103.109
+
+
+### Хотонт (Xotont)
+
+Code: MN6540, Coordinates: 47.245, 102.366
+
+

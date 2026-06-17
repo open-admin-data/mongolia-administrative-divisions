@@ -1,0 +1,45 @@
+{
+  "id": "MN4404",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Айраг",
+    "en": "Airag",
+    "slug": "airag-mn4404"
+  },
+  "code": {
+    "id": "MN4404",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN44",
+    "level": 1,
+    "name": {
+      "local": "Дорноговь",
+      "en": "Dornogovi",
+      "slug": "dornogovi-mn44"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN44",
+      "level": 1,
+      "name": {
+        "local": "Дорноговь",
+        "en": "Dornogovi",
+        "slug": "dornogovi-mn44"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.639",
+    "lon": "109.449"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "MN4113",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Батсүмбэр",
+    "en": "Batsu'mber",
+    "slug": "batsumber-mn4113"
+  },
+  "code": {
+    "id": "MN4113",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN41",
+    "level": 1,
+    "name": {
+      "local": "Төв",
+      "en": "To'v",
+      "slug": "tov-mn41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN41",
+      "level": 1,
+      "name": {
+        "local": "Төв",
+        "en": "To'v",
+        "slug": "tov-mn41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.411",
+    "lon": "106.844"
+  },
+  "metadata": {},
+  "source": {}
+}

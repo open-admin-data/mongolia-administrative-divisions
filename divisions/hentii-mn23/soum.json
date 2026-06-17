@@ -1,0 +1,812 @@
+[
+  {
+    "id": "MN2304",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Батноров",
+      "en": "Batnorov",
+      "slug": "batnorov-mn2304"
+    },
+    "code": {
+      "id": "MN2304",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN23",
+      "level": 1,
+      "name": {
+        "local": "Хэнтий",
+        "en": "Hentii",
+        "slug": "hentii-mn23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN23",
+        "level": 1,
+        "name": {
+          "local": "Хэнтий",
+          "en": "Hentii",
+          "slug": "hentii-mn23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.975",
+      "lon": "111.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2307",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Батширээт",
+      "en": "Batshireet",
+      "slug": "batshireet-mn2307"
+    },
+    "code": {
+      "id": "MN2307",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN23",
+      "level": 1,
+      "name": {
+        "local": "Хэнтий",
+        "en": "Hentii",
+        "slug": "hentii-mn23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN23",
+        "level": 1,
+        "name": {
+          "local": "Хэнтий",
+          "en": "Hentii",
+          "slug": "hentii-mn23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.797",
+      "lon": "109.824"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2310",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баян-Адарга",
+      "en": "Bayan-Adraga",
+      "slug": "bayan-adraga-mn2310"
+    },
+    "code": {
+      "id": "MN2310",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN23",
+      "level": 1,
+      "name": {
+        "local": "Хэнтий",
+        "en": "Hentii",
+        "slug": "hentii-mn23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN23",
+        "level": 1,
+        "name": {
+          "local": "Хэнтий",
+          "en": "Hentii",
+          "slug": "hentii-mn23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.491",
+      "lon": "111.246"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2316",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баян-Овоо",
+      "en": "Bayan-Ovoo",
+      "slug": "bayan-ovoo-mn2316"
+    },
+    "code": {
+      "id": "MN2316",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN23",
+      "level": 1,
+      "name": {
+        "local": "Хэнтий",
+        "en": "Hentii",
+        "slug": "hentii-mn23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN23",
+        "level": 1,
+        "name": {
+          "local": "Хэнтий",
+          "en": "Hentii",
+          "slug": "hentii-mn23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.725",
+      "lon": "111.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2313",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баянмөнх",
+      "en": "Bayanmo'nx",
+      "slug": "bayanmonx-mn2313"
+    },
+    "code": {
+      "id": "MN2313",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN23",
+      "level": 1,
+      "name": {
+        "local": "Хэнтий",
+        "en": "Hentii",
+        "slug": "hentii-mn23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN23",
+        "level": 1,
+        "name": {
+          "local": "Хэнтий",
+          "en": "Hentii",
+          "slug": "hentii-mn23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.914",
+      "lon": "109.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2319",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баянхутаг",
+      "en": "Bayanxutag",
+      "slug": "bayanxutag-mn2319"
+    },
+    "code": {
+      "id": "MN2319",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN23",
+      "level": 1,
+      "name": {
+        "local": "Хэнтий",
+        "en": "Hentii",
+        "slug": "hentii-mn23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN23",
+        "level": 1,
+        "name": {
+          "local": "Хэнтий",
+          "en": "Hentii",
+          "slug": "hentii-mn23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.205",
+      "lon": "111.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2322",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Биндэр",
+      "en": "Binder",
+      "slug": "binder-mn2322"
+    },
+    "code": {
+      "id": "MN2322",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN23",
+      "level": 1,
+      "name": {
+        "local": "Хэнтий",
+        "en": "Hentii",
+        "slug": "hentii-mn23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN23",
+        "level": 1,
+        "name": {
+          "local": "Хэнтий",
+          "en": "Hentii",
+          "slug": "hentii-mn23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.582",
+      "lon": "110.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2352",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Бор-Өндөр",
+      "en": "Bor-Ondor",
+      "slug": "bor-ondor-mn2352"
+    },
+    "code": {
+      "id": "MN2352",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN23",
+      "level": 1,
+      "name": {
+        "local": "Хэнтий",
+        "en": "Hentii",
+        "slug": "hentii-mn23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN23",
+        "level": 1,
+        "name": {
+          "local": "Хэнтий",
+          "en": "Hentii",
+          "slug": "hentii-mn23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.248",
+      "lon": "109.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2349",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Цэнхэрмандал",
+      "en": "Cenxermandal",
+      "slug": "cenxermandal-mn2349"
+    },
+    "code": {
+      "id": "MN2349",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN23",
+      "level": 1,
+      "name": {
+        "local": "Хэнтий",
+        "en": "Hentii",
+        "slug": "hentii-mn23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN23",
+        "level": 1,
+        "name": {
+          "local": "Хэнтий",
+          "en": "Hentii",
+          "slug": "hentii-mn23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.906",
+      "lon": "108.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2328",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Дадал",
+      "en": "Dadal",
+      "slug": "dadal-mn2328"
+    },
+    "code": {
+      "id": "MN2328",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN23",
+      "level": 1,
+      "name": {
+        "local": "Хэнтий",
+        "en": "Hentii",
+        "slug": "hentii-mn23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN23",
+        "level": 1,
+        "name": {
+          "local": "Хэнтий",
+          "en": "Hentii",
+          "slug": "hentii-mn23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.051",
+      "lon": "111.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2331",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Дархан",
+      "en": "Darxan",
+      "slug": "darxan-mn2331"
+    },
+    "code": {
+      "id": "MN2331",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN23",
+      "level": 1,
+      "name": {
+        "local": "Хэнтий",
+        "en": "Hentii",
+        "slug": "hentii-mn23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN23",
+        "level": 1,
+        "name": {
+          "local": "Хэнтий",
+          "en": "Hentii",
+          "slug": "hentii-mn23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.593",
+      "lon": "109.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2334",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Дэлгэрхаан",
+      "en": "Delgerxaan",
+      "slug": "delgerxaan-mn2334"
+    },
+    "code": {
+      "id": "MN2334",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN23",
+      "level": 1,
+      "name": {
+        "local": "Хэнтий",
+        "en": "Hentii",
+        "slug": "hentii-mn23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN23",
+        "level": 1,
+        "name": {
+          "local": "Хэнтий",
+          "en": "Hentii",
+          "slug": "hentii-mn23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.292",
+      "lon": "108.935"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2325",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Галшар",
+      "en": "Galshir",
+      "slug": "galshir-mn2325"
+    },
+    "code": {
+      "id": "MN2325",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN23",
+      "level": 1,
+      "name": {
+        "local": "Хэнтий",
+        "en": "Hentii",
+        "slug": "hentii-mn23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN23",
+        "level": 1,
+        "name": {
+          "local": "Хэнтий",
+          "en": "Hentii",
+          "slug": "hentii-mn23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.501",
+      "lon": "110.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2337",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Жаргалтхаан",
+      "en": "Jargaltxaan",
+      "slug": "jargaltxaan-mn2337"
+    },
+    "code": {
+      "id": "MN2337",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN23",
+      "level": 1,
+      "name": {
+        "local": "Хэнтий",
+        "en": "Hentii",
+        "slug": "hentii-mn23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN23",
+        "level": 1,
+        "name": {
+          "local": "Хэнтий",
+          "en": "Hentii",
+          "slug": "hentii-mn23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.521",
+      "lon": "109.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2340",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Мөрөн",
+      "en": "Mo'ron",
+      "slug": "moron-mn2340"
+    },
+    "code": {
+      "id": "MN2340",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN23",
+      "level": 1,
+      "name": {
+        "local": "Хэнтий",
+        "en": "Hentii",
+        "slug": "hentii-mn23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN23",
+        "level": 1,
+        "name": {
+          "local": "Хэнтий",
+          "en": "Hentii",
+          "slug": "hentii-mn23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.317",
+      "lon": "110.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2343",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Норовлин",
+      "en": "Norovlin",
+      "slug": "norovlin-mn2343"
+    },
+    "code": {
+      "id": "MN2343",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN23",
+      "level": 1,
+      "name": {
+        "local": "Хэнтий",
+        "en": "Hentii",
+        "slug": "hentii-mn23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN23",
+        "level": 1,
+        "name": {
+          "local": "Хэнтий",
+          "en": "Hentii",
+          "slug": "hentii-mn23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.564",
+      "lon": "112.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2346",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Өмнөдэлгэр",
+      "en": "O'mnodelger",
+      "slug": "omnodelger-mn2346"
+    },
+    "code": {
+      "id": "MN2346",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN23",
+      "level": 1,
+      "name": {
+        "local": "Хэнтий",
+        "en": "Hentii",
+        "slug": "hentii-mn23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN23",
+        "level": 1,
+        "name": {
+          "local": "Хэнтий",
+          "en": "Hentii",
+          "slug": "hentii-mn23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.49",
+      "lon": "109.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2301",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Хэрлэн",
+      "en": "Xerlen",
+      "slug": "xerlen-mn2301"
+    },
+    "code": {
+      "id": "MN2301",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN23",
+      "level": 1,
+      "name": {
+        "local": "Хэнтий",
+        "en": "Hentii",
+        "slug": "hentii-mn23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN23",
+        "level": 1,
+        "name": {
+          "local": "Хэнтий",
+          "en": "Hentii",
+          "slug": "hentii-mn23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.633",
+      "lon": "110.535"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

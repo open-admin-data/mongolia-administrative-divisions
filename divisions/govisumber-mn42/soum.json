@@ -1,0 +1,137 @@
+[
+  {
+    "id": "MN4204",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баянтал",
+      "en": "Bayantal",
+      "slug": "bayantal-mn4204"
+    },
+    "code": {
+      "id": "MN4204",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN42",
+      "level": 1,
+      "name": {
+        "local": "Говьсүмбэр",
+        "en": "Govisumber",
+        "slug": "govisumber-mn42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN42",
+        "level": 1,
+        "name": {
+          "local": "Говьсүмбэр",
+          "en": "Govisumber",
+          "slug": "govisumber-mn42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.665",
+      "lon": "108.318"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4207",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Шивээговь",
+      "en": "Shiveegovi",
+      "slug": "shiveegovi-mn4207"
+    },
+    "code": {
+      "id": "MN4207",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN42",
+      "level": 1,
+      "name": {
+        "local": "Говьсүмбэр",
+        "en": "Govisumber",
+        "slug": "govisumber-mn42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN42",
+        "level": 1,
+        "name": {
+          "local": "Говьсүмбэр",
+          "en": "Govisumber",
+          "slug": "govisumber-mn42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.086",
+      "lon": "108.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4201",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Сүмбэр",
+      "en": "Su'mber",
+      "slug": "sumber-mn4201"
+    },
+    "code": {
+      "id": "MN4201",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN42",
+      "level": 1,
+      "name": {
+        "local": "Говьсүмбэр",
+        "en": "Govisumber",
+        "slug": "govisumber-mn42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN42",
+        "level": 1,
+        "name": {
+          "local": "Говьсүмбэр",
+          "en": "Govisumber",
+          "slug": "govisumber-mn42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.504",
+      "lon": "108.685"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,677 @@
+[
+  {
+    "id": "MN4804",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Адаацаг",
+      "en": "Adaacag",
+      "slug": "adaacag-mn4804"
+    },
+    "code": {
+      "id": "MN4804",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN48",
+      "level": 1,
+      "name": {
+        "local": "Дундговь",
+        "en": "Dundgovi",
+        "slug": "dundgovi-mn48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN48",
+        "level": 1,
+        "name": {
+          "local": "Дундговь",
+          "en": "Dundgovi",
+          "slug": "dundgovi-mn48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.311",
+      "lon": "105.691"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4807",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баянжаргалан",
+      "en": "Bayanjargalan",
+      "slug": "bayanjargalan-mn4807"
+    },
+    "code": {
+      "id": "MN4807",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN48",
+      "level": 1,
+      "name": {
+        "local": "Дундговь",
+        "en": "Dundgovi",
+        "slug": "dundgovi-mn48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN48",
+        "level": 1,
+        "name": {
+          "local": "Дундговь",
+          "en": "Dundgovi",
+          "slug": "dundgovi-mn48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.775",
+      "lon": "108.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4840",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Цагаандэлгэр",
+      "en": "Cagaandelger",
+      "slug": "cagaandelger-mn4840"
+    },
+    "code": {
+      "id": "MN4840",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN48",
+      "level": 1,
+      "name": {
+        "local": "Дундговь",
+        "en": "Dundgovi",
+        "slug": "dundgovi-mn48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN48",
+        "level": 1,
+        "name": {
+          "local": "Дундговь",
+          "en": "Dundgovi",
+          "slug": "dundgovi-mn48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.401",
+      "lon": "107.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4819",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Дэлгэрцогт",
+      "en": "Delgercogt",
+      "slug": "delgercogt-mn4819"
+    },
+    "code": {
+      "id": "MN4819",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN48",
+      "level": 1,
+      "name": {
+        "local": "Дундговь",
+        "en": "Dundgovi",
+        "slug": "dundgovi-mn48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN48",
+        "level": 1,
+        "name": {
+          "local": "Дундговь",
+          "en": "Dundgovi",
+          "slug": "dundgovi-mn48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.256",
+      "lon": "106.245"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4816",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Дэлгэрхангай",
+      "en": "Delgerxangai",
+      "slug": "delgerxangai-mn4816"
+    },
+    "code": {
+      "id": "MN4816",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN48",
+      "level": 1,
+      "name": {
+        "local": "Дундговь",
+        "en": "Dundgovi",
+        "slug": "dundgovi-mn48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN48",
+        "level": 1,
+        "name": {
+          "local": "Дундговь",
+          "en": "Dundgovi",
+          "slug": "dundgovi-mn48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.142",
+      "lon": "104.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4822",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Дэрэн",
+      "en": "Deren",
+      "slug": "deren-mn4822"
+    },
+    "code": {
+      "id": "MN4822",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN48",
+      "level": 1,
+      "name": {
+        "local": "Дундговь",
+        "en": "Dundgovi",
+        "slug": "dundgovi-mn48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN48",
+        "level": 1,
+        "name": {
+          "local": "Дундговь",
+          "en": "Dundgovi",
+          "slug": "dundgovi-mn48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.204",
+      "lon": "106.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4843",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Эрдэнэдалай",
+      "en": "Erdenedalai",
+      "slug": "erdenedalai-mn4843"
+    },
+    "code": {
+      "id": "MN4843",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN48",
+      "level": 1,
+      "name": {
+        "local": "Дундговь",
+        "en": "Dundgovi",
+        "slug": "dundgovi-mn48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN48",
+        "level": 1,
+        "name": {
+          "local": "Дундговь",
+          "en": "Dundgovi",
+          "slug": "dundgovi-mn48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.012",
+      "lon": "104.807"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4810",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Говь-Угтаал",
+      "en": "Govi-Ugtaal",
+      "slug": "govi-ugtaal-mn4810"
+    },
+    "code": {
+      "id": "MN4810",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN48",
+      "level": 1,
+      "name": {
+        "local": "Дундговь",
+        "en": "Dundgovi",
+        "slug": "dundgovi-mn48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN48",
+        "level": 1,
+        "name": {
+          "local": "Дундговь",
+          "en": "Dundgovi",
+          "slug": "dundgovi-mn48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.998",
+      "lon": "107.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4813",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Гурвансайхан",
+      "en": "Gurvansaixan",
+      "slug": "gurvansaixan-mn4813"
+    },
+    "code": {
+      "id": "MN4813",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN48",
+      "level": 1,
+      "name": {
+        "local": "Дундговь",
+        "en": "Dundgovi",
+        "slug": "dundgovi-mn48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN48",
+        "level": 1,
+        "name": {
+          "local": "Дундговь",
+          "en": "Dundgovi",
+          "slug": "dundgovi-mn48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.564",
+      "lon": "107.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4825",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Луус",
+      "en": "Luus",
+      "slug": "luus-mn4825"
+    },
+    "code": {
+      "id": "MN4825",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN48",
+      "level": 1,
+      "name": {
+        "local": "Дундговь",
+        "en": "Dundgovi",
+        "slug": "dundgovi-mn48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN48",
+        "level": 1,
+        "name": {
+          "local": "Дундговь",
+          "en": "Dundgovi",
+          "slug": "dundgovi-mn48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.605",
+      "lon": "105.766"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4828",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Өлзийт",
+      "en": "O'lziit",
+      "slug": "olziit-mn4828"
+    },
+    "code": {
+      "id": "MN4828",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN48",
+      "level": 1,
+      "name": {
+        "local": "Дундговь",
+        "en": "Dundgovi",
+        "slug": "dundgovi-mn48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN48",
+        "level": 1,
+        "name": {
+          "local": "Дундговь",
+          "en": "Dundgovi",
+          "slug": "dundgovi-mn48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.792",
+      "lon": "106.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4831",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Өндөршил",
+      "en": "O'ndorshil",
+      "slug": "ondorshil-mn4831"
+    },
+    "code": {
+      "id": "MN4831",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN48",
+      "level": 1,
+      "name": {
+        "local": "Дундговь",
+        "en": "Dundgovi",
+        "slug": "dundgovi-mn48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN48",
+        "level": 1,
+        "name": {
+          "local": "Дундговь",
+          "en": "Dundgovi",
+          "slug": "dundgovi-mn48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.26",
+      "lon": "108.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4801",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Сайнцагаан",
+      "en": "Saintsagaan",
+      "slug": "saintsagaan-mn4801"
+    },
+    "code": {
+      "id": "MN4801",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN48",
+      "level": 1,
+      "name": {
+        "local": "Дундговь",
+        "en": "Dundgovi",
+        "slug": "dundgovi-mn48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN48",
+        "level": 1,
+        "name": {
+          "local": "Дундговь",
+          "en": "Dundgovi",
+          "slug": "dundgovi-mn48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.767",
+      "lon": "106.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4834",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Сайхан-Овоо",
+      "en": "Saixan-Ovoo",
+      "slug": "saixan-ovoo-mn4834"
+    },
+    "code": {
+      "id": "MN4834",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN48",
+      "level": 1,
+      "name": {
+        "local": "Дундговь",
+        "en": "Dundgovi",
+        "slug": "dundgovi-mn48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN48",
+        "level": 1,
+        "name": {
+          "local": "Дундговь",
+          "en": "Dundgovi",
+          "slug": "dundgovi-mn48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.568",
+      "lon": "104.103"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4837",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Хулд",
+      "en": "Xuld",
+      "slug": "xuld-mn4837"
+    },
+    "code": {
+      "id": "MN4837",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN48",
+      "level": 1,
+      "name": {
+        "local": "Дундговь",
+        "en": "Dundgovi",
+        "slug": "dundgovi-mn48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN48",
+        "level": 1,
+        "name": {
+          "local": "Дундговь",
+          "en": "Dundgovi",
+          "slug": "dundgovi-mn48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.186",
+      "lon": "105.611"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

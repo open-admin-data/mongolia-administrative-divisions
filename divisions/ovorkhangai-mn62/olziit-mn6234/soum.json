@@ -1,0 +1,45 @@
+{
+  "id": "MN6234",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Өлзийт",
+    "en": "O'lziit",
+    "slug": "olziit-mn6234"
+  },
+  "code": {
+    "id": "MN6234",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN62",
+    "level": 1,
+    "name": {
+      "local": "Өвөрхангай",
+      "en": "Ovorkhangai",
+      "slug": "ovorkhangai-mn62"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN62",
+      "level": 1,
+      "name": {
+        "local": "Өвөрхангай",
+        "en": "Ovorkhangai",
+        "slug": "ovorkhangai-mn62"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.499",
+    "lon": "103.431"
+  },
+  "metadata": {},
+  "source": {}
+}

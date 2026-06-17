@@ -1,0 +1,29 @@
+# Darkhan-Uul — Mongolia Administrative Divisions
+
+> 4 soums
+> Code: MN45
+> Coordinates: 49.523, 106.16
+> Last updated: 2026-06-17. License: CC-BY-4.0.
+
+## Soums
+
+### Дархан (Darxan)
+
+Code: MN4501, Coordinates: 49.46, 105.958
+
+
+### Орхон (Orxon)
+
+Code: MN4504, Coordinates: 49.72, 106.033
+
+
+### Шарын гол (Sharyngol)
+
+Code: MN4510, Coordinates: 49.223, 106.456
+
+
+### Хонгор (Xongor)
+
+Code: MN4507, Coordinates: 49.386, 106.344
+
+

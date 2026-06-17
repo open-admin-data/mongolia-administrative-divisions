@@ -1,0 +1,89 @@
+# Bulgan — Mongolia Administrative Divisions
+
+> 16 soums
+> Code: MN63
+> Coordinates: 48.836, 103.39
+> Last updated: 2026-06-17. License: CC-BY-4.0.
+
+## Soums
+
+### Баян-Агт (Bayan agt)
+
+Code: MN6304, Coordinates: 49.122, 102.086
+
+
+### Баяннуур (Bayannuur)
+
+Code: MN6307, Coordinates: 47.855, 104.498
+
+
+### Бүрэгхангай (Bu&#39;regxangai)
+
+Code: MN6313, Coordinates: 48.34, 104.04
+
+
+### Бугат (Bugat)
+
+Code: MN6310, Coordinates: 49.105, 103.512
+
+
+### Булган (Bulgan)
+
+Code: MN6301, Coordinates: 48.802, 103.51
+
+
+### Дашинчилэн (Dashinchilen)
+
+Code: MN6319, Coordinates: 47.859, 104.051
+
+
+### Гурван булаг (Gurvanbulag)
+
+Code: MN6316, Coordinates: 47.747, 103.409
+
+
+### Могод (Mogod)
+
+Code: MN6322, Coordinates: 48.25, 102.92
+
+
+### Орхон (Orxon)
+
+Code: MN6325, Coordinates: 48.721, 103.693
+
+
+### Рашаант (Rashaant)
+
+Code: MN6328, Coordinates: 47.422, 103.887
+
+
+### Сайхан (Saixan)
+
+Code: MN6331, Coordinates: 48.596, 102.519
+
+
+### Сэлэнгэ (Selenge)
+
+Code: MN6334, Coordinates: 49.717, 104.346
+
+
+### Тэшиг (Teshig)
+
+Code: MN6337, Coordinates: 50.048, 103.06
+
+
+### Хангал (Xangal)
+
+Code: MN6340, Coordinates: 49.398, 104.376
+
+
+### Хишиг-өндөр (Xishig-O&#39;ndor)
+
+Code: MN6343, Coordinates: 48.219, 103.459
+
+
+### Хутаг-Өндөр (Xutag-O&#39;ndor)
+
+Code: MN6346, Coordinates: 49.288, 102.711
+
+

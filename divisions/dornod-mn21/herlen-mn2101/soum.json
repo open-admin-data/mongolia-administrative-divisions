@@ -1,0 +1,45 @@
+{
+  "id": "MN2101",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Хэрлэн",
+    "en": "Herlen",
+    "slug": "herlen-mn2101"
+  },
+  "code": {
+    "id": "MN2101",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN21",
+    "level": 1,
+    "name": {
+      "local": "Дорнод",
+      "en": "Dornod",
+      "slug": "dornod-mn21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN21",
+      "level": 1,
+      "name": {
+        "local": "Дорнод",
+        "en": "Dornod",
+        "slug": "dornod-mn21"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.059",
+    "lon": "114.572"
+  },
+  "metadata": {},
+  "source": {}
+}

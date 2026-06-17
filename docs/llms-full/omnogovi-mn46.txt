@@ -1,0 +1,84 @@
+# Omnogovi — Mongolia Administrative Divisions
+
+> 15 soums
+> Code: MN46
+> Coordinates: 43.408, 103.736
+> Last updated: 2026-06-17. License: CC-BY-4.0.
+
+## Soums
+
+### Баян-Овоо (Bayan-Ovoo)
+
+Code: MN4607, Coordinates: 42.726, 106.144
+
+
+### Баяндалай (Bayandalai)
+
+Code: MN4604, Coordinates: 42.928, 103.202
+
+
+### Булган (Bulgan)
+
+Code: MN4610, Coordinates: 44.301, 103.391
+
+
+### Цогтцэций (Cogt-Cecii)
+
+Code: MN4643, Coordinates: 43.805, 105.855
+
+
+### Цогт-Овоо (Cogt-Ovoo)
+
+Code: MN4640, Coordinates: 44.334, 105.122
+
+
+### Даланзадгад (Dalanzadgad)
+
+Code: MN4601, Coordinates: 43.578, 104.431
+
+
+### Гурвантэс (Gurvantes)
+
+Code: MN4613, Coordinates: 43.328, 100.731
+
+
+### Мандал-Овоо (Mandal-Ovoo)
+
+Code: MN4616, Coordinates: 44.668, 104.053
+
+
+### Манлай (Manlai)
+
+Code: MN4619, Coordinates: 43.95, 107.097
+
+
+### Номгон (Nomgon)
+
+Code: MN4625, Coordinates: 42.389, 105.067
+
+
+### Ноён (Noyon)
+
+Code: MN4622, Coordinates: 42.737, 102.383
+
+
+### Сэврэй (Sevrei)
+
+Code: MN4628, Coordinates: 43.703, 102.342
+
+
+### Ханбогд (Xanbogd)
+
+Code: MN4631, Coordinates: 42.934, 107.34
+
+
+### Ханхонгор (Xanxongor)
+
+Code: MN4634, Coordinates: 43.703, 104.589
+
+
+### Хүрмэн (Xu&#39;rmen)
+
+Code: MN4637, Coordinates: 42.673, 103.85
+
+

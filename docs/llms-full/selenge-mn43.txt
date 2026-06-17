@@ -1,0 +1,94 @@
+# Selenge — Mongolia Administrative Divisions
+
+> 17 soums
+> Code: MN43
+> Coordinates: 49.505, 107.549
+> Last updated: 2026-06-17. License: CC-BY-4.0.
+
+## Soums
+
+### Алтанбулаг (Altanbulag)
+
+Code: MN4304, Coordinates: 50.071, 106.757
+
+
+### Баруунбүрэн (Baruunbu&#39;ren)
+
+Code: MN4307, Coordinates: 49.279, 104.861
+
+
+### Баянгол (Bayangol)
+
+Code: MN4310, Coordinates: 48.942, 106.16
+
+
+### Цагааннуур (Cagaannuur)
+
+Code: MN4346, Coordinates: 49.985, 105.086
+
+
+### Жавхлант (Javxlant)
+
+Code: MN4316, Coordinates: 49.737, 106.355
+
+
+### Мандал (Mandal)
+
+Code: MN4322, Coordinates: 48.868, 107.074
+
+
+### Орхон (Orxon)
+
+Code: MN4325, Coordinates: 49.05, 105.427
+
+
+### Орхонтуул (Orxontuul)
+
+Code: MN4328, Coordinates: 48.826, 105.038
+
+
+### Сайхан (Saixan)
+
+Code: MN4331, Coordinates: 49.34, 105.71
+
+
+### Сант (Sant)
+
+Code: MN4334, Coordinates: 49.376, 105.332
+
+
+### Шаамар (Shaamar)
+
+Code: MN4349, Coordinates: 50.038, 106.272
+
+
+### Сүхбаатар (Su&#39;xbaatar)
+
+Code: MN4301, Coordinates: 50.218, 106.223
+
+
+### Түшиг (Tu&#39;shig)
+
+Code: MN4337, Coordinates: 50.243, 104.85
+
+
+### Хүдэр (Xu&#39;der)
+
+Code: MN4340, Coordinates: 49.738, 107.571
+
+
+### Хушаат (Xushaat)
+
+Code: MN4343, Coordinates: 49.72, 105.414
+
+
+### Ерөө (Yero&#39;o)
+
+Code: MN4313, Coordinates: 49.497, 107.135
+
+
+### Зүүнбүрэн (Zu&#39;unburen)
+
+Code: MN4319, Coordinates: 49.972, 105.862
+
+

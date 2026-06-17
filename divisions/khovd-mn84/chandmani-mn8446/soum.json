@@ -1,0 +1,45 @@
+{
+  "id": "MN8446",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Чандмань",
+    "en": "Chandmani",
+    "slug": "chandmani-mn8446"
+  },
+  "code": {
+    "id": "MN8446",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN84",
+    "level": 1,
+    "name": {
+      "local": "Ховд",
+      "en": "Khovd",
+      "slug": "khovd-mn84"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN84",
+      "level": 1,
+      "name": {
+        "local": "Ховд",
+        "en": "Khovd",
+        "slug": "khovd-mn84"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.753",
+    "lon": "92.896"
+  },
+  "metadata": {},
+  "source": {}
+}

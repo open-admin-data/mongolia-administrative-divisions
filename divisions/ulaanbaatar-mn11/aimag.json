@@ -1,0 +1,33 @@
+{
+  "id": "MN11",
+  "level": 1,
+  "level_name": {
+    "local": "Аймаг",
+    "en": "Aimag"
+  },
+  "name": {
+    "local": "Улаанбаатар",
+    "en": "Ulaanbaatar",
+    "slug": "ulaanbaatar-mn11"
+  },
+  "code": {
+    "id": "MN11",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "soum": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.959",
+    "lon": "107.061"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mn/aimags/ulaanbaatar-mn11/",
+    "api": "https://openadmindata.org/api/mn/"
+  }
+}

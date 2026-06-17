@@ -1,0 +1,857 @@
+[
+  {
+    "id": "MN6504",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Батцэнгэл",
+      "en": "Batcengel",
+      "slug": "batcengel-mn6504"
+    },
+    "code": {
+      "id": "MN6504",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN65",
+      "level": 1,
+      "name": {
+        "local": "Архангай",
+        "en": "Arxangai",
+        "slug": "arxangai-mn65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN65",
+        "level": 1,
+        "name": {
+          "local": "Архангай",
+          "en": "Arxangai",
+          "slug": "arxangai-mn65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.88",
+      "lon": "101.903"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6507",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Булган",
+      "en": "Bulgan",
+      "slug": "bulgan-mn6507"
+    },
+    "code": {
+      "id": "MN6507",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN65",
+      "level": 1,
+      "name": {
+        "local": "Архангай",
+        "en": "Arxangai",
+        "slug": "arxangai-mn65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN65",
+        "level": 1,
+        "name": {
+          "local": "Архангай",
+          "en": "Arxangai",
+          "slug": "arxangai-mn65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.193",
+      "lon": "101.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6543",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Цахир",
+      "en": "Caxir",
+      "slug": "caxir-mn6543"
+    },
+    "code": {
+      "id": "MN6543",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN65",
+      "level": 1,
+      "name": {
+        "local": "Архангай",
+        "en": "Arxangai",
+        "slug": "arxangai-mn65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN65",
+        "level": 1,
+        "name": {
+          "local": "Архангай",
+          "en": "Arxangai",
+          "slug": "arxangai-mn65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.98",
+      "lon": "98.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6549",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Цэцэрлэг",
+      "en": "Cecerleg",
+      "slug": "cecerleg-mn6549"
+    },
+    "code": {
+      "id": "MN6549",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN65",
+      "level": 1,
+      "name": {
+        "local": "Архангай",
+        "en": "Arxangai",
+        "slug": "arxangai-mn65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN65",
+        "level": 1,
+        "name": {
+          "local": "Архангай",
+          "en": "Arxangai",
+          "slug": "arxangai-mn65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.956",
+      "lon": "101.071"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6546",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Цэнхэр",
+      "en": "Cenxer",
+      "slug": "cenxer-mn6546"
+    },
+    "code": {
+      "id": "MN6546",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN65",
+      "level": 1,
+      "name": {
+        "local": "Архангай",
+        "en": "Arxangai",
+        "slug": "arxangai-mn65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN65",
+        "level": 1,
+        "name": {
+          "local": "Архангай",
+          "en": "Arxangai",
+          "slug": "arxangai-mn65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.221",
+      "lon": "101.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6552",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Чулуут",
+      "en": "Chuluut",
+      "slug": "chuluut-mn6552"
+    },
+    "code": {
+      "id": "MN6552",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN65",
+      "level": 1,
+      "name": {
+        "local": "Архангай",
+        "en": "Arxangai",
+        "slug": "arxangai-mn65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN65",
+        "level": 1,
+        "name": {
+          "local": "Архангай",
+          "en": "Arxangai",
+          "slug": "arxangai-mn65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.498",
+      "lon": "100.194"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6501",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Эрдэнэбулган",
+      "en": "Erdenebulgan",
+      "slug": "erdenebulgan-mn6501"
+    },
+    "code": {
+      "id": "MN6501",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN65",
+      "level": 1,
+      "name": {
+        "local": "Архангай",
+        "en": "Arxangai",
+        "slug": "arxangai-mn65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN65",
+        "level": 1,
+        "name": {
+          "local": "Архангай",
+          "en": "Arxangai",
+          "slug": "arxangai-mn65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.501",
+      "lon": "101.447"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6555",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Эрдэнэмандал",
+      "en": "Erdenemandal",
+      "slug": "erdenemandal-mn6555"
+    },
+    "code": {
+      "id": "MN6555",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN65",
+      "level": 1,
+      "name": {
+        "local": "Архангай",
+        "en": "Arxangai",
+        "slug": "arxangai-mn65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN65",
+        "level": 1,
+        "name": {
+          "local": "Архангай",
+          "en": "Arxangai",
+          "slug": "arxangai-mn65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.369",
+      "lon": "101.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6513",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Их тамир",
+      "en": "Ixtamir",
+      "slug": "ixtamir-mn6513"
+    },
+    "code": {
+      "id": "MN6513",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN65",
+      "level": 1,
+      "name": {
+        "local": "Архангай",
+        "en": "Arxangai",
+        "slug": "arxangai-mn65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN65",
+        "level": 1,
+        "name": {
+          "local": "Архангай",
+          "en": "Arxangai",
+          "slug": "arxangai-mn65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.539",
+      "lon": "101.043"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6510",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Жаргалант",
+      "en": "Jargalant",
+      "slug": "jargalant-mn6510"
+    },
+    "code": {
+      "id": "MN6510",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN65",
+      "level": 1,
+      "name": {
+        "local": "Архангай",
+        "en": "Arxangai",
+        "slug": "arxangai-mn65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN65",
+        "level": 1,
+        "name": {
+          "local": "Архангай",
+          "en": "Arxangai",
+          "slug": "arxangai-mn65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.653",
+      "lon": "100.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6516",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Өгийнуур",
+      "en": "O'giinuur",
+      "slug": "ogiinuur-mn6516"
+    },
+    "code": {
+      "id": "MN6516",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN65",
+      "level": 1,
+      "name": {
+        "local": "Архангай",
+        "en": "Arxangai",
+        "slug": "arxangai-mn65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN65",
+        "level": 1,
+        "name": {
+          "local": "Архангай",
+          "en": "Arxangai",
+          "slug": "arxangai-mn65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.699",
+      "lon": "102.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6519",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Өлзийт",
+      "en": "O'lziit",
+      "slug": "olziit-mn6519"
+    },
+    "code": {
+      "id": "MN6519",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN65",
+      "level": 1,
+      "name": {
+        "local": "Архангай",
+        "en": "Arxangai",
+        "slug": "arxangai-mn65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN65",
+        "level": 1,
+        "name": {
+          "local": "Архангай",
+          "en": "Arxangai",
+          "slug": "arxangai-mn65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.097",
+      "lon": "102.504"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6522",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Өндөр-Улаан",
+      "en": "O'ndor-Ulaan",
+      "slug": "ondor-ulaan-mn6522"
+    },
+    "code": {
+      "id": "MN6522",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN65",
+      "level": 1,
+      "name": {
+        "local": "Архангай",
+        "en": "Arxangai",
+        "slug": "arxangai-mn65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN65",
+        "level": 1,
+        "name": {
+          "local": "Архангай",
+          "en": "Arxangai",
+          "slug": "arxangai-mn65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.028",
+      "lon": "100.697"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6525",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Тариат",
+      "en": "Tariat",
+      "slug": "tariat-mn6525"
+    },
+    "code": {
+      "id": "MN6525",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN65",
+      "level": 1,
+      "name": {
+        "local": "Архангай",
+        "en": "Arxangai",
+        "slug": "arxangai-mn65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN65",
+        "level": 1,
+        "name": {
+          "local": "Архангай",
+          "en": "Arxangai",
+          "slug": "arxangai-mn65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.242",
+      "lon": "99.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6528",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Төвшрүүлэх",
+      "en": "To'vshru'ulex",
+      "slug": "tovshruulex-mn6528"
+    },
+    "code": {
+      "id": "MN6528",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN65",
+      "level": 1,
+      "name": {
+        "local": "Архангай",
+        "en": "Arxangai",
+        "slug": "arxangai-mn65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN65",
+        "level": 1,
+        "name": {
+          "local": "Архангай",
+          "en": "Arxangai",
+          "slug": "arxangai-mn65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.439",
+      "lon": "102.013"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6531",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Хайрхан",
+      "en": "Xairxan",
+      "slug": "xairxan-mn6531"
+    },
+    "code": {
+      "id": "MN6531",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN65",
+      "level": 1,
+      "name": {
+        "local": "Архангай",
+        "en": "Arxangai",
+        "slug": "arxangai-mn65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN65",
+        "level": 1,
+        "name": {
+          "local": "Архангай",
+          "en": "Arxangai",
+          "slug": "arxangai-mn65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.55",
+      "lon": "101.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6534",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Хангай",
+      "en": "Xangai",
+      "slug": "xangai-mn6534"
+    },
+    "code": {
+      "id": "MN6534",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN65",
+      "level": 1,
+      "name": {
+        "local": "Архангай",
+        "en": "Arxangai",
+        "slug": "arxangai-mn65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN65",
+        "level": 1,
+        "name": {
+          "local": "Архангай",
+          "en": "Arxangai",
+          "slug": "arxangai-mn65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.76",
+      "lon": "99.368"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6537",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Хашаат",
+      "en": "Xashaat",
+      "slug": "xashaat-mn6537"
+    },
+    "code": {
+      "id": "MN6537",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN65",
+      "level": 1,
+      "name": {
+        "local": "Архангай",
+        "en": "Arxangai",
+        "slug": "arxangai-mn65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN65",
+        "level": 1,
+        "name": {
+          "local": "Архангай",
+          "en": "Arxangai",
+          "slug": "arxangai-mn65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.461",
+      "lon": "103.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6540",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Хотонт",
+      "en": "Xotont",
+      "slug": "xotont-mn6540"
+    },
+    "code": {
+      "id": "MN6540",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN65",
+      "level": 1,
+      "name": {
+        "local": "Архангай",
+        "en": "Arxangai",
+        "slug": "arxangai-mn65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN65",
+        "level": 1,
+        "name": {
+          "local": "Архангай",
+          "en": "Arxangai",
+          "slug": "arxangai-mn65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.245",
+      "lon": "102.366"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

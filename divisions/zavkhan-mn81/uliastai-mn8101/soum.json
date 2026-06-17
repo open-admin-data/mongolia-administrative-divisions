@@ -1,0 +1,45 @@
+{
+  "id": "MN8101",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Улиастай",
+    "en": "Uliastai",
+    "slug": "uliastai-mn8101"
+  },
+  "code": {
+    "id": "MN8101",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN81",
+    "level": 1,
+    "name": {
+      "local": "Завхан",
+      "en": "Zavkhan",
+      "slug": "zavkhan-mn81"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.747",
+    "lon": "96.855"
+  },
+  "metadata": {},
+  "source": {}
+}

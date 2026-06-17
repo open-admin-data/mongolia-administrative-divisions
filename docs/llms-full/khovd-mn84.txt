@@ -1,0 +1,94 @@
+# Khovd — Mongolia Administrative Divisions
+
+> 17 soums
+> Code: MN84
+> Coordinates: 46.979, 92.789
+> Last updated: 2026-06-17. License: CC-BY-4.0.
+
+## Soums
+
+### Алтай (Altai)
+
+Code: MN8404, Coordinates: 45.718, 92.545
+
+
+### Булган (Bulgan)
+
+Code: MN8407, Coordinates: 45.923, 91.253
+
+
+### Буянт (Buyant)
+
+Code: MN8410, Coordinates: 47.985, 92.025
+
+
+### Цэцэг (Ceceg)
+
+Code: MN8443, Coordinates: 46.341, 93.271
+
+
+### Чандмань (Chandmani)
+
+Code: MN8446, Coordinates: 47.753, 92.896
+
+
+### Дарви (Darvi)
+
+Code: MN8413, Coordinates: 47.086, 93.648
+
+
+### Дөргөн (Do&#39;rgon)
+
+Code: MN8416, Coordinates: 48.327, 93.003
+
+
+### Дуут (Duut)
+
+Code: MN8419, Coordinates: 47.534, 91.51
+
+
+### Эрдэнэбүрэн (Erdenebu&#39;ren)
+
+Code: MN8449, Coordinates: 48.452, 91.245
+
+
+### Жаргалант (Jargalant)
+
+Code: MN8401, Coordinates: 48.006, 91.641
+
+
+### Манхан (Manxan)
+
+Code: MN8425, Coordinates: 47.356, 92.255
+
+
+### Мөнххайрхан (Mo&#39;nxxairxan)
+
+Code: MN8428, Coordinates: 46.997, 91.79
+
+
+### Мөст (Mo&#39;st)
+
+Code: MN8431, Coordinates: 46.687, 92.603
+
+
+### Мянгад (Myangad)
+
+Code: MN8434, Coordinates: 48.561, 91.951
+
+
+### Үенч (U&#39;yench)
+
+Code: MN8437, Coordinates: 45.883, 91.817
+
+
+### Ховд (Xovd)
+
+Code: MN8440, Coordinates: 48.032, 91.279
+
+
+### Зэрэг (Zereg)
+
+Code: MN8422, Coordinates: 47.136, 92.811
+
+

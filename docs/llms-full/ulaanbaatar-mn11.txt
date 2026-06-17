@@ -1,0 +1,54 @@
+# Ulaanbaatar — Mongolia Administrative Divisions
+
+> 9 soums
+> Code: MN11
+> Coordinates: 47.959, 107.061
+> Last updated: 2026-06-17. License: CC-BY-4.0.
+
+## Soums
+
+### Багануур (Baganuur)
+
+Code: MN1101, Coordinates: 47.826, 108.348
+
+
+### Багахангай (Bagaxangai)
+
+Code: MN1104, Coordinates: 47.372, 107.447
+
+
+### Баянгол (Bayangol)
+
+Code: MN1107, Coordinates: 47.91, 106.852
+
+
+### Баянзүрх (Bayanzu&#39;rx)
+
+Code: MN1110, Coordinates: 47.965, 107.151
+
+
+### Чингэлтэй (Chingeltei)
+
+Code: MN1125, Coordinates: 48.027, 106.889
+
+
+### Налайх (Nalaix)
+
+Code: MN1113, Coordinates: 47.822, 107.428
+
+
+### Сонгинохайрхан (Songinoxairxan)
+
+Code: MN1116, Coordinates: 48.06, 106.66
+
+
+### Сүхбаатар (Su&#39;xbaatar)
+
+Code: MN1119, Coordinates: 48.052, 106.967
+
+
+### Хан-Уул (Xan-Uul)
+
+Code: MN1122, Coordinates: 47.806, 106.724
+
+

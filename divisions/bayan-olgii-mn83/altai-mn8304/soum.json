@@ -1,0 +1,45 @@
+{
+  "id": "MN8304",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Алтай",
+    "en": "Altai",
+    "slug": "altai-mn8304"
+  },
+  "code": {
+    "id": "MN8304",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN83",
+    "level": 1,
+    "name": {
+      "local": "Баян-Өлгий",
+      "en": "Bayan-Olgii",
+      "slug": "bayan-olgii-mn83"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN83",
+      "level": 1,
+      "name": {
+        "local": "Баян-Өлгий",
+        "en": "Bayan-Olgii",
+        "slug": "bayan-olgii-mn83"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.199",
+    "lon": "89.623"
+  },
+  "metadata": {},
+  "source": {}
+}

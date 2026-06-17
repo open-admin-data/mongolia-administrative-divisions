@@ -1,0 +1,45 @@
+{
+  "id": "MN4140",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Борнуур",
+    "en": "Bornuur",
+    "slug": "bornuur-mn4140"
+  },
+  "code": {
+    "id": "MN4140",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN41",
+    "level": 1,
+    "name": {
+      "local": "Төв",
+      "en": "To'v",
+      "slug": "tov-mn41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN41",
+      "level": 1,
+      "name": {
+        "local": "Төв",
+        "en": "To'v",
+        "slug": "tov-mn41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.477",
+    "lon": "106.254"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "MN6743",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Улаан-Уул",
+    "en": "Ulaan uul",
+    "slug": "ulaan-uul-mn6743"
+  },
+  "code": {
+    "id": "MN6743",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN67",
+    "level": 1,
+    "name": {
+      "local": "Хөвсгөл",
+      "en": "Khovsgol",
+      "slug": "khovsgol-mn67"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.878",
+    "lon": "98.802"
+  },
+  "metadata": {},
+  "source": {}
+}

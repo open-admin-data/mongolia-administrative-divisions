@@ -1,0 +1,124 @@
+# Khovsgol — Mongolia Administrative Divisions
+
+> 23 soums
+> Code: MN67
+> Coordinates: 50.202, 100.255
+> Last updated: 2026-06-17. License: CC-BY-4.0.
+
+## Soums
+
+### Алаг-Эрдэнэ (Alag-Erdene)
+
+Code: MN6704, Coordinates: 50.321, 99.99
+
+
+### Арбулаг (Arbulag)
+
+Code: MN6707, Coordinates: 49.967, 99.373
+
+
+### Баянзүрх (Bayanzu&#39;rx)
+
+Code: MN6710, Coordinates: 50.238, 98.768
+
+
+### Бүрэнтогтох (Bu&#39;rentogtox)
+
+Code: MN6713, Coordinates: 49.514, 99.719
+
+
+### Цагаан-Үүр (Cagaan-U&#39;ur)
+
+Code: MN6755, Coordinates: 50.907, 101.619
+
+
+### Цагаан-Уул (Cagaan-Uul)
+
+Code: MN6752, Coordinates: 49.513, 98.659
+
+
+### Цагааннуур (Cagaannuur)
+
+Code: MN6749, Coordinates: 51.64, 98.924
+
+
+### Цэцэрлэг (Cecerleg)
+
+Code: MN6758, Coordinates: 49.511, 97.552
+
+
+### Чандмань-Өндөр (Chandmani-O&#39;ndor)
+
+Code: MN6761, Coordinates: 50.505, 100.8
+
+
+### Эрдэнэбулган (Erdenebulgan)
+
+Code: MN6767, Coordinates: 50.229, 101.785
+
+
+### Галт (Galt)
+
+Code: MN6716, Coordinates: 48.744, 99.974
+
+
+### Их-Уул (Ix-Uul)
+
+Code: MN6722, Coordinates: 49.503, 101.48
+
+
+### Жаргалант (Jargalant)
+
+Code: MN6719, Coordinates: 48.561, 99.381
+
+
+### Мөрөн (Mo&#39;ron)
+
+Code: MN6701, Coordinates: 49.633, 100.139
+
+
+### Рашаант (Rashaant)
+
+Code: MN6725, Coordinates: 49.184, 101.224
+
+
+### Рэнчинлхүмбэ (Renchinlxu&#39;mbe)
+
+Code: MN6728, Coordinates: 51.076, 99.716
+
+
+### Шинэ-Идэр (Shine-Ider)
+
+Code: MN6764, Coordinates: 49.026, 99.497
+
+
+### Тариалан (Tarialan)
+
+Code: MN6731, Coordinates: 49.647, 102.079
+
+
+### Төмөрбулаг (To&#39;morbulag)
+
+Code: MN6737, Coordinates: 49.266, 100.221
+
+
+### Тосонцэнгэл (Tosoncengel)
+
+Code: MN6734, Coordinates: 49.492, 100.923
+
+
+### Түнэл (Tu&#39;nel)
+
+Code: MN6740, Coordinates: 49.767, 100.726
+
+
+### Улаан-Уул (Ulaan uul)
+
+Code: MN6743, Coordinates: 50.878, 98.802
+
+
+### Ханх (Xanx)
+
+Code: MN6746, Coordinates: 51.086, 100.659
+
+

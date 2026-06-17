@@ -1,0 +1,33 @@
+{
+  "id": "MN48",
+  "level": 1,
+  "level_name": {
+    "local": "Аймаг",
+    "en": "Aimag"
+  },
+  "name": {
+    "local": "Дундговь",
+    "en": "Dundgovi",
+    "slug": "dundgovi-mn48"
+  },
+  "code": {
+    "id": "MN48",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "soum": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.481",
+    "lon": "106.079"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mn/aimags/dundgovi-mn48/",
+    "api": "https://openadmindata.org/api/mn/"
+  }
+}

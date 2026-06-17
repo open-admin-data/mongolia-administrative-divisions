@@ -1,0 +1,45 @@
+{
+  "id": "MN1104",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Багахангай",
+    "en": "Bagaxangai",
+    "slug": "bagaxangai-mn1104"
+  },
+  "code": {
+    "id": "MN1104",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN11",
+    "level": 1,
+    "name": {
+      "local": "Улаанбаатар",
+      "en": "Ulaanbaatar",
+      "slug": "ulaanbaatar-mn11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN11",
+      "level": 1,
+      "name": {
+        "local": "Улаанбаатар",
+        "en": "Ulaanbaatar",
+        "slug": "ulaanbaatar-mn11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.372",
+    "lon": "107.447"
+  },
+  "metadata": {},
+  "source": {}
+}

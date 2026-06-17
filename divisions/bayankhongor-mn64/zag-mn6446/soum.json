@@ -1,0 +1,45 @@
+{
+  "id": "MN6446",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Заг",
+    "en": "Zag",
+    "slug": "zag-mn6446"
+  },
+  "code": {
+    "id": "MN6446",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN64",
+    "level": 1,
+    "name": {
+      "local": "Баянхонгор",
+      "en": "Bayankhongor",
+      "slug": "bayankhongor-mn64"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN64",
+      "level": 1,
+      "name": {
+        "local": "Баянхонгор",
+        "en": "Bayankhongor",
+        "slug": "bayankhongor-mn64"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.924",
+    "lon": "99.082"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "MN1116",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Сонгинохайрхан",
+    "en": "Songinoxairxan",
+    "slug": "songinoxairxan-mn1116"
+  },
+  "code": {
+    "id": "MN1116",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN11",
+    "level": 1,
+    "name": {
+      "local": "Улаанбаатар",
+      "en": "Ulaanbaatar",
+      "slug": "ulaanbaatar-mn11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN11",
+      "level": 1,
+      "name": {
+        "local": "Улаанбаатар",
+        "en": "Ulaanbaatar",
+        "slug": "ulaanbaatar-mn11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.06",
+    "lon": "106.66"
+  },
+  "metadata": {},
+  "source": {}
+}

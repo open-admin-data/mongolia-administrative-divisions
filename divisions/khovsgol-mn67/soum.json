@@ -1,0 +1,1037 @@
+[
+  {
+    "id": "MN6704",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Алаг-Эрдэнэ",
+      "en": "Alag-Erdene",
+      "slug": "alag-erdene-mn6704"
+    },
+    "code": {
+      "id": "MN6704",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN67",
+        "level": 1,
+        "name": {
+          "local": "Хөвсгөл",
+          "en": "Khovsgol",
+          "slug": "khovsgol-mn67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.321",
+      "lon": "99.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6707",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Арбулаг",
+      "en": "Arbulag",
+      "slug": "arbulag-mn6707"
+    },
+    "code": {
+      "id": "MN6707",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN67",
+        "level": 1,
+        "name": {
+          "local": "Хөвсгөл",
+          "en": "Khovsgol",
+          "slug": "khovsgol-mn67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.967",
+      "lon": "99.373"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6710",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баянзүрх",
+      "en": "Bayanzu'rx",
+      "slug": "bayanzurx-mn6710"
+    },
+    "code": {
+      "id": "MN6710",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN67",
+        "level": 1,
+        "name": {
+          "local": "Хөвсгөл",
+          "en": "Khovsgol",
+          "slug": "khovsgol-mn67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.238",
+      "lon": "98.768"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6713",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Бүрэнтогтох",
+      "en": "Bu'rentogtox",
+      "slug": "burentogtox-mn6713"
+    },
+    "code": {
+      "id": "MN6713",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN67",
+        "level": 1,
+        "name": {
+          "local": "Хөвсгөл",
+          "en": "Khovsgol",
+          "slug": "khovsgol-mn67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.514",
+      "lon": "99.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6755",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Цагаан-Үүр",
+      "en": "Cagaan-U'ur",
+      "slug": "cagaan-uur-mn6755"
+    },
+    "code": {
+      "id": "MN6755",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN67",
+        "level": 1,
+        "name": {
+          "local": "Хөвсгөл",
+          "en": "Khovsgol",
+          "slug": "khovsgol-mn67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.907",
+      "lon": "101.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6752",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Цагаан-Уул",
+      "en": "Cagaan-Uul",
+      "slug": "cagaan-uul-mn6752"
+    },
+    "code": {
+      "id": "MN6752",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN67",
+        "level": 1,
+        "name": {
+          "local": "Хөвсгөл",
+          "en": "Khovsgol",
+          "slug": "khovsgol-mn67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.513",
+      "lon": "98.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6749",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Цагааннуур",
+      "en": "Cagaannuur",
+      "slug": "cagaannuur-mn6749"
+    },
+    "code": {
+      "id": "MN6749",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN67",
+        "level": 1,
+        "name": {
+          "local": "Хөвсгөл",
+          "en": "Khovsgol",
+          "slug": "khovsgol-mn67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.64",
+      "lon": "98.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6758",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Цэцэрлэг",
+      "en": "Cecerleg",
+      "slug": "cecerleg-mn6758"
+    },
+    "code": {
+      "id": "MN6758",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN67",
+        "level": 1,
+        "name": {
+          "local": "Хөвсгөл",
+          "en": "Khovsgol",
+          "slug": "khovsgol-mn67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.511",
+      "lon": "97.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6761",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Чандмань-Өндөр",
+      "en": "Chandmani-O'ndor",
+      "slug": "chandmani-ondor-mn6761"
+    },
+    "code": {
+      "id": "MN6761",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN67",
+        "level": 1,
+        "name": {
+          "local": "Хөвсгөл",
+          "en": "Khovsgol",
+          "slug": "khovsgol-mn67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.505",
+      "lon": "100.8"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6767",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Эрдэнэбулган",
+      "en": "Erdenebulgan",
+      "slug": "erdenebulgan-mn6767"
+    },
+    "code": {
+      "id": "MN6767",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN67",
+        "level": 1,
+        "name": {
+          "local": "Хөвсгөл",
+          "en": "Khovsgol",
+          "slug": "khovsgol-mn67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.229",
+      "lon": "101.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6716",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Галт",
+      "en": "Galt",
+      "slug": "galt-mn6716"
+    },
+    "code": {
+      "id": "MN6716",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN67",
+        "level": 1,
+        "name": {
+          "local": "Хөвсгөл",
+          "en": "Khovsgol",
+          "slug": "khovsgol-mn67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.744",
+      "lon": "99.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6722",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Их-Уул",
+      "en": "Ix-Uul",
+      "slug": "ix-uul-mn6722"
+    },
+    "code": {
+      "id": "MN6722",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN67",
+        "level": 1,
+        "name": {
+          "local": "Хөвсгөл",
+          "en": "Khovsgol",
+          "slug": "khovsgol-mn67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.503",
+      "lon": "101.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6719",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Жаргалант",
+      "en": "Jargalant",
+      "slug": "jargalant-mn6719"
+    },
+    "code": {
+      "id": "MN6719",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN67",
+        "level": 1,
+        "name": {
+          "local": "Хөвсгөл",
+          "en": "Khovsgol",
+          "slug": "khovsgol-mn67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.561",
+      "lon": "99.381"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6701",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Мөрөн",
+      "en": "Mo'ron",
+      "slug": "moron-mn6701"
+    },
+    "code": {
+      "id": "MN6701",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN67",
+        "level": 1,
+        "name": {
+          "local": "Хөвсгөл",
+          "en": "Khovsgol",
+          "slug": "khovsgol-mn67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.633",
+      "lon": "100.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6725",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Рашаант",
+      "en": "Rashaant",
+      "slug": "rashaant-mn6725"
+    },
+    "code": {
+      "id": "MN6725",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN67",
+        "level": 1,
+        "name": {
+          "local": "Хөвсгөл",
+          "en": "Khovsgol",
+          "slug": "khovsgol-mn67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.184",
+      "lon": "101.224"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6728",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Рэнчинлхүмбэ",
+      "en": "Renchinlxu'mbe",
+      "slug": "renchinlxumbe-mn6728"
+    },
+    "code": {
+      "id": "MN6728",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN67",
+        "level": 1,
+        "name": {
+          "local": "Хөвсгөл",
+          "en": "Khovsgol",
+          "slug": "khovsgol-mn67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.076",
+      "lon": "99.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6764",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Шинэ-Идэр",
+      "en": "Shine-Ider",
+      "slug": "shine-ider-mn6764"
+    },
+    "code": {
+      "id": "MN6764",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN67",
+        "level": 1,
+        "name": {
+          "local": "Хөвсгөл",
+          "en": "Khovsgol",
+          "slug": "khovsgol-mn67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.026",
+      "lon": "99.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6731",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Тариалан",
+      "en": "Tarialan",
+      "slug": "tarialan-mn6731"
+    },
+    "code": {
+      "id": "MN6731",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN67",
+        "level": 1,
+        "name": {
+          "local": "Хөвсгөл",
+          "en": "Khovsgol",
+          "slug": "khovsgol-mn67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.647",
+      "lon": "102.079"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6737",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Төмөрбулаг",
+      "en": "To'morbulag",
+      "slug": "tomorbulag-mn6737"
+    },
+    "code": {
+      "id": "MN6737",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN67",
+        "level": 1,
+        "name": {
+          "local": "Хөвсгөл",
+          "en": "Khovsgol",
+          "slug": "khovsgol-mn67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.266",
+      "lon": "100.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6734",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Тосонцэнгэл",
+      "en": "Tosoncengel",
+      "slug": "tosoncengel-mn6734"
+    },
+    "code": {
+      "id": "MN6734",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN67",
+        "level": 1,
+        "name": {
+          "local": "Хөвсгөл",
+          "en": "Khovsgol",
+          "slug": "khovsgol-mn67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.492",
+      "lon": "100.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6740",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Түнэл",
+      "en": "Tu'nel",
+      "slug": "tunel-mn6740"
+    },
+    "code": {
+      "id": "MN6740",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN67",
+        "level": 1,
+        "name": {
+          "local": "Хөвсгөл",
+          "en": "Khovsgol",
+          "slug": "khovsgol-mn67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.767",
+      "lon": "100.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6743",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Улаан-Уул",
+      "en": "Ulaan uul",
+      "slug": "ulaan-uul-mn6743"
+    },
+    "code": {
+      "id": "MN6743",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN67",
+        "level": 1,
+        "name": {
+          "local": "Хөвсгөл",
+          "en": "Khovsgol",
+          "slug": "khovsgol-mn67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.878",
+      "lon": "98.802"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6746",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Ханх",
+      "en": "Xanx",
+      "slug": "xanx-mn6746"
+    },
+    "code": {
+      "id": "MN6746",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN67",
+        "level": 1,
+        "name": {
+          "local": "Хөвсгөл",
+          "en": "Khovsgol",
+          "slug": "khovsgol-mn67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.086",
+      "lon": "100.659"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

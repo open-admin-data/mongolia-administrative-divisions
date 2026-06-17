@@ -1,0 +1,45 @@
+{
+  "id": "MN8158",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Цагаанчулуут",
+    "en": "Cagaanchuluut",
+    "slug": "cagaanchuluut-mn8158"
+  },
+  "code": {
+    "id": "MN8158",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN81",
+    "level": 1,
+    "name": {
+      "local": "Завхан",
+      "en": "Zavkhan",
+      "slug": "zavkhan-mn81"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.13",
+    "lon": "96.643"
+  },
+  "metadata": {},
+  "source": {}
+}

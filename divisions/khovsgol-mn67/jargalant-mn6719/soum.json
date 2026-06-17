@@ -1,0 +1,45 @@
+{
+  "id": "MN6719",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Жаргалант",
+    "en": "Jargalant",
+    "slug": "jargalant-mn6719"
+  },
+  "code": {
+    "id": "MN6719",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN67",
+    "level": 1,
+    "name": {
+      "local": "Хөвсгөл",
+      "en": "Khovsgol",
+      "slug": "khovsgol-mn67"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.561",
+    "lon": "99.381"
+  },
+  "metadata": {},
+  "source": {}
+}

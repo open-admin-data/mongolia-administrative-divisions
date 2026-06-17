@@ -1,0 +1,45 @@
+{
+  "id": "MN1119",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Сүхбаатар",
+    "en": "Su'xbaatar",
+    "slug": "suxbaatar-mn1119"
+  },
+  "code": {
+    "id": "MN1119",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN11",
+    "level": 1,
+    "name": {
+      "local": "Улаанбаатар",
+      "en": "Ulaanbaatar",
+      "slug": "ulaanbaatar-mn11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN11",
+      "level": 1,
+      "name": {
+        "local": "Улаанбаатар",
+        "en": "Ulaanbaatar",
+        "slug": "ulaanbaatar-mn11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.052",
+    "lon": "106.967"
+  },
+  "metadata": {},
+  "source": {}
+}

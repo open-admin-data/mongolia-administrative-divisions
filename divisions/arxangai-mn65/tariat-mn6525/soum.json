@@ -1,0 +1,45 @@
+{
+  "id": "MN6525",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Тариат",
+    "en": "Tariat",
+    "slug": "tariat-mn6525"
+  },
+  "code": {
+    "id": "MN6525",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN65",
+    "level": 1,
+    "name": {
+      "local": "Архангай",
+      "en": "Arxangai",
+      "slug": "arxangai-mn65"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN65",
+      "level": 1,
+      "name": {
+        "local": "Архангай",
+        "en": "Arxangai",
+        "slug": "arxangai-mn65"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.242",
+    "lon": "99.755"
+  },
+  "metadata": {},
+  "source": {}
+}

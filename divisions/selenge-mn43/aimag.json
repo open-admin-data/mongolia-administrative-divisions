@@ -1,0 +1,33 @@
+{
+  "id": "MN43",
+  "level": 1,
+  "level_name": {
+    "local": "Аймаг",
+    "en": "Aimag"
+  },
+  "name": {
+    "local": "Сэлэнгэ",
+    "en": "Selenge",
+    "slug": "selenge-mn43"
+  },
+  "code": {
+    "id": "MN43",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "soum": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.505",
+    "lon": "107.549"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mn/aimags/selenge-mn43/",
+    "api": "https://openadmindata.org/api/mn/"
+  }
+}

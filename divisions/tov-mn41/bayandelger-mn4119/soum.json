@@ -1,0 +1,45 @@
+{
+  "id": "MN4119",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Баяндэлгэр",
+    "en": "Bayandelger",
+    "slug": "bayandelger-mn4119"
+  },
+  "code": {
+    "id": "MN4119",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN41",
+    "level": 1,
+    "name": {
+      "local": "Төв",
+      "en": "To'v",
+      "slug": "tov-mn41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN41",
+      "level": 1,
+      "name": {
+        "local": "Төв",
+        "en": "To'v",
+        "slug": "tov-mn41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.837",
+    "lon": "108.118"
+  },
+  "metadata": {},
+  "source": {}
+}

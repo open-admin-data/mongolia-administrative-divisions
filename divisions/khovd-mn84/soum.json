@@ -1,0 +1,767 @@
+[
+  {
+    "id": "MN8404",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Алтай",
+      "en": "Altai",
+      "slug": "altai-mn8404"
+    },
+    "code": {
+      "id": "MN8404",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN84",
+      "level": 1,
+      "name": {
+        "local": "Ховд",
+        "en": "Khovd",
+        "slug": "khovd-mn84"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN84",
+        "level": 1,
+        "name": {
+          "local": "Ховд",
+          "en": "Khovd",
+          "slug": "khovd-mn84"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.718",
+      "lon": "92.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8407",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Булган",
+      "en": "Bulgan",
+      "slug": "bulgan-mn8407"
+    },
+    "code": {
+      "id": "MN8407",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN84",
+      "level": 1,
+      "name": {
+        "local": "Ховд",
+        "en": "Khovd",
+        "slug": "khovd-mn84"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN84",
+        "level": 1,
+        "name": {
+          "local": "Ховд",
+          "en": "Khovd",
+          "slug": "khovd-mn84"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.923",
+      "lon": "91.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8410",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Буянт",
+      "en": "Buyant",
+      "slug": "buyant-mn8410"
+    },
+    "code": {
+      "id": "MN8410",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN84",
+      "level": 1,
+      "name": {
+        "local": "Ховд",
+        "en": "Khovd",
+        "slug": "khovd-mn84"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN84",
+        "level": 1,
+        "name": {
+          "local": "Ховд",
+          "en": "Khovd",
+          "slug": "khovd-mn84"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.985",
+      "lon": "92.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8443",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Цэцэг",
+      "en": "Ceceg",
+      "slug": "ceceg-mn8443"
+    },
+    "code": {
+      "id": "MN8443",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN84",
+      "level": 1,
+      "name": {
+        "local": "Ховд",
+        "en": "Khovd",
+        "slug": "khovd-mn84"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN84",
+        "level": 1,
+        "name": {
+          "local": "Ховд",
+          "en": "Khovd",
+          "slug": "khovd-mn84"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.341",
+      "lon": "93.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8446",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Чандмань",
+      "en": "Chandmani",
+      "slug": "chandmani-mn8446"
+    },
+    "code": {
+      "id": "MN8446",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN84",
+      "level": 1,
+      "name": {
+        "local": "Ховд",
+        "en": "Khovd",
+        "slug": "khovd-mn84"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN84",
+        "level": 1,
+        "name": {
+          "local": "Ховд",
+          "en": "Khovd",
+          "slug": "khovd-mn84"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.753",
+      "lon": "92.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8413",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Дарви",
+      "en": "Darvi",
+      "slug": "darvi-mn8413"
+    },
+    "code": {
+      "id": "MN8413",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN84",
+      "level": 1,
+      "name": {
+        "local": "Ховд",
+        "en": "Khovd",
+        "slug": "khovd-mn84"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN84",
+        "level": 1,
+        "name": {
+          "local": "Ховд",
+          "en": "Khovd",
+          "slug": "khovd-mn84"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.086",
+      "lon": "93.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8416",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Дөргөн",
+      "en": "Do'rgon",
+      "slug": "dorgon-mn8416"
+    },
+    "code": {
+      "id": "MN8416",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN84",
+      "level": 1,
+      "name": {
+        "local": "Ховд",
+        "en": "Khovd",
+        "slug": "khovd-mn84"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN84",
+        "level": 1,
+        "name": {
+          "local": "Ховд",
+          "en": "Khovd",
+          "slug": "khovd-mn84"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.327",
+      "lon": "93.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8419",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Дуут",
+      "en": "Duut",
+      "slug": "duut-mn8419"
+    },
+    "code": {
+      "id": "MN8419",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN84",
+      "level": 1,
+      "name": {
+        "local": "Ховд",
+        "en": "Khovd",
+        "slug": "khovd-mn84"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN84",
+        "level": 1,
+        "name": {
+          "local": "Ховд",
+          "en": "Khovd",
+          "slug": "khovd-mn84"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.534",
+      "lon": "91.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8449",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Эрдэнэбүрэн",
+      "en": "Erdenebu'ren",
+      "slug": "erdeneburen-mn8449"
+    },
+    "code": {
+      "id": "MN8449",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN84",
+      "level": 1,
+      "name": {
+        "local": "Ховд",
+        "en": "Khovd",
+        "slug": "khovd-mn84"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN84",
+        "level": 1,
+        "name": {
+          "local": "Ховд",
+          "en": "Khovd",
+          "slug": "khovd-mn84"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.452",
+      "lon": "91.245"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8401",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Жаргалант",
+      "en": "Jargalant",
+      "slug": "jargalant-mn8401"
+    },
+    "code": {
+      "id": "MN8401",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN84",
+      "level": 1,
+      "name": {
+        "local": "Ховд",
+        "en": "Khovd",
+        "slug": "khovd-mn84"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN84",
+        "level": 1,
+        "name": {
+          "local": "Ховд",
+          "en": "Khovd",
+          "slug": "khovd-mn84"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.006",
+      "lon": "91.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8425",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Манхан",
+      "en": "Manxan",
+      "slug": "manxan-mn8425"
+    },
+    "code": {
+      "id": "MN8425",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN84",
+      "level": 1,
+      "name": {
+        "local": "Ховд",
+        "en": "Khovd",
+        "slug": "khovd-mn84"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN84",
+        "level": 1,
+        "name": {
+          "local": "Ховд",
+          "en": "Khovd",
+          "slug": "khovd-mn84"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.356",
+      "lon": "92.255"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8428",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Мөнххайрхан",
+      "en": "Mo'nxxairxan",
+      "slug": "monxxairxan-mn8428"
+    },
+    "code": {
+      "id": "MN8428",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN84",
+      "level": 1,
+      "name": {
+        "local": "Ховд",
+        "en": "Khovd",
+        "slug": "khovd-mn84"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN84",
+        "level": 1,
+        "name": {
+          "local": "Ховд",
+          "en": "Khovd",
+          "slug": "khovd-mn84"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.997",
+      "lon": "91.79"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8431",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Мөст",
+      "en": "Mo'st",
+      "slug": "most-mn8431"
+    },
+    "code": {
+      "id": "MN8431",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN84",
+      "level": 1,
+      "name": {
+        "local": "Ховд",
+        "en": "Khovd",
+        "slug": "khovd-mn84"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN84",
+        "level": 1,
+        "name": {
+          "local": "Ховд",
+          "en": "Khovd",
+          "slug": "khovd-mn84"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.687",
+      "lon": "92.603"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8434",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Мянгад",
+      "en": "Myangad",
+      "slug": "myangad-mn8434"
+    },
+    "code": {
+      "id": "MN8434",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN84",
+      "level": 1,
+      "name": {
+        "local": "Ховд",
+        "en": "Khovd",
+        "slug": "khovd-mn84"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN84",
+        "level": 1,
+        "name": {
+          "local": "Ховд",
+          "en": "Khovd",
+          "slug": "khovd-mn84"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.561",
+      "lon": "91.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8437",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Үенч",
+      "en": "U'yench",
+      "slug": "uyench-mn8437"
+    },
+    "code": {
+      "id": "MN8437",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN84",
+      "level": 1,
+      "name": {
+        "local": "Ховд",
+        "en": "Khovd",
+        "slug": "khovd-mn84"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN84",
+        "level": 1,
+        "name": {
+          "local": "Ховд",
+          "en": "Khovd",
+          "slug": "khovd-mn84"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.883",
+      "lon": "91.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8440",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Ховд",
+      "en": "Xovd",
+      "slug": "xovd-mn8440"
+    },
+    "code": {
+      "id": "MN8440",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN84",
+      "level": 1,
+      "name": {
+        "local": "Ховд",
+        "en": "Khovd",
+        "slug": "khovd-mn84"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN84",
+        "level": 1,
+        "name": {
+          "local": "Ховд",
+          "en": "Khovd",
+          "slug": "khovd-mn84"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.032",
+      "lon": "91.279"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8422",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Зэрэг",
+      "en": "Zereg",
+      "slug": "zereg-mn8422"
+    },
+    "code": {
+      "id": "MN8422",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN84",
+      "level": 1,
+      "name": {
+        "local": "Ховд",
+        "en": "Khovd",
+        "slug": "khovd-mn84"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN84",
+        "level": 1,
+        "name": {
+          "local": "Ховд",
+          "en": "Khovd",
+          "slug": "khovd-mn84"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.136",
+      "lon": "92.811"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

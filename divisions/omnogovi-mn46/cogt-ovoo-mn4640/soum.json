@@ -1,0 +1,45 @@
+{
+  "id": "MN4640",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Цогт-Овоо",
+    "en": "Cogt-Ovoo",
+    "slug": "cogt-ovoo-mn4640"
+  },
+  "code": {
+    "id": "MN4640",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN46",
+    "level": 1,
+    "name": {
+      "local": "Өмнөговь",
+      "en": "Omnogovi",
+      "slug": "omnogovi-mn46"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN46",
+      "level": 1,
+      "name": {
+        "local": "Өмнөговь",
+        "en": "Omnogovi",
+        "slug": "omnogovi-mn46"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.334",
+    "lon": "105.122"
+  },
+  "metadata": {},
+  "source": {}
+}

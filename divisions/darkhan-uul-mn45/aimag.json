@@ -1,0 +1,33 @@
+{
+  "id": "MN45",
+  "level": 1,
+  "level_name": {
+    "local": "Аймаг",
+    "en": "Aimag"
+  },
+  "name": {
+    "local": "Дархан-Уул",
+    "en": "Darkhan-Uul",
+    "slug": "darkhan-uul-mn45"
+  },
+  "code": {
+    "id": "MN45",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "soum": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.523",
+    "lon": "106.16"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mn/aimags/darkhan-uul-mn45/",
+    "api": "https://openadmindata.org/api/mn/"
+  }
+}

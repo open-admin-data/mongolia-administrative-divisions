@@ -1,0 +1,33 @@
+{
+  "id": "MN65",
+  "level": 1,
+  "level_name": {
+    "local": "Аймаг",
+    "en": "Aimag"
+  },
+  "name": {
+    "local": "Архангай",
+    "en": "Arxangai",
+    "slug": "arxangai-mn65"
+  },
+  "code": {
+    "id": "MN65",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "soum": 19
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.993",
+    "lon": "100.518"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mn/aimags/arxangai-mn65/",
+    "api": "https://openadmindata.org/api/mn/"
+  }
+}

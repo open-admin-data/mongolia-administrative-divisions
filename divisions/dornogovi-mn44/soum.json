@@ -1,0 +1,632 @@
+[
+  {
+    "id": "MN4404",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Айраг",
+      "en": "Airag",
+      "slug": "airag-mn4404"
+    },
+    "code": {
+      "id": "MN4404",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN44",
+      "level": 1,
+      "name": {
+        "local": "Дорноговь",
+        "en": "Dornogovi",
+        "slug": "dornogovi-mn44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN44",
+        "level": 1,
+        "name": {
+          "local": "Дорноговь",
+          "en": "Dornogovi",
+          "slug": "dornogovi-mn44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.639",
+      "lon": "109.449"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4407",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Алтанширээ",
+      "en": "Altanshiree",
+      "slug": "altanshiree-mn4407"
+    },
+    "code": {
+      "id": "MN4407",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN44",
+      "level": 1,
+      "name": {
+        "local": "Дорноговь",
+        "en": "Dornogovi",
+        "slug": "dornogovi-mn44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN44",
+        "level": 1,
+        "name": {
+          "local": "Дорноговь",
+          "en": "Dornogovi",
+          "slug": "dornogovi-mn44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.536",
+      "lon": "110.486"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4410",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Даланжаргалан",
+      "en": "Dalanjargalan",
+      "slug": "dalanjargalan-mn4410"
+    },
+    "code": {
+      "id": "MN4410",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN44",
+      "level": 1,
+      "name": {
+        "local": "Дорноговь",
+        "en": "Dornogovi",
+        "slug": "dornogovi-mn44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN44",
+        "level": 1,
+        "name": {
+          "local": "Дорноговь",
+          "en": "Dornogovi",
+          "slug": "dornogovi-mn44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.011",
+      "lon": "109.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4413",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Дэлгэрэх",
+      "en": "Delgerex",
+      "slug": "delgerex-mn4413"
+    },
+    "code": {
+      "id": "MN4413",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN44",
+      "level": 1,
+      "name": {
+        "local": "Дорноговь",
+        "en": "Dornogovi",
+        "slug": "dornogovi-mn44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN44",
+        "level": 1,
+        "name": {
+          "local": "Дорноговь",
+          "en": "Dornogovi",
+          "slug": "dornogovi-mn44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.846",
+      "lon": "111.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4440",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Эрдэнэ",
+      "en": "Erdene",
+      "slug": "erdene-mn4440"
+    },
+    "code": {
+      "id": "MN4440",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN44",
+      "level": 1,
+      "name": {
+        "local": "Дорноговь",
+        "en": "Dornogovi",
+        "slug": "dornogovi-mn44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN44",
+        "level": 1,
+        "name": {
+          "local": "Дорноговь",
+          "en": "Dornogovi",
+          "slug": "dornogovi-mn44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.181",
+      "lon": "111.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4419",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Иххэт",
+      "en": "Ix xet",
+      "slug": "ix-xet-mn4419"
+    },
+    "code": {
+      "id": "MN4419",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN44",
+      "level": 1,
+      "name": {
+        "local": "Дорноговь",
+        "en": "Dornogovi",
+        "slug": "dornogovi-mn44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN44",
+        "level": 1,
+        "name": {
+          "local": "Дорноговь",
+          "en": "Dornogovi",
+          "slug": "dornogovi-mn44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.157",
+      "lon": "110.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4422",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Мандах",
+      "en": "Mandax",
+      "slug": "mandax-mn4422"
+    },
+    "code": {
+      "id": "MN4422",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN44",
+      "level": 1,
+      "name": {
+        "local": "Дорноговь",
+        "en": "Dornogovi",
+        "slug": "dornogovi-mn44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN44",
+        "level": 1,
+        "name": {
+          "local": "Дорноговь",
+          "en": "Dornogovi",
+          "slug": "dornogovi-mn44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.182",
+      "lon": "108.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4425",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Өргөн",
+      "en": "O'rgon",
+      "slug": "orgon-mn4425"
+    },
+    "code": {
+      "id": "MN4425",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN44",
+      "level": 1,
+      "name": {
+        "local": "Дорноговь",
+        "en": "Dornogovi",
+        "slug": "dornogovi-mn44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN44",
+        "level": 1,
+        "name": {
+          "local": "Дорноговь",
+          "en": "Dornogovi",
+          "slug": "dornogovi-mn44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.045",
+      "lon": "111.203"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4401",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Сайншанд",
+      "en": "Sainshand",
+      "slug": "sainshand-mn4401"
+    },
+    "code": {
+      "id": "MN4401",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN44",
+      "level": 1,
+      "name": {
+        "local": "Дорноговь",
+        "en": "Dornogovi",
+        "slug": "dornogovi-mn44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN44",
+        "level": 1,
+        "name": {
+          "local": "Дорноговь",
+          "en": "Dornogovi",
+          "slug": "dornogovi-mn44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.618",
+      "lon": "109.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4428",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Сайхандулаан",
+      "en": "Saixandulaan",
+      "slug": "saixandulaan-mn4428"
+    },
+    "code": {
+      "id": "MN4428",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN44",
+      "level": 1,
+      "name": {
+        "local": "Дорноговь",
+        "en": "Dornogovi",
+        "slug": "dornogovi-mn44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN44",
+        "level": 1,
+        "name": {
+          "local": "Дорноговь",
+          "en": "Dornogovi",
+          "slug": "dornogovi-mn44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.784",
+      "lon": "109.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4431",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Улаанбадрах",
+      "en": "Ulaanbadrax",
+      "slug": "ulaanbadrax-mn4431"
+    },
+    "code": {
+      "id": "MN4431",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN44",
+      "level": 1,
+      "name": {
+        "local": "Дорноговь",
+        "en": "Dornogovi",
+        "slug": "dornogovi-mn44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN44",
+        "level": 1,
+        "name": {
+          "local": "Дорноговь",
+          "en": "Dornogovi",
+          "slug": "dornogovi-mn44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.957",
+      "lon": "110.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4434",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Хатанбулаг",
+      "en": "Xatanbulag",
+      "slug": "xatanbulag-mn4434"
+    },
+    "code": {
+      "id": "MN4434",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN44",
+      "level": 1,
+      "name": {
+        "local": "Дорноговь",
+        "en": "Dornogovi",
+        "slug": "dornogovi-mn44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN44",
+        "level": 1,
+        "name": {
+          "local": "Дорноговь",
+          "en": "Dornogovi",
+          "slug": "dornogovi-mn44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.022",
+      "lon": "109.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4437",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Хөвсгөл",
+      "en": "Xo'vsgol",
+      "slug": "xovsgol-mn4437"
+    },
+    "code": {
+      "id": "MN4437",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN44",
+      "level": 1,
+      "name": {
+        "local": "Дорноговь",
+        "en": "Dornogovi",
+        "slug": "dornogovi-mn44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN44",
+        "level": 1,
+        "name": {
+          "local": "Дорноговь",
+          "en": "Dornogovi",
+          "slug": "dornogovi-mn44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.418",
+      "lon": "109.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN4416",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Замын-Үүд",
+      "en": "Zamyn U'ud",
+      "slug": "zamyn-uud-mn4416"
+    },
+    "code": {
+      "id": "MN4416",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN44",
+      "level": 1,
+      "name": {
+        "local": "Дорноговь",
+        "en": "Dornogovi",
+        "slug": "dornogovi-mn44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN44",
+        "level": 1,
+        "name": {
+          "local": "Дорноговь",
+          "en": "Dornogovi",
+          "slug": "dornogovi-mn44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.803",
+      "lon": "111.842"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

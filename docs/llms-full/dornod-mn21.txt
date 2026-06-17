@@ -1,0 +1,79 @@
+# Dornod — Mongolia Administrative Divisions
+
+> 14 soums
+> Code: MN21
+> Coordinates: 48.274, 114.158
+> Last updated: 2026-06-17. License: CC-BY-4.0.
+
+## Soums
+
+### Баян-Уул (Bayan-Uul)
+
+Code: MN2110, Coordinates: 49.077, 112.628
+
+
+### Баяндун (Bayandun)
+
+Code: MN2104, Coordinates: 49.401, 113.328
+
+
+### Баянтүмэн (Bayantu&#39;men)
+
+Code: MN2107, Coordinates: 48.046, 115.129
+
+
+### Булган (Bulgan)
+
+Code: MN2113, Coordinates: 47.6, 114.275
+
+
+### Цагаан-Овоо (Cagaan-Ovoo)
+
+Code: MN2134, Coordinates: 48.411, 113.203
+
+
+### Чойбалсан (Choibalsan)
+
+Code: MN2137, Coordinates: 48.89, 115.491
+
+
+### Чулуунхороот (Chuluunxoroot)
+
+Code: MN2140, Coordinates: 49.879, 115.612
+
+
+### Дашбалбар (Dashbalbar)
+
+Code: MN2119, Coordinates: 49.67, 114.198
+
+
+### Гурванзагал (Gurvanzagal)
+
+Code: MN2116, Coordinates: 49.242, 115.007
+
+
+### Хэрлэн (Herlen)
+
+Code: MN2101, Coordinates: 48.059, 114.572
+
+
+### Матад (Matad)
+
+Code: MN2122, Coordinates: 47.107, 115.704
+
+
+### Сэргэлэн (Sergelen)
+
+Code: MN2125, Coordinates: 48.634, 114.113
+
+
+### Халхгол (Xalx gol)
+
+Code: MN2128, Coordinates: 47.201, 118.339
+
+
+### Хөлөнбуйр (Xo&#39;lonbuir)
+
+Code: MN2131, Coordinates: 47.93, 113.032
+
+

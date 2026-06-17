@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite as below"
+type: dataset
+authors:
+  - name: "jakkrapongt"
+title: "Mongolia Administrative Divisions Dataset"
+version: "2026.06"
+date-released: "2026-06-17"
+url: "https://github.com/open-admin-data/mongolia-administrative-divisions"
+repository-code: "https://github.com/open-admin-data/mongolia-administrative-divisions"
+license: CC-BY-4.0
+keywords:
+  - mongolia
+  - administrative-divisions
+  - geography
+  - open-data
+  - dataset
+  - multilingual
+abstract: >
+  Open dataset of Mongolia's administrative hierarchy:
+  22 aimags, 339 soums.
+  Bilingual with coordinates and postal codes where available.

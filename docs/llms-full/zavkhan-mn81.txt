@@ -1,0 +1,129 @@
+# Zavkhan — Mongolia Administrative Divisions
+
+> 24 soums
+> Code: MN81
+> Coordinates: 48.305, 96.239
+> Last updated: 2026-06-17. License: CC-BY-4.0.
+
+## Soums
+
+### Алдархаан (Aldarxaan)
+
+Code: MN8104, Coordinates: 47.728, 96.33
+
+
+### Асгат (Asgat)
+
+Code: MN8107, Coordinates: 49.508, 96.723
+
+
+### Баянтэс (Bayantes)
+
+Code: MN8110, Coordinates: 49.771, 96.334
+
+
+### Баянхайрхан (Bayanxairxan)
+
+Code: MN8113, Coordinates: 49.366, 96.284
+
+
+### Цагаанчулуут (Cagaanchuluut)
+
+Code: MN8158, Coordinates: 47.13, 96.643
+
+
+### Цагаанхайрхан (Cagaanxairxan)
+
+Code: MN8155, Coordinates: 47.413, 96.607
+
+
+### Цэцэн-Уул (Cecen-Uul)
+
+Code: MN8161, Coordinates: 48.579, 95.943
+
+
+### Дөрвөлжин (Do&#39;rvoljin)
+
+Code: MN8116, Coordinates: 48.049, 93.866
+
+
+### Эрдэнэхайрхан (Erdenexairxan)
+
+Code: MN8167, Coordinates: 48.167, 95.937
+
+
+### Идэр (Ider)
+
+Code: MN8122, Coordinates: 48.187, 97.539
+
+
+### Их-Уул (Ix-Uul)
+
+Code: MN8125, Coordinates: 48.694, 98.817
+
+
+### Нөмрөг (No&#39;mrog)
+
+Code: MN8128, Coordinates: 48.889, 96.973
+
+
+### Отгон (Otgon)
+
+Code: MN8131, Coordinates: 47.271, 97.804
+
+
+### Сантмаргац (Santmargac)
+
+Code: MN8134, Coordinates: 48.601, 95.116
+
+
+### Шилүүстэй (Shilu&#39;ustei)
+
+Code: MN8164, Coordinates: 46.971, 97.199
+
+
+### Сонгино (Songino)
+
+Code: MN8137, Coordinates: 48.989, 95.888
+
+
+### Тэлмэн (Telmen)
+
+Code: MN8146, Coordinates: 48.783, 97.618
+
+
+### Тэс (Tes)
+
+Code: MN8149, Coordinates: 49.611, 95.613
+
+
+### Тосонцэнгэл (Tosoncengel)
+
+Code: MN8140, Coordinates: 48.497, 98.121
+
+
+### Түдэвтэй (Tu&#39;devtei)
+
+Code: MN8143, Coordinates: 48.853, 96.378
+
+
+### Улиастай (Uliastai)
+
+Code: MN8101, Coordinates: 47.747, 96.855
+
+
+### Ургамал (Urgamal)
+
+Code: MN8152, Coordinates: 48.466, 94.221
+
+
+### Яруу (Yaruu)
+
+Code: MN8170, Coordinates: 48.157, 96.758
+
+
+### Завханмандал (Zavxanmandal)
+
+Code: MN8119, Coordinates: 48.14, 94.898
+
+

@@ -1,0 +1,79 @@
+# Dornogovi — Mongolia Administrative Divisions
+
+> 14 soums
+> Code: MN44
+> Coordinates: 44.52, 109.611
+> Last updated: 2026-06-17. License: CC-BY-4.0.
+
+## Soums
+
+### Айраг (Airag)
+
+Code: MN4404, Coordinates: 45.639, 109.449
+
+
+### Алтанширээ (Altanshiree)
+
+Code: MN4407, Coordinates: 45.536, 110.486
+
+
+### Даланжаргалан (Dalanjargalan)
+
+Code: MN4410, Coordinates: 46.011, 109.035
+
+
+### Дэлгэрэх (Delgerex)
+
+Code: MN4413, Coordinates: 45.846, 111.301
+
+
+### Эрдэнэ (Erdene)
+
+Code: MN4440, Coordinates: 44.181, 111.022
+
+
+### Иххэт (Ix xet)
+
+Code: MN4419, Coordinates: 46.157, 110.147
+
+
+### Мандах (Mandax)
+
+Code: MN4422, Coordinates: 44.182, 108.465
+
+
+### Өргөн (O&#39;rgon)
+
+Code: MN4425, Coordinates: 45.045, 111.203
+
+
+### Сайншанд (Sainshand)
+
+Code: MN4401, Coordinates: 44.618, 109.95
+
+
+### Сайхандулаан (Saixandulaan)
+
+Code: MN4428, Coordinates: 44.784, 109.152
+
+
+### Улаанбадрах (Ulaanbadrax)
+
+Code: MN4431, Coordinates: 43.957, 110.219
+
+
+### Хатанбулаг (Xatanbulag)
+
+Code: MN4434, Coordinates: 43.022, 109.134
+
+
+### Хөвсгөл (Xo&#39;vsgol)
+
+Code: MN4437, Coordinates: 43.418, 109.936
+
+
+### Замын-Үүд (Zamyn U&#39;ud)
+
+Code: MN4416, Coordinates: 43.803, 111.842
+
+

@@ -1,0 +1,731 @@
+{
+  "_attribution": "Data from Open Admin Data (https://openadmindata.org/mn/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/mongolia-administrative-divisions",
+  "data": [
+    {
+      "id": "MN11",
+      "level": 1,
+      "level_name": {
+        "local": "Аймаг",
+        "en": "Aimag"
+      },
+      "name": {
+        "local": "Улаанбаатар",
+        "en": "Ulaanbaatar",
+        "slug": "ulaanbaatar-mn11"
+      },
+      "code": {
+        "id": "MN11",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "soum": 9
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "47.959",
+        "lon": "107.061"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/mn/aimags/ulaanbaatar-mn11/",
+        "api": "https://openadmindata.org/api/mn/"
+      }
+    },
+    {
+      "id": "MN21",
+      "level": 1,
+      "level_name": {
+        "local": "Аймаг",
+        "en": "Aimag"
+      },
+      "name": {
+        "local": "Дорнод",
+        "en": "Dornod",
+        "slug": "dornod-mn21"
+      },
+      "code": {
+        "id": "MN21",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "soum": 14
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "48.274",
+        "lon": "114.158"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/mn/aimags/dornod-mn21/",
+        "api": "https://openadmindata.org/api/mn/"
+      }
+    },
+    {
+      "id": "MN22",
+      "level": 1,
+      "level_name": {
+        "local": "Аймаг",
+        "en": "Aimag"
+      },
+      "name": {
+        "local": "Сүхбаатар",
+        "en": "Sukhbaatar",
+        "slug": "sukhbaatar-mn22"
+      },
+      "code": {
+        "id": "MN22",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "soum": 13
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "46.278",
+        "lon": "113.901"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/mn/aimags/sukhbaatar-mn22/",
+        "api": "https://openadmindata.org/api/mn/"
+      }
+    },
+    {
+      "id": "MN23",
+      "level": 1,
+      "level_name": {
+        "local": "Аймаг",
+        "en": "Aimag"
+      },
+      "name": {
+        "local": "Хэнтий",
+        "en": "Hentii",
+        "slug": "hentii-mn23"
+      },
+      "code": {
+        "id": "MN23",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "soum": 18
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "47.735",
+        "lon": "110.395"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/mn/aimags/hentii-mn23/",
+        "api": "https://openadmindata.org/api/mn/"
+      }
+    },
+    {
+      "id": "MN41",
+      "level": 1,
+      "level_name": {
+        "local": "Аймаг",
+        "en": "Aimag"
+      },
+      "name": {
+        "local": "Төв",
+        "en": "To'v",
+        "slug": "tov-mn41"
+      },
+      "code": {
+        "id": "MN41",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "soum": 27
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "47.773",
+        "lon": "105.623"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/mn/aimags/tov-mn41/",
+        "api": "https://openadmindata.org/api/mn/"
+      }
+    },
+    {
+      "id": "MN42",
+      "level": 1,
+      "level_name": {
+        "local": "Аймаг",
+        "en": "Aimag"
+      },
+      "name": {
+        "local": "Говьсүмбэр",
+        "en": "Govisumber",
+        "slug": "govisumber-mn42"
+      },
+      "code": {
+        "id": "MN42",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "soum": 3
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "46.457",
+        "lon": "108.581"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/mn/aimags/govisumber-mn42/",
+        "api": "https://openadmindata.org/api/mn/"
+      }
+    },
+    {
+      "id": "MN43",
+      "level": 1,
+      "level_name": {
+        "local": "Аймаг",
+        "en": "Aimag"
+      },
+      "name": {
+        "local": "Сэлэнгэ",
+        "en": "Selenge",
+        "slug": "selenge-mn43"
+      },
+      "code": {
+        "id": "MN43",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "soum": 17
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "49.505",
+        "lon": "107.549"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/mn/aimags/selenge-mn43/",
+        "api": "https://openadmindata.org/api/mn/"
+      }
+    },
+    {
+      "id": "MN44",
+      "level": 1,
+      "level_name": {
+        "local": "Аймаг",
+        "en": "Aimag"
+      },
+      "name": {
+        "local": "Дорноговь",
+        "en": "Dornogovi",
+        "slug": "dornogovi-mn44"
+      },
+      "code": {
+        "id": "MN44",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "soum": 14
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "44.52",
+        "lon": "109.611"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/mn/aimags/dornogovi-mn44/",
+        "api": "https://openadmindata.org/api/mn/"
+      }
+    },
+    {
+      "id": "MN45",
+      "level": 1,
+      "level_name": {
+        "local": "Аймаг",
+        "en": "Aimag"
+      },
+      "name": {
+        "local": "Дархан-Уул",
+        "en": "Darkhan-Uul",
+        "slug": "darkhan-uul-mn45"
+      },
+      "code": {
+        "id": "MN45",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "soum": 4
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "49.523",
+        "lon": "106.16"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/mn/aimags/darkhan-uul-mn45/",
+        "api": "https://openadmindata.org/api/mn/"
+      }
+    },
+    {
+      "id": "MN46",
+      "level": 1,
+      "level_name": {
+        "local": "Аймаг",
+        "en": "Aimag"
+      },
+      "name": {
+        "local": "Өмнөговь",
+        "en": "Omnogovi",
+        "slug": "omnogovi-mn46"
+      },
+      "code": {
+        "id": "MN46",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "soum": 15
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "43.408",
+        "lon": "103.736"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/mn/aimags/omnogovi-mn46/",
+        "api": "https://openadmindata.org/api/mn/"
+      }
+    },
+    {
+      "id": "MN48",
+      "level": 1,
+      "level_name": {
+        "local": "Аймаг",
+        "en": "Aimag"
+      },
+      "name": {
+        "local": "Дундговь",
+        "en": "Dundgovi",
+        "slug": "dundgovi-mn48"
+      },
+      "code": {
+        "id": "MN48",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "soum": 15
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "45.481",
+        "lon": "106.079"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/mn/aimags/dundgovi-mn48/",
+        "api": "https://openadmindata.org/api/mn/"
+      }
+    },
+    {
+      "id": "MN61",
+      "level": 1,
+      "level_name": {
+        "local": "Аймаг",
+        "en": "Aimag"
+      },
+      "name": {
+        "local": "Орхон",
+        "en": "Orkhon",
+        "slug": "orkhon-mn61"
+      },
+      "code": {
+        "id": "MN61",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "soum": 2
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "49.041",
+        "lon": "104.292"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/mn/aimags/orkhon-mn61/",
+        "api": "https://openadmindata.org/api/mn/"
+      }
+    },
+    {
+      "id": "MN62",
+      "level": 1,
+      "level_name": {
+        "local": "Аймаг",
+        "en": "Aimag"
+      },
+      "name": {
+        "local": "Өвөрхангай",
+        "en": "Ovorkhangai",
+        "slug": "ovorkhangai-mn62"
+      },
+      "code": {
+        "id": "MN62",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "soum": 19
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "45.735",
+        "lon": "102.526"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/mn/aimags/ovorkhangai-mn62/",
+        "api": "https://openadmindata.org/api/mn/"
+      }
+    },
+    {
+      "id": "MN63",
+      "level": 1,
+      "level_name": {
+        "local": "Аймаг",
+        "en": "Aimag"
+      },
+      "name": {
+        "local": "Булган",
+        "en": "Bulgan",
+        "slug": "bulgan-mn63"
+      },
+      "code": {
+        "id": "MN63",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "soum": 16
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "48.836",
+        "lon": "103.39"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/mn/aimags/bulgan-mn63/",
+        "api": "https://openadmindata.org/api/mn/"
+      }
+    },
+    {
+      "id": "MN64",
+      "level": 1,
+      "level_name": {
+        "local": "Аймаг",
+        "en": "Aimag"
+      },
+      "name": {
+        "local": "Баянхонгор",
+        "en": "Bayankhongor",
+        "slug": "bayankhongor-mn64"
+      },
+      "code": {
+        "id": "MN64",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "soum": 20
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "45.172",
+        "lon": "99.749"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/mn/aimags/bayankhongor-mn64/",
+        "api": "https://openadmindata.org/api/mn/"
+      }
+    },
+    {
+      "id": "MN65",
+      "level": 1,
+      "level_name": {
+        "local": "Аймаг",
+        "en": "Aimag"
+      },
+      "name": {
+        "local": "Архангай",
+        "en": "Arxangai",
+        "slug": "arxangai-mn65"
+      },
+      "code": {
+        "id": "MN65",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "soum": 19
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "47.993",
+        "lon": "100.518"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/mn/aimags/arxangai-mn65/",
+        "api": "https://openadmindata.org/api/mn/"
+      }
+    },
+    {
+      "id": "MN67",
+      "level": 1,
+      "level_name": {
+        "local": "Аймаг",
+        "en": "Aimag"
+      },
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      },
+      "code": {
+        "id": "MN67",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "soum": 23
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "50.202",
+        "lon": "100.255"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/mn/aimags/khovsgol-mn67/",
+        "api": "https://openadmindata.org/api/mn/"
+      }
+    },
+    {
+      "id": "MN81",
+      "level": 1,
+      "level_name": {
+        "local": "Аймаг",
+        "en": "Aimag"
+      },
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      },
+      "code": {
+        "id": "MN81",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "soum": 24
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "48.305",
+        "lon": "96.239"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/mn/aimags/zavkhan-mn81/",
+        "api": "https://openadmindata.org/api/mn/"
+      }
+    },
+    {
+      "id": "MN82",
+      "level": 1,
+      "level_name": {
+        "local": "Аймаг",
+        "en": "Aimag"
+      },
+      "name": {
+        "local": "Говь-Алтай",
+        "en": "Govi-Altai",
+        "slug": "govi-altai-mn82"
+      },
+      "code": {
+        "id": "MN82",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "soum": 18
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "45.264",
+        "lon": "95.792"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/mn/aimags/govi-altai-mn82/",
+        "api": "https://openadmindata.org/api/mn/"
+      }
+    },
+    {
+      "id": "MN83",
+      "level": 1,
+      "level_name": {
+        "local": "Аймаг",
+        "en": "Aimag"
+      },
+      "name": {
+        "local": "Баян-Өлгий",
+        "en": "Bayan-Olgii",
+        "slug": "bayan-olgii-mn83"
+      },
+      "code": {
+        "id": "MN83",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "soum": 13
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "48.276",
+        "lon": "89.68"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/mn/aimags/bayan-olgii-mn83/",
+        "api": "https://openadmindata.org/api/mn/"
+      }
+    },
+    {
+      "id": "MN84",
+      "level": 1,
+      "level_name": {
+        "local": "Аймаг",
+        "en": "Aimag"
+      },
+      "name": {
+        "local": "Ховд",
+        "en": "Khovd",
+        "slug": "khovd-mn84"
+      },
+      "code": {
+        "id": "MN84",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "soum": 17
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "46.979",
+        "lon": "92.789"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/mn/aimags/khovd-mn84/",
+        "api": "https://openadmindata.org/api/mn/"
+      }
+    },
+    {
+      "id": "MN85",
+      "level": 1,
+      "level_name": {
+        "local": "Аймаг",
+        "en": "Aimag"
+      },
+      "name": {
+        "local": "Увс",
+        "en": "Uvs",
+        "slug": "uvs-mn85"
+      },
+      "code": {
+        "id": "MN85",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "soum": 19
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "49.652",
+        "lon": "92.832"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/mn/aimags/uvs-mn85/",
+        "api": "https://openadmindata.org/api/mn/"
+      }
+    }
+  ]
+}

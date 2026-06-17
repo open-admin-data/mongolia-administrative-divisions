@@ -1,0 +1,45 @@
+{
+  "id": "MN8534",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Өндөрхангай",
+    "en": "O'ndorxangai",
+    "slug": "ondorxangai-mn8534"
+  },
+  "code": {
+    "id": "MN8534",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN85",
+    "level": 1,
+    "name": {
+      "local": "Увс",
+      "en": "Uvs",
+      "slug": "uvs-mn85"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN85",
+      "level": 1,
+      "name": {
+        "local": "Увс",
+        "en": "Uvs",
+        "slug": "uvs-mn85"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.154",
+    "lon": "94.836"
+  },
+  "metadata": {},
+  "source": {}
+}

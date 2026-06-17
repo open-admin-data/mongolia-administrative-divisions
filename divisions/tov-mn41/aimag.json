@@ -1,0 +1,33 @@
+{
+  "id": "MN41",
+  "level": 1,
+  "level_name": {
+    "local": "Аймаг",
+    "en": "Aimag"
+  },
+  "name": {
+    "local": "Төв",
+    "en": "To'v",
+    "slug": "tov-mn41"
+  },
+  "code": {
+    "id": "MN41",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "soum": 27
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.773",
+    "lon": "105.623"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mn/aimags/tov-mn41/",
+    "api": "https://openadmindata.org/api/mn/"
+  }
+}

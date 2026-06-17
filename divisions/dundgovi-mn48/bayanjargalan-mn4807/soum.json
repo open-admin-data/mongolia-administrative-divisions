@@ -1,0 +1,45 @@
+{
+  "id": "MN4807",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Баянжаргалан",
+    "en": "Bayanjargalan",
+    "slug": "bayanjargalan-mn4807"
+  },
+  "code": {
+    "id": "MN4807",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN48",
+    "level": 1,
+    "name": {
+      "local": "Дундговь",
+      "en": "Dundgovi",
+      "slug": "dundgovi-mn48"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN48",
+      "level": 1,
+      "name": {
+        "local": "Дундговь",
+        "en": "Dundgovi",
+        "slug": "dundgovi-mn48"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.775",
+    "lon": "108.111"
+  },
+  "metadata": {},
+  "source": {}
+}

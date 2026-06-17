@@ -1,0 +1,407 @@
+[
+  {
+    "id": "MN1101",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Багануур",
+      "en": "Baganuur",
+      "slug": "baganuur-mn1101"
+    },
+    "code": {
+      "id": "MN1101",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN11",
+      "level": 1,
+      "name": {
+        "local": "Улаанбаатар",
+        "en": "Ulaanbaatar",
+        "slug": "ulaanbaatar-mn11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN11",
+        "level": 1,
+        "name": {
+          "local": "Улаанбаатар",
+          "en": "Ulaanbaatar",
+          "slug": "ulaanbaatar-mn11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.826",
+      "lon": "108.348"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN1104",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Багахангай",
+      "en": "Bagaxangai",
+      "slug": "bagaxangai-mn1104"
+    },
+    "code": {
+      "id": "MN1104",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN11",
+      "level": 1,
+      "name": {
+        "local": "Улаанбаатар",
+        "en": "Ulaanbaatar",
+        "slug": "ulaanbaatar-mn11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN11",
+        "level": 1,
+        "name": {
+          "local": "Улаанбаатар",
+          "en": "Ulaanbaatar",
+          "slug": "ulaanbaatar-mn11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.372",
+      "lon": "107.447"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN1107",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баянгол",
+      "en": "Bayangol",
+      "slug": "bayangol-mn1107"
+    },
+    "code": {
+      "id": "MN1107",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN11",
+      "level": 1,
+      "name": {
+        "local": "Улаанбаатар",
+        "en": "Ulaanbaatar",
+        "slug": "ulaanbaatar-mn11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN11",
+        "level": 1,
+        "name": {
+          "local": "Улаанбаатар",
+          "en": "Ulaanbaatar",
+          "slug": "ulaanbaatar-mn11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.91",
+      "lon": "106.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN1110",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баянзүрх",
+      "en": "Bayanzu'rx",
+      "slug": "bayanzurx-mn1110"
+    },
+    "code": {
+      "id": "MN1110",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN11",
+      "level": 1,
+      "name": {
+        "local": "Улаанбаатар",
+        "en": "Ulaanbaatar",
+        "slug": "ulaanbaatar-mn11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN11",
+        "level": 1,
+        "name": {
+          "local": "Улаанбаатар",
+          "en": "Ulaanbaatar",
+          "slug": "ulaanbaatar-mn11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.965",
+      "lon": "107.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN1125",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Чингэлтэй",
+      "en": "Chingeltei",
+      "slug": "chingeltei-mn1125"
+    },
+    "code": {
+      "id": "MN1125",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN11",
+      "level": 1,
+      "name": {
+        "local": "Улаанбаатар",
+        "en": "Ulaanbaatar",
+        "slug": "ulaanbaatar-mn11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN11",
+        "level": 1,
+        "name": {
+          "local": "Улаанбаатар",
+          "en": "Ulaanbaatar",
+          "slug": "ulaanbaatar-mn11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.027",
+      "lon": "106.889"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN1113",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Налайх",
+      "en": "Nalaix",
+      "slug": "nalaix-mn1113"
+    },
+    "code": {
+      "id": "MN1113",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN11",
+      "level": 1,
+      "name": {
+        "local": "Улаанбаатар",
+        "en": "Ulaanbaatar",
+        "slug": "ulaanbaatar-mn11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN11",
+        "level": 1,
+        "name": {
+          "local": "Улаанбаатар",
+          "en": "Ulaanbaatar",
+          "slug": "ulaanbaatar-mn11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.822",
+      "lon": "107.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN1116",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Сонгинохайрхан",
+      "en": "Songinoxairxan",
+      "slug": "songinoxairxan-mn1116"
+    },
+    "code": {
+      "id": "MN1116",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN11",
+      "level": 1,
+      "name": {
+        "local": "Улаанбаатар",
+        "en": "Ulaanbaatar",
+        "slug": "ulaanbaatar-mn11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN11",
+        "level": 1,
+        "name": {
+          "local": "Улаанбаатар",
+          "en": "Ulaanbaatar",
+          "slug": "ulaanbaatar-mn11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.06",
+      "lon": "106.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN1119",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Сүхбаатар",
+      "en": "Su'xbaatar",
+      "slug": "suxbaatar-mn1119"
+    },
+    "code": {
+      "id": "MN1119",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN11",
+      "level": 1,
+      "name": {
+        "local": "Улаанбаатар",
+        "en": "Ulaanbaatar",
+        "slug": "ulaanbaatar-mn11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN11",
+        "level": 1,
+        "name": {
+          "local": "Улаанбаатар",
+          "en": "Ulaanbaatar",
+          "slug": "ulaanbaatar-mn11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.052",
+      "lon": "106.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN1122",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Хан-Уул",
+      "en": "Xan-Uul",
+      "slug": "xan-uul-mn1122"
+    },
+    "code": {
+      "id": "MN1122",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN11",
+      "level": 1,
+      "name": {
+        "local": "Улаанбаатар",
+        "en": "Ulaanbaatar",
+        "slug": "ulaanbaatar-mn11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN11",
+        "level": 1,
+        "name": {
+          "local": "Улаанбаатар",
+          "en": "Ulaanbaatar",
+          "slug": "ulaanbaatar-mn11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.806",
+      "lon": "106.724"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

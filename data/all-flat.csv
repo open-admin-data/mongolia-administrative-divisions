@@ -1,0 +1,24 @@
+# Data from Open Admin Data (https://openadmindata.org/mn/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/mongolia-administrative-divisions
+id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.aimag,children_count.soum,zip_codes,geo.lat,geo.lon,source_url
+MN11,1,Аймаг,Aimag,Улаанбаатар,Ulaanbaatar,ulaanbaatar-mn11,MN11,,,,,,9,,47.959,107.061,https://openadmindata.org/mn/aimags/ulaanbaatar-mn11/
+MN21,1,Аймаг,Aimag,Дорнод,Dornod,dornod-mn21,MN21,,,,,,14,,48.274,114.158,https://openadmindata.org/mn/aimags/dornod-mn21/
+MN22,1,Аймаг,Aimag,Сүхбаатар,Sukhbaatar,sukhbaatar-mn22,MN22,,,,,,13,,46.278,113.901,https://openadmindata.org/mn/aimags/sukhbaatar-mn22/
+MN23,1,Аймаг,Aimag,Хэнтий,Hentii,hentii-mn23,MN23,,,,,,18,,47.735,110.395,https://openadmindata.org/mn/aimags/hentii-mn23/
+MN41,1,Аймаг,Aimag,Төв,To'v,tov-mn41,MN41,,,,,,27,,47.773,105.623,https://openadmindata.org/mn/aimags/tov-mn41/
+MN42,1,Аймаг,Aimag,Говьсүмбэр,Govisumber,govisumber-mn42,MN42,,,,,,3,,46.457,108.581,https://openadmindata.org/mn/aimags/govisumber-mn42/
+MN43,1,Аймаг,Aimag,Сэлэнгэ,Selenge,selenge-mn43,MN43,,,,,,17,,49.505,107.549,https://openadmindata.org/mn/aimags/selenge-mn43/
+MN44,1,Аймаг,Aimag,Дорноговь,Dornogovi,dornogovi-mn44,MN44,,,,,,14,,44.52,109.611,https://openadmindata.org/mn/aimags/dornogovi-mn44/
+MN45,1,Аймаг,Aimag,Дархан-Уул,Darkhan-Uul,darkhan-uul-mn45,MN45,,,,,,4,,49.523,106.16,https://openadmindata.org/mn/aimags/darkhan-uul-mn45/
+MN46,1,Аймаг,Aimag,Өмнөговь,Omnogovi,omnogovi-mn46,MN46,,,,,,15,,43.408,103.736,https://openadmindata.org/mn/aimags/omnogovi-mn46/
+MN48,1,Аймаг,Aimag,Дундговь,Dundgovi,dundgovi-mn48,MN48,,,,,,15,,45.481,106.079,https://openadmindata.org/mn/aimags/dundgovi-mn48/
+MN61,1,Аймаг,Aimag,Орхон,Orkhon,orkhon-mn61,MN61,,,,,,2,,49.041,104.292,https://openadmindata.org/mn/aimags/orkhon-mn61/
+MN62,1,Аймаг,Aimag,Өвөрхангай,Ovorkhangai,ovorkhangai-mn62,MN62,,,,,,19,,45.735,102.526,https://openadmindata.org/mn/aimags/ovorkhangai-mn62/
+MN63,1,Аймаг,Aimag,Булган,Bulgan,bulgan-mn63,MN63,,,,,,16,,48.836,103.39,https://openadmindata.org/mn/aimags/bulgan-mn63/
+MN64,1,Аймаг,Aimag,Баянхонгор,Bayankhongor,bayankhongor-mn64,MN64,,,,,,20,,45.172,99.749,https://openadmindata.org/mn/aimags/bayankhongor-mn64/
+MN65,1,Аймаг,Aimag,Архангай,Arxangai,arxangai-mn65,MN65,,,,,,19,,47.993,100.518,https://openadmindata.org/mn/aimags/arxangai-mn65/
+MN67,1,Аймаг,Aimag,Хөвсгөл,Khovsgol,khovsgol-mn67,MN67,,,,,,23,,50.202,100.255,https://openadmindata.org/mn/aimags/khovsgol-mn67/
+MN81,1,Аймаг,Aimag,Завхан,Zavkhan,zavkhan-mn81,MN81,,,,,,24,,48.305,96.239,https://openadmindata.org/mn/aimags/zavkhan-mn81/
+MN82,1,Аймаг,Aimag,Говь-Алтай,Govi-Altai,govi-altai-mn82,MN82,,,,,,18,,45.264,95.792,https://openadmindata.org/mn/aimags/govi-altai-mn82/
+MN83,1,Аймаг,Aimag,Баян-Өлгий,Bayan-Olgii,bayan-olgii-mn83,MN83,,,,,,13,,48.276,89.68,https://openadmindata.org/mn/aimags/bayan-olgii-mn83/
+MN84,1,Аймаг,Aimag,Ховд,Khovd,khovd-mn84,MN84,,,,,,17,,46.979,92.789,https://openadmindata.org/mn/aimags/khovd-mn84/
+MN85,1,Аймаг,Aimag,Увс,Uvs,uvs-mn85,MN85,,,,,,19,,49.652,92.832,https://openadmindata.org/mn/aimags/uvs-mn85/

@@ -1,0 +1,45 @@
+{
+  "id": "MN8219",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Дэлгэр",
+    "en": "Delger",
+    "slug": "delger-mn8219"
+  },
+  "code": {
+    "id": "MN8219",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN82",
+    "level": 1,
+    "name": {
+      "local": "Говь-Алтай",
+      "en": "Govi-Altai",
+      "slug": "govi-altai-mn82"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN82",
+      "level": 1,
+      "name": {
+        "local": "Говь-Алтай",
+        "en": "Govi-Altai",
+        "slug": "govi-altai-mn82"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.233",
+    "lon": "97.333"
+  },
+  "metadata": {},
+  "source": {}
+}

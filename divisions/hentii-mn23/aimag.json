@@ -1,0 +1,33 @@
+{
+  "id": "MN23",
+  "level": 1,
+  "level_name": {
+    "local": "Аймаг",
+    "en": "Aimag"
+  },
+  "name": {
+    "local": "Хэнтий",
+    "en": "Hentii",
+    "slug": "hentii-mn23"
+  },
+  "code": {
+    "id": "MN23",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "soum": 18
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.735",
+    "lon": "110.395"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mn/aimags/hentii-mn23/",
+    "api": "https://openadmindata.org/api/mn/"
+  }
+}

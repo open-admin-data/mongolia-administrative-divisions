@@ -1,0 +1,33 @@
+{
+  "id": "MN61",
+  "level": 1,
+  "level_name": {
+    "local": "Аймаг",
+    "en": "Aimag"
+  },
+  "name": {
+    "local": "Орхон",
+    "en": "Orkhon",
+    "slug": "orkhon-mn61"
+  },
+  "code": {
+    "id": "MN61",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "soum": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.041",
+    "lon": "104.292"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mn/aimags/orkhon-mn61/",
+    "api": "https://openadmindata.org/api/mn/"
+  }
+}

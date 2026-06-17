@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "MN8104",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Алдархаан",
+      "en": "Aldarxaan",
+      "slug": "aldarxaan-mn8104"
+    },
+    "code": {
+      "id": "MN8104",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.728",
+      "lon": "96.33"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8107",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Асгат",
+      "en": "Asgat",
+      "slug": "asgat-mn8107"
+    },
+    "code": {
+      "id": "MN8107",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.508",
+      "lon": "96.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8110",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баянтэс",
+      "en": "Bayantes",
+      "slug": "bayantes-mn8110"
+    },
+    "code": {
+      "id": "MN8110",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.771",
+      "lon": "96.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8113",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баянхайрхан",
+      "en": "Bayanxairxan",
+      "slug": "bayanxairxan-mn8113"
+    },
+    "code": {
+      "id": "MN8113",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.366",
+      "lon": "96.284"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8158",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Цагаанчулуут",
+      "en": "Cagaanchuluut",
+      "slug": "cagaanchuluut-mn8158"
+    },
+    "code": {
+      "id": "MN8158",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.13",
+      "lon": "96.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8155",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Цагаанхайрхан",
+      "en": "Cagaanxairxan",
+      "slug": "cagaanxairxan-mn8155"
+    },
+    "code": {
+      "id": "MN8155",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.413",
+      "lon": "96.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8161",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Цэцэн-Уул",
+      "en": "Cecen-Uul",
+      "slug": "cecen-uul-mn8161"
+    },
+    "code": {
+      "id": "MN8161",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.579",
+      "lon": "95.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8116",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Дөрвөлжин",
+      "en": "Do'rvoljin",
+      "slug": "dorvoljin-mn8116"
+    },
+    "code": {
+      "id": "MN8116",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.049",
+      "lon": "93.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8167",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Эрдэнэхайрхан",
+      "en": "Erdenexairxan",
+      "slug": "erdenexairxan-mn8167"
+    },
+    "code": {
+      "id": "MN8167",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.167",
+      "lon": "95.937"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8122",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Идэр",
+      "en": "Ider",
+      "slug": "ider-mn8122"
+    },
+    "code": {
+      "id": "MN8122",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.187",
+      "lon": "97.539"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8125",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Их-Уул",
+      "en": "Ix-Uul",
+      "slug": "ix-uul-mn8125"
+    },
+    "code": {
+      "id": "MN8125",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.694",
+      "lon": "98.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8128",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Нөмрөг",
+      "en": "No'mrog",
+      "slug": "nomrog-mn8128"
+    },
+    "code": {
+      "id": "MN8128",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.889",
+      "lon": "96.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8131",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Отгон",
+      "en": "Otgon",
+      "slug": "otgon-mn8131"
+    },
+    "code": {
+      "id": "MN8131",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.271",
+      "lon": "97.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8134",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Сантмаргац",
+      "en": "Santmargac",
+      "slug": "santmargac-mn8134"
+    },
+    "code": {
+      "id": "MN8134",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.601",
+      "lon": "95.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8164",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Шилүүстэй",
+      "en": "Shilu'ustei",
+      "slug": "shiluustei-mn8164"
+    },
+    "code": {
+      "id": "MN8164",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.971",
+      "lon": "97.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8137",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Сонгино",
+      "en": "Songino",
+      "slug": "songino-mn8137"
+    },
+    "code": {
+      "id": "MN8137",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.989",
+      "lon": "95.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8146",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Тэлмэн",
+      "en": "Telmen",
+      "slug": "telmen-mn8146"
+    },
+    "code": {
+      "id": "MN8146",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.783",
+      "lon": "97.618"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8149",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Тэс",
+      "en": "Tes",
+      "slug": "tes-mn8149"
+    },
+    "code": {
+      "id": "MN8149",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.611",
+      "lon": "95.613"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8140",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Тосонцэнгэл",
+      "en": "Tosoncengel",
+      "slug": "tosoncengel-mn8140"
+    },
+    "code": {
+      "id": "MN8140",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.497",
+      "lon": "98.121"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8143",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Түдэвтэй",
+      "en": "Tu'devtei",
+      "slug": "tudevtei-mn8143"
+    },
+    "code": {
+      "id": "MN8143",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.853",
+      "lon": "96.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8101",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Улиастай",
+      "en": "Uliastai",
+      "slug": "uliastai-mn8101"
+    },
+    "code": {
+      "id": "MN8101",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.747",
+      "lon": "96.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8152",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Ургамал",
+      "en": "Urgamal",
+      "slug": "urgamal-mn8152"
+    },
+    "code": {
+      "id": "MN8152",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.466",
+      "lon": "94.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8170",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Яруу",
+      "en": "Yaruu",
+      "slug": "yaruu-mn8170"
+    },
+    "code": {
+      "id": "MN8170",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.157",
+      "lon": "96.758"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8119",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Завханмандал",
+      "en": "Zavxanmandal",
+      "slug": "zavxanmandal-mn8119"
+    },
+    "code": {
+      "id": "MN8119",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN81",
+      "level": 1,
+      "name": {
+        "local": "Завхан",
+        "en": "Zavkhan",
+        "slug": "zavkhan-mn81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN81",
+        "level": 1,
+        "name": {
+          "local": "Завхан",
+          "en": "Zavkhan",
+          "slug": "zavkhan-mn81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.14",
+      "lon": "94.898"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

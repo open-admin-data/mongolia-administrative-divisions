@@ -1,0 +1,45 @@
+{
+  "id": "MN6501",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Эрдэнэбулган",
+    "en": "Erdenebulgan",
+    "slug": "erdenebulgan-mn6501"
+  },
+  "code": {
+    "id": "MN6501",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN65",
+    "level": 1,
+    "name": {
+      "local": "Архангай",
+      "en": "Arxangai",
+      "slug": "arxangai-mn65"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN65",
+      "level": 1,
+      "name": {
+        "local": "Архангай",
+        "en": "Arxangai",
+        "slug": "arxangai-mn65"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.501",
+    "lon": "101.447"
+  },
+  "metadata": {},
+  "source": {}
+}

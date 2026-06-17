@@ -1,0 +1,99 @@
+# Hentii — Mongolia Administrative Divisions
+
+> 18 soums
+> Code: MN23
+> Coordinates: 47.735, 110.395
+> Last updated: 2026-06-17. License: CC-BY-4.0.
+
+## Soums
+
+### Батноров (Batnorov)
+
+Code: MN2304, Coordinates: 47.975, 111.427
+
+
+### Батширээт (Batshireet)
+
+Code: MN2307, Coordinates: 48.797, 109.824
+
+
+### Баян-Адарга (Bayan-Adraga)
+
+Code: MN2310, Coordinates: 48.491, 111.246
+
+
+### Баян-Овоо (Bayan-Ovoo)
+
+Code: MN2316, Coordinates: 47.725, 111.966
+
+
+### Баянмөнх (Bayanmo&#39;nx)
+
+Code: MN2313, Coordinates: 46.914, 109.668
+
+
+### Баянхутаг (Bayanxutag)
+
+Code: MN2319, Coordinates: 47.205, 111.044
+
+
+### Биндэр (Binder)
+
+Code: MN2322, Coordinates: 48.582, 110.597
+
+
+### Бор-Өндөр (Bor-Ondor)
+
+Code: MN2352, Coordinates: 46.248, 109.401
+
+
+### Цэнхэрмандал (Cenxermandal)
+
+Code: MN2349, Coordinates: 47.906, 108.904
+
+
+### Дадал (Dadal)
+
+Code: MN2328, Coordinates: 49.051, 111.354
+
+
+### Дархан (Darxan)
+
+Code: MN2331, Coordinates: 46.593, 109.54
+
+
+### Дэлгэрхаан (Delgerxaan)
+
+Code: MN2334, Coordinates: 47.292, 108.935
+
+
+### Галшар (Galshir)
+
+Code: MN2325, Coordinates: 46.501, 110.782
+
+
+### Жаргалтхаан (Jargaltxaan)
+
+Code: MN2337, Coordinates: 47.521, 109.442
+
+
+### Мөрөн (Mo&#39;ron)
+
+Code: MN2340, Coordinates: 47.317, 110.207
+
+
+### Норовлин (Norovlin)
+
+Code: MN2343, Coordinates: 48.564, 112.012
+
+
+### Өмнөдэлгэр (O&#39;mnodelger)
+
+Code: MN2346, Coordinates: 48.49, 109.389
+
+
+### Хэрлэн (Xerlen)
+
+Code: MN2301, Coordinates: 47.633, 110.535
+
+

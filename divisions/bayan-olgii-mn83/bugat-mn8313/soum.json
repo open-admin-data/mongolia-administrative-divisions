@@ -1,0 +1,45 @@
+{
+  "id": "MN8313",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Бугат",
+    "en": "Bugat",
+    "slug": "bugat-mn8313"
+  },
+  "code": {
+    "id": "MN8313",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN83",
+    "level": 1,
+    "name": {
+      "local": "Баян-Өлгий",
+      "en": "Bayan-Olgii",
+      "slug": "bayan-olgii-mn83"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN83",
+      "level": 1,
+      "name": {
+        "local": "Баян-Өлгий",
+        "en": "Bayan-Olgii",
+        "slug": "bayan-olgii-mn83"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.007",
+    "lon": "90.078"
+  },
+  "metadata": {},
+  "source": {}
+}

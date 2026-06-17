@@ -1,0 +1,45 @@
+{
+  "id": "MN6416",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Баян-Овоо",
+    "en": "Bayan-Ovoo",
+    "slug": "bayan-ovoo-mn6416"
+  },
+  "code": {
+    "id": "MN6416",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN64",
+    "level": 1,
+    "name": {
+      "local": "Баянхонгор",
+      "en": "Bayankhongor",
+      "slug": "bayankhongor-mn64"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN64",
+      "level": 1,
+      "name": {
+        "local": "Баянхонгор",
+        "en": "Bayankhongor",
+        "slug": "bayankhongor-mn64"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.172",
+    "lon": "100.314"
+  },
+  "metadata": {},
+  "source": {}
+}

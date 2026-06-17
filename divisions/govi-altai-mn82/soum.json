@@ -1,0 +1,812 @@
+[
+  {
+    "id": "MN8204",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Алтай",
+      "en": "Altai",
+      "slug": "altai-mn8204"
+    },
+    "code": {
+      "id": "MN8204",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN82",
+      "level": 1,
+      "name": {
+        "local": "Говь-Алтай",
+        "en": "Govi-Altai",
+        "slug": "govi-altai-mn82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN82",
+        "level": 1,
+        "name": {
+          "local": "Говь-Алтай",
+          "en": "Govi-Altai",
+          "slug": "govi-altai-mn82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.111",
+      "lon": "95.82"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8207",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баян-Уул",
+      "en": "Bayan-Uul",
+      "slug": "bayan-uul-mn8207"
+    },
+    "code": {
+      "id": "MN8207",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN82",
+      "level": 1,
+      "name": {
+        "local": "Говь-Алтай",
+        "en": "Govi-Altai",
+        "slug": "govi-altai-mn82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN82",
+        "level": 1,
+        "name": {
+          "local": "Говь-Алтай",
+          "en": "Govi-Altai",
+          "slug": "govi-altai-mn82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.162",
+      "lon": "95.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8210",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Бигэр",
+      "en": "Biger",
+      "slug": "biger-mn8210"
+    },
+    "code": {
+      "id": "MN8210",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN82",
+      "level": 1,
+      "name": {
+        "local": "Говь-Алтай",
+        "en": "Govi-Altai",
+        "slug": "govi-altai-mn82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN82",
+        "level": 1,
+        "name": {
+          "local": "Говь-Алтай",
+          "en": "Govi-Altai",
+          "slug": "govi-altai-mn82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.718",
+      "lon": "97.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8213",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Бугат",
+      "en": "Bugat",
+      "slug": "bugat-mn8213"
+    },
+    "code": {
+      "id": "MN8213",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN82",
+      "level": 1,
+      "name": {
+        "local": "Говь-Алтай",
+        "en": "Govi-Altai",
+        "slug": "govi-altai-mn82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN82",
+        "level": 1,
+        "name": {
+          "local": "Говь-Алтай",
+          "en": "Govi-Altai",
+          "slug": "govi-altai-mn82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.147",
+      "lon": "94.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8243",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Цээл",
+      "en": "Ceel",
+      "slug": "ceel-mn8243"
+    },
+    "code": {
+      "id": "MN8243",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN82",
+      "level": 1,
+      "name": {
+        "local": "Говь-Алтай",
+        "en": "Govi-Altai",
+        "slug": "govi-altai-mn82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN82",
+        "level": 1,
+        "name": {
+          "local": "Говь-Алтай",
+          "en": "Govi-Altai",
+          "slug": "govi-altai-mn82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.402",
+      "lon": "95.592"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8246",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Чандмань",
+      "en": "Chandmani",
+      "slug": "chandmani-mn8246"
+    },
+    "code": {
+      "id": "MN8246",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN82",
+      "level": 1,
+      "name": {
+        "local": "Говь-Алтай",
+        "en": "Govi-Altai",
+        "slug": "govi-altai-mn82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN82",
+        "level": 1,
+        "name": {
+          "local": "Говь-Алтай",
+          "en": "Govi-Altai",
+          "slug": "govi-altai-mn82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.42",
+      "lon": "97.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8240",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Цогт",
+      "en": "Cogt",
+      "slug": "cogt-mn8240"
+    },
+    "code": {
+      "id": "MN8240",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN82",
+      "level": 1,
+      "name": {
+        "local": "Говь-Алтай",
+        "en": "Govi-Altai",
+        "slug": "govi-altai-mn82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN82",
+        "level": 1,
+        "name": {
+          "local": "Говь-Алтай",
+          "en": "Govi-Altai",
+          "slug": "govi-altai-mn82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.175",
+      "lon": "96.611"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8216",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Дарив",
+      "en": "Darvi",
+      "slug": "darvi-mn8216"
+    },
+    "code": {
+      "id": "MN8216",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN82",
+      "level": 1,
+      "name": {
+        "local": "Говь-Алтай",
+        "en": "Govi-Altai",
+        "slug": "govi-altai-mn82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN82",
+        "level": 1,
+        "name": {
+          "local": "Говь-Алтай",
+          "en": "Govi-Altai",
+          "slug": "govi-altai-mn82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.493",
+      "lon": "94.252"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8219",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Дэлгэр",
+      "en": "Delger",
+      "slug": "delger-mn8219"
+    },
+    "code": {
+      "id": "MN8219",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN82",
+      "level": 1,
+      "name": {
+        "local": "Говь-Алтай",
+        "en": "Govi-Altai",
+        "slug": "govi-altai-mn82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN82",
+        "level": 1,
+        "name": {
+          "local": "Говь-Алтай",
+          "en": "Govi-Altai",
+          "slug": "govi-altai-mn82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.233",
+      "lon": "97.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8252",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Эрдэнэ",
+      "en": "Erdene",
+      "slug": "erdene-mn8252"
+    },
+    "code": {
+      "id": "MN8252",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN82",
+      "level": 1,
+      "name": {
+        "local": "Говь-Алтай",
+        "en": "Govi-Altai",
+        "slug": "govi-altai-mn82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN82",
+        "level": 1,
+        "name": {
+          "local": "Говь-Алтай",
+          "en": "Govi-Altai",
+          "slug": "govi-altai-mn82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.036",
+      "lon": "97.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8222",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Жаргалан",
+      "en": "Jargalan",
+      "slug": "jargalan-mn8222"
+    },
+    "code": {
+      "id": "MN8222",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN82",
+      "level": 1,
+      "name": {
+        "local": "Говь-Алтай",
+        "en": "Govi-Altai",
+        "slug": "govi-altai-mn82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN82",
+        "level": 1,
+        "name": {
+          "local": "Говь-Алтай",
+          "en": "Govi-Altai",
+          "slug": "govi-altai-mn82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.064",
+      "lon": "95.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8249",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Шарга",
+      "en": "Sharga",
+      "slug": "sharga-mn8249"
+    },
+    "code": {
+      "id": "MN8249",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN82",
+      "level": 1,
+      "name": {
+        "local": "Говь-Алтай",
+        "en": "Govi-Altai",
+        "slug": "govi-altai-mn82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN82",
+        "level": 1,
+        "name": {
+          "local": "Говь-Алтай",
+          "en": "Govi-Altai",
+          "slug": "govi-altai-mn82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.487",
+      "lon": "95.308"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8225",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Тайшир",
+      "en": "Taishir",
+      "slug": "taishir-mn8225"
+    },
+    "code": {
+      "id": "MN8225",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN82",
+      "level": 1,
+      "name": {
+        "local": "Говь-Алтай",
+        "en": "Govi-Altai",
+        "slug": "govi-altai-mn82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN82",
+        "level": 1,
+        "name": {
+          "local": "Говь-Алтай",
+          "en": "Govi-Altai",
+          "slug": "govi-altai-mn82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.584",
+      "lon": "96.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8231",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Төгрөг",
+      "en": "To'grog",
+      "slug": "togrog-mn8231"
+    },
+    "code": {
+      "id": "MN8231",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN82",
+      "level": 1,
+      "name": {
+        "local": "Говь-Алтай",
+        "en": "Govi-Altai",
+        "slug": "govi-altai-mn82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN82",
+        "level": 1,
+        "name": {
+          "local": "Говь-Алтай",
+          "en": "Govi-Altai",
+          "slug": "govi-altai-mn82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.722",
+      "lon": "94.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8228",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Тонхил",
+      "en": "Tonkhil",
+      "slug": "tonkhil-mn8228"
+    },
+    "code": {
+      "id": "MN8228",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN82",
+      "level": 1,
+      "name": {
+        "local": "Говь-Алтай",
+        "en": "Govi-Altai",
+        "slug": "govi-altai-mn82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN82",
+        "level": 1,
+        "name": {
+          "local": "Говь-Алтай",
+          "en": "Govi-Altai",
+          "slug": "govi-altai-mn82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.792",
+      "lon": "93.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8234",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Халиун",
+      "en": "Xaliun",
+      "slug": "xaliun-mn8234"
+    },
+    "code": {
+      "id": "MN8234",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN82",
+      "level": 1,
+      "name": {
+        "local": "Говь-Алтай",
+        "en": "Govi-Altai",
+        "slug": "govi-altai-mn82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN82",
+        "level": 1,
+        "name": {
+          "local": "Говь-Алтай",
+          "en": "Govi-Altai",
+          "slug": "govi-altai-mn82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.014",
+      "lon": "95.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8237",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Хөхморьт",
+      "en": "Xo'xmorit",
+      "slug": "xoxmorit-mn8237"
+    },
+    "code": {
+      "id": "MN8237",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN82",
+      "level": 1,
+      "name": {
+        "local": "Говь-Алтай",
+        "en": "Govi-Altai",
+        "slug": "govi-altai-mn82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN82",
+        "level": 1,
+        "name": {
+          "local": "Говь-Алтай",
+          "en": "Govi-Altai",
+          "slug": "govi-altai-mn82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.38",
+      "lon": "94.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8201",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Есөнбулаг",
+      "en": "Yeso'nbulag",
+      "slug": "yesonbulag-mn8201"
+    },
+    "code": {
+      "id": "MN8201",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN82",
+      "level": 1,
+      "name": {
+        "local": "Говь-Алтай",
+        "en": "Govi-Altai",
+        "slug": "govi-altai-mn82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN82",
+        "level": 1,
+        "name": {
+          "local": "Говь-Алтай",
+          "en": "Govi-Altai",
+          "slug": "govi-altai-mn82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.21",
+      "lon": "96.003"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

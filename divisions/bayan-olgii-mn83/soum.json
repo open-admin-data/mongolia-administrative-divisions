@@ -1,0 +1,587 @@
+[
+  {
+    "id": "MN8304",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Алтай",
+      "en": "Altai",
+      "slug": "altai-mn8304"
+    },
+    "code": {
+      "id": "MN8304",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN83",
+      "level": 1,
+      "name": {
+        "local": "Баян-Өлгий",
+        "en": "Bayan-Olgii",
+        "slug": "bayan-olgii-mn83"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN83",
+        "level": 1,
+        "name": {
+          "local": "Баян-Өлгий",
+          "en": "Bayan-Olgii",
+          "slug": "bayan-olgii-mn83"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.199",
+      "lon": "89.623"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8307",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Алтанцөгц",
+      "en": "Altanco'gc",
+      "slug": "altancogc-mn8307"
+    },
+    "code": {
+      "id": "MN8307",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN83",
+      "level": 1,
+      "name": {
+        "local": "Баян-Өлгий",
+        "en": "Bayan-Olgii",
+        "slug": "bayan-olgii-mn83"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN83",
+        "level": 1,
+        "name": {
+          "local": "Баян-Өлгий",
+          "en": "Bayan-Olgii",
+          "slug": "bayan-olgii-mn83"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.977",
+      "lon": "90.441"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8310",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баяннуур",
+      "en": "Bayannuur",
+      "slug": "bayannuur-mn8310"
+    },
+    "code": {
+      "id": "MN8310",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN83",
+      "level": 1,
+      "name": {
+        "local": "Баян-Өлгий",
+        "en": "Bayan-Olgii",
+        "slug": "bayan-olgii-mn83"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN83",
+        "level": 1,
+        "name": {
+          "local": "Баян-Өлгий",
+          "en": "Bayan-Olgii",
+          "slug": "bayan-olgii-mn83"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.955",
+      "lon": "90.926"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8313",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Бугат",
+      "en": "Bugat",
+      "slug": "bugat-mn8313"
+    },
+    "code": {
+      "id": "MN8313",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN83",
+      "level": 1,
+      "name": {
+        "local": "Баян-Өлгий",
+        "en": "Bayan-Olgii",
+        "slug": "bayan-olgii-mn83"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN83",
+        "level": 1,
+        "name": {
+          "local": "Баян-Өлгий",
+          "en": "Bayan-Olgii",
+          "slug": "bayan-olgii-mn83"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.007",
+      "lon": "90.078"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8316",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Булган",
+      "en": "Bulgan",
+      "slug": "bulgan-mn8316"
+    },
+    "code": {
+      "id": "MN8316",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN83",
+      "level": 1,
+      "name": {
+        "local": "Баян-Өлгий",
+        "en": "Bayan-Olgii",
+        "slug": "bayan-olgii-mn83"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN83",
+        "level": 1,
+        "name": {
+          "local": "Баян-Өлгий",
+          "en": "Bayan-Olgii",
+          "slug": "bayan-olgii-mn83"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.037",
+      "lon": "91.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8319",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Буянт",
+      "en": "Buyant",
+      "slug": "buyant-mn8319"
+    },
+    "code": {
+      "id": "MN8319",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN83",
+      "level": 1,
+      "name": {
+        "local": "Баян-Өлгий",
+        "en": "Bayan-Olgii",
+        "slug": "bayan-olgii-mn83"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN83",
+        "level": 1,
+        "name": {
+          "local": "Баян-Өлгий",
+          "en": "Bayan-Olgii",
+          "slug": "bayan-olgii-mn83"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.589",
+      "lon": "89.618"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8340",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Цэнгэл",
+      "en": "Cengel",
+      "slug": "cengel-mn8340"
+    },
+    "code": {
+      "id": "MN8340",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN83",
+      "level": 1,
+      "name": {
+        "local": "Баян-Өлгий",
+        "en": "Bayan-Olgii",
+        "slug": "bayan-olgii-mn83"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN83",
+        "level": 1,
+        "name": {
+          "local": "Баян-Өлгий",
+          "en": "Bayan-Olgii",
+          "slug": "bayan-olgii-mn83"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.774",
+      "lon": "88.508"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8322",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Дэлүүн",
+      "en": "Delu'un",
+      "slug": "deluun-mn8322"
+    },
+    "code": {
+      "id": "MN8322",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN83",
+      "level": 1,
+      "name": {
+        "local": "Баян-Өлгий",
+        "en": "Bayan-Olgii",
+        "slug": "bayan-olgii-mn83"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN83",
+        "level": 1,
+        "name": {
+          "local": "Баян-Өлгий",
+          "en": "Bayan-Olgii",
+          "slug": "bayan-olgii-mn83"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.744",
+      "lon": "90.592"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8325",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Ногооннуур",
+      "en": "Nogoonnuur",
+      "slug": "nogoonnuur-mn8325"
+    },
+    "code": {
+      "id": "MN8325",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN83",
+      "level": 1,
+      "name": {
+        "local": "Баян-Өлгий",
+        "en": "Bayan-Olgii",
+        "slug": "bayan-olgii-mn83"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN83",
+        "level": 1,
+        "name": {
+          "local": "Баян-Өлгий",
+          "en": "Bayan-Olgii",
+          "slug": "bayan-olgii-mn83"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.534",
+      "lon": "89.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8301",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Өлгий",
+      "en": "O'lgii",
+      "slug": "olgii-mn8301"
+    },
+    "code": {
+      "id": "MN8301",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN83",
+      "level": 1,
+      "name": {
+        "local": "Баян-Өлгий",
+        "en": "Bayan-Olgii",
+        "slug": "bayan-olgii-mn83"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN83",
+        "level": 1,
+        "name": {
+          "local": "Баян-Өлгий",
+          "en": "Bayan-Olgii",
+          "slug": "bayan-olgii-mn83"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.982",
+      "lon": "89.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8328",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Сагсай",
+      "en": "Sagsai",
+      "slug": "sagsai-mn8328"
+    },
+    "code": {
+      "id": "MN8328",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN83",
+      "level": 1,
+      "name": {
+        "local": "Баян-Өлгий",
+        "en": "Bayan-Olgii",
+        "slug": "bayan-olgii-mn83"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN83",
+        "level": 1,
+        "name": {
+          "local": "Баян-Өлгий",
+          "en": "Bayan-Olgii",
+          "slug": "bayan-olgii-mn83"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.517",
+      "lon": "89.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8331",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Толбо",
+      "en": "Tolbo",
+      "slug": "tolbo-mn8331"
+    },
+    "code": {
+      "id": "MN8331",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN83",
+      "level": 1,
+      "name": {
+        "local": "Баян-Өлгий",
+        "en": "Bayan-Olgii",
+        "slug": "bayan-olgii-mn83"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN83",
+        "level": 1,
+        "name": {
+          "local": "Баян-Өлгий",
+          "en": "Bayan-Olgii",
+          "slug": "bayan-olgii-mn83"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.374",
+      "lon": "90.399"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8334",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Улаанхус",
+      "en": "Ulaanxus",
+      "slug": "ulaanxus-mn8334"
+    },
+    "code": {
+      "id": "MN8334",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN83",
+      "level": 1,
+      "name": {
+        "local": "Баян-Өлгий",
+        "en": "Bayan-Olgii",
+        "slug": "bayan-olgii-mn83"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN83",
+        "level": 1,
+        "name": {
+          "local": "Баян-Өлгий",
+          "en": "Bayan-Olgii",
+          "slug": "bayan-olgii-mn83"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.89",
+      "lon": "89.434"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": "MN4631",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Ханбогд",
+    "en": "Xanbogd",
+    "slug": "xanbogd-mn4631"
+  },
+  "code": {
+    "id": "MN4631",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN46",
+    "level": 1,
+    "name": {
+      "local": "Өмнөговь",
+      "en": "Omnogovi",
+      "slug": "omnogovi-mn46"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN46",
+      "level": 1,
+      "name": {
+        "local": "Өмнөговь",
+        "en": "Omnogovi",
+        "slug": "omnogovi-mn46"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.934",
+    "lon": "107.34"
+  },
+  "metadata": {},
+  "source": {}
+}

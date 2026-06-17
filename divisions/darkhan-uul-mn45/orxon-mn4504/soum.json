@@ -1,0 +1,45 @@
+{
+  "id": "MN4504",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Орхон",
+    "en": "Orxon",
+    "slug": "orxon-mn4504"
+  },
+  "code": {
+    "id": "MN4504",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN45",
+    "level": 1,
+    "name": {
+      "local": "Дархан-Уул",
+      "en": "Darkhan-Uul",
+      "slug": "darkhan-uul-mn45"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN45",
+      "level": 1,
+      "name": {
+        "local": "Дархан-Уул",
+        "en": "Darkhan-Uul",
+        "slug": "darkhan-uul-mn45"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.72",
+    "lon": "106.033"
+  },
+  "metadata": {},
+  "source": {}
+}

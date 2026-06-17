@@ -1,0 +1,33 @@
+{
+  "id": "MN67",
+  "level": 1,
+  "level_name": {
+    "local": "Аймаг",
+    "en": "Aimag"
+  },
+  "name": {
+    "local": "Хөвсгөл",
+    "en": "Khovsgol",
+    "slug": "khovsgol-mn67"
+  },
+  "code": {
+    "id": "MN67",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "soum": 23
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.202",
+    "lon": "100.255"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mn/aimags/khovsgol-mn67/",
+    "api": "https://openadmindata.org/api/mn/"
+  }
+}

@@ -1,0 +1,144 @@
+# To&#39;v — Mongolia Administrative Divisions
+
+> 27 soums
+> Code: MN41
+> Coordinates: 47.773, 105.623
+> Last updated: 2026-06-17. License: CC-BY-4.0.
+
+## Soums
+
+### Алтанбулаг (Altanbulag)
+
+Code: MN4104, Coordinates: 47.464, 106.061
+
+
+### Аргалант (Argalant)
+
+Code: MN4107, Coordinates: 47.85, 106.005
+
+
+### Архуст (Arxust)
+
+Code: MN4110, Coordinates: 47.448, 107.944
+
+
+### Батсүмбэр (Batsu&#39;mber)
+
+Code: MN4113, Coordinates: 48.411, 106.844
+
+
+### Баян (Bayan)
+
+Code: MN4116, Coordinates: 47.144, 107.65
+
+
+### Баян-Өнжүүл (Bayan-O&#39;njuul)
+
+Code: MN4125, Coordinates: 46.919, 106.032
+
+
+### Баянцагаан (Bayancagaan)
+
+Code: MN4131, Coordinates: 46.761, 107.223
+
+
+### Баянчандмань (Bayanchandmani)
+
+Code: MN4137, Coordinates: 48.215, 106.235
+
+
+### Баянцогт (Bayancogt)
+
+Code: MN4134, Coordinates: 48.109, 105.952
+
+
+### Баяндэлгэр (Bayandelger)
+
+Code: MN4119, Coordinates: 47.837, 108.118
+
+
+### Баянжаргалан (Bayanjargalan)
+
+Code: MN4122, Coordinates: 47.076, 108.4
+
+
+### Баянхангай (Bayanxangai)
+
+Code: MN4128, Coordinates: 47.799, 105.641
+
+
+### Борнуур (Bornuur)
+
+Code: MN4140, Coordinates: 48.477, 106.254
+
+
+### Бүрэн (Bu&#39;ren)
+
+Code: MN4143, Coordinates: 46.839, 105.171
+
+
+### Цээл (Ceel)
+
+Code: MN4173, Coordinates: 48.405, 105.218
+
+
+### Дэлгэрхаан (Delgerxaan)
+
+Code: MN4146, Coordinates: 46.683, 104.687
+
+
+### Эрдэнэ (Erdene)
+
+Code: MN4176, Coordinates: 48.29, 107.62
+
+
+### Эрдэнэсант (Erdenesant)
+
+Code: MN4179, Coordinates: 47.258, 104.487
+
+
+### Жаргалант (Jargalant)
+
+Code: MN4149, Coordinates: 48.557, 105.827
+
+
+### Лүн (Lu&#39;n)
+
+Code: MN4155, Coordinates: 47.788, 105.132
+
+
+### Мөнгөнморьт (Mo&#39;ngonmorit)
+
+Code: MN4158, Coordinates: 48.539, 108.602
+
+
+### Өндөрширээт (O&#39;ndorshireet)
+
+Code: MN4161, Coordinates: 47.436, 105.076
+
+
+### Сэргэлэн (Sergelen)
+
+Code: MN4167, Coordinates: 47.413, 106.944
+
+
+### Сүмбэр (Su&#39;mber)
+
+Code: MN4164, Coordinates: 48.807, 105.881
+
+
+### Угтаалцайдам (Ugtaalcaidam)
+
+Code: MN4170, Coordinates: 48.205, 105.425
+
+
+### Заамар (Zaamar)
+
+Code: MN4152, Coordinates: 48.277, 104.677
+
+
+### Зуунмод (Zuunmod)
+
+Code: MN4101, Coordinates: 47.704, 106.945
+
+

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "MN6101",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баян-Өндөр",
+      "en": "Bayan-O'ndor",
+      "slug": "bayan-ondor-mn6101"
+    },
+    "code": {
+      "id": "MN6101",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN61",
+      "level": 1,
+      "name": {
+        "local": "Орхон",
+        "en": "Orkhon",
+        "slug": "orkhon-mn61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN61",
+        "level": 1,
+        "name": {
+          "local": "Орхон",
+          "en": "Orkhon",
+          "slug": "orkhon-mn61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.057",
+      "lon": "104.124"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6104",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Жаргалант",
+      "en": "Jargalant",
+      "slug": "jargalant-mn6104"
+    },
+    "code": {
+      "id": "MN6104",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN61",
+      "level": 1,
+      "name": {
+        "local": "Орхон",
+        "en": "Orkhon",
+        "slug": "orkhon-mn61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN61",
+        "level": 1,
+        "name": {
+          "local": "Орхон",
+          "en": "Orkhon",
+          "slug": "orkhon-mn61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.027",
+      "lon": "104.384"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

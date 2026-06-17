@@ -1,0 +1,45 @@
+{
+  "id": "MN8416",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Дөргөн",
+    "en": "Do'rgon",
+    "slug": "dorgon-mn8416"
+  },
+  "code": {
+    "id": "MN8416",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN84",
+    "level": 1,
+    "name": {
+      "local": "Ховд",
+      "en": "Khovd",
+      "slug": "khovd-mn84"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN84",
+      "level": 1,
+      "name": {
+        "local": "Ховд",
+        "en": "Khovd",
+        "slug": "khovd-mn84"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.327",
+    "lon": "93.003"
+  },
+  "metadata": {},
+  "source": {}
+}

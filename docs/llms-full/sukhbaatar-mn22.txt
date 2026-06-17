@@ -1,0 +1,74 @@
+# Sukhbaatar — Mongolia Administrative Divisions
+
+> 13 soums
+> Code: MN22
+> Coordinates: 46.278, 113.901
+> Last updated: 2026-06-17. License: CC-BY-4.0.
+
+## Soums
+
+### Асгат (Asgat)
+
+Code: MN2204, Coordinates: 46.127, 113.98
+
+
+### Баруун-Урт (Baruun-Urt)
+
+Code: MN2201, Coordinates: 46.658, 113.3
+
+
+### Баяндэлгэр (Bayandelger)
+
+Code: MN2207, Coordinates: 45.628, 112.338
+
+
+### Дарьганга (Dariganga)
+
+Code: MN2210, Coordinates: 45.444, 114.173
+
+
+### Эрдэнэцагаан (Erdenecagaan)
+
+Code: MN2237, Coordinates: 46.002, 115.388
+
+
+### Мөнххаан (Mo&#39;nxxaan)
+
+Code: MN2213, Coordinates: 47.164, 112.241
+
+
+### Наран (Naran)
+
+Code: MN2216, Coordinates: 45.133, 113.634
+
+
+### Онгон (Ongon)
+
+Code: MN2219, Coordinates: 45.447, 113.118
+
+
+### Сүхбаатар (Su&#39;xbaatar)
+
+Code: MN2222, Coordinates: 47, 113.701
+
+
+### Түмэнцогт (Tu&#39;mencogt)
+
+Code: MN2228, Coordinates: 47.552, 112.387
+
+
+### Түвшинширээ (Tu&#39;vshinshiree)
+
+Code: MN2225, Coordinates: 46.289, 111.651
+
+
+### Уулбаян (Uulbayan)
+
+Code: MN2231, Coordinates: 46.532, 112.354
+
+
+### Халзан (Xalzan)
+
+Code: MN2234, Coordinates: 46.323, 113.003
+
+

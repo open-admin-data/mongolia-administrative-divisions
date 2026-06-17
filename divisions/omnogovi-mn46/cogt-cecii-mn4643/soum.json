@@ -1,0 +1,45 @@
+{
+  "id": "MN4643",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Цогтцэций",
+    "en": "Cogt-Cecii",
+    "slug": "cogt-cecii-mn4643"
+  },
+  "code": {
+    "id": "MN4643",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN46",
+    "level": 1,
+    "name": {
+      "local": "Өмнөговь",
+      "en": "Omnogovi",
+      "slug": "omnogovi-mn46"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN46",
+      "level": 1,
+      "name": {
+        "local": "Өмнөговь",
+        "en": "Omnogovi",
+        "slug": "omnogovi-mn46"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.805",
+    "lon": "105.855"
+  },
+  "metadata": {},
+  "source": {}
+}

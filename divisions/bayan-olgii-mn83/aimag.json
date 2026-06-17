@@ -1,0 +1,33 @@
+{
+  "id": "MN83",
+  "level": 1,
+  "level_name": {
+    "local": "Аймаг",
+    "en": "Aimag"
+  },
+  "name": {
+    "local": "Баян-Өлгий",
+    "en": "Bayan-Olgii",
+    "slug": "bayan-olgii-mn83"
+  },
+  "code": {
+    "id": "MN83",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "soum": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.276",
+    "lon": "89.68"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mn/aimags/bayan-olgii-mn83/",
+    "api": "https://openadmindata.org/api/mn/"
+  }
+}

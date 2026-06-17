@@ -1,0 +1,45 @@
+{
+  "id": "MN8328",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Сагсай",
+    "en": "Sagsai",
+    "slug": "sagsai-mn8328"
+  },
+  "code": {
+    "id": "MN8328",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN83",
+    "level": 1,
+    "name": {
+      "local": "Баян-Өлгий",
+      "en": "Bayan-Olgii",
+      "slug": "bayan-olgii-mn83"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN83",
+      "level": 1,
+      "name": {
+        "local": "Баян-Өлгий",
+        "en": "Bayan-Olgii",
+        "slug": "bayan-olgii-mn83"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.517",
+    "lon": "89.133"
+  },
+  "metadata": {},
+  "source": {}
+}

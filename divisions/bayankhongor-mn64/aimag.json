@@ -1,0 +1,33 @@
+{
+  "id": "MN64",
+  "level": 1,
+  "level_name": {
+    "local": "Аймаг",
+    "en": "Aimag"
+  },
+  "name": {
+    "local": "Баянхонгор",
+    "en": "Bayankhongor",
+    "slug": "bayankhongor-mn64"
+  },
+  "code": {
+    "id": "MN64",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "soum": 20
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.172",
+    "lon": "99.749"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mn/aimags/bayankhongor-mn64/",
+    "api": "https://openadmindata.org/api/mn/"
+  }
+}

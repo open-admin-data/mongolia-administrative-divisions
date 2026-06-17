@@ -1,0 +1,45 @@
+{
+  "id": "MN4819",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Дэлгэрцогт",
+    "en": "Delgercogt",
+    "slug": "delgercogt-mn4819"
+  },
+  "code": {
+    "id": "MN4819",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN48",
+    "level": 1,
+    "name": {
+      "local": "Дундговь",
+      "en": "Dundgovi",
+      "slug": "dundgovi-mn48"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN48",
+      "level": 1,
+      "name": {
+        "local": "Дундговь",
+        "en": "Dundgovi",
+        "slug": "dundgovi-mn48"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.256",
+    "lon": "106.245"
+  },
+  "metadata": {},
+  "source": {}
+}

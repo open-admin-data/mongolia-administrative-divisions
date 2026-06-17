@@ -1,0 +1,45 @@
+{
+  "id": "MN8443",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Цэцэг",
+    "en": "Ceceg",
+    "slug": "ceceg-mn8443"
+  },
+  "code": {
+    "id": "MN8443",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN84",
+    "level": 1,
+    "name": {
+      "local": "Ховд",
+      "en": "Khovd",
+      "slug": "khovd-mn84"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN84",
+      "level": 1,
+      "name": {
+        "local": "Ховд",
+        "en": "Khovd",
+        "slug": "khovd-mn84"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.341",
+    "lon": "93.271"
+  },
+  "metadata": {},
+  "source": {}
+}

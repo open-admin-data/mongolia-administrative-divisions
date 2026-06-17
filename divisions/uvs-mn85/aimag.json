@@ -1,0 +1,33 @@
+{
+  "id": "MN85",
+  "level": 1,
+  "level_name": {
+    "local": "Аймаг",
+    "en": "Aimag"
+  },
+  "name": {
+    "local": "Увс",
+    "en": "Uvs",
+    "slug": "uvs-mn85"
+  },
+  "code": {
+    "id": "MN85",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "soum": 19
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.652",
+    "lon": "92.832"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mn/aimags/uvs-mn85/",
+    "api": "https://openadmindata.org/api/mn/"
+  }
+}

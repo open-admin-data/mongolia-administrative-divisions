@@ -1,0 +1,902 @@
+[
+  {
+    "id": "MN6404",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баацагаан",
+      "en": "Baacagaan",
+      "slug": "baacagaan-mn6404"
+    },
+    "code": {
+      "id": "MN6404",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN64",
+      "level": 1,
+      "name": {
+        "local": "Баянхонгор",
+        "en": "Bayankhongor",
+        "slug": "bayankhongor-mn64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN64",
+        "level": 1,
+        "name": {
+          "local": "Баянхонгор",
+          "en": "Bayankhongor",
+          "slug": "bayankhongor-mn64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.617",
+      "lon": "99.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6419",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баян-Өндөр",
+      "en": "Bayan-O'ndor",
+      "slug": "bayan-ondor-mn6419"
+    },
+    "code": {
+      "id": "MN6419",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN64",
+      "level": 1,
+      "name": {
+        "local": "Баянхонгор",
+        "en": "Bayankhongor",
+        "slug": "bayankhongor-mn64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN64",
+        "level": 1,
+        "name": {
+          "local": "Баянхонгор",
+          "en": "Bayankhongor",
+          "slug": "bayankhongor-mn64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.835",
+      "lon": "98.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6416",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баян-Овоо",
+      "en": "Bayan-Ovoo",
+      "slug": "bayan-ovoo-mn6416"
+    },
+    "code": {
+      "id": "MN6416",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN64",
+      "level": 1,
+      "name": {
+        "local": "Баянхонгор",
+        "en": "Bayankhongor",
+        "slug": "bayankhongor-mn64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN64",
+        "level": 1,
+        "name": {
+          "local": "Баянхонгор",
+          "en": "Bayankhongor",
+          "slug": "bayankhongor-mn64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.172",
+      "lon": "100.314"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6407",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баянбулаг",
+      "en": "Bayanbulag",
+      "slug": "bayanbulag-mn6407"
+    },
+    "code": {
+      "id": "MN6407",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN64",
+      "level": 1,
+      "name": {
+        "local": "Баянхонгор",
+        "en": "Bayankhongor",
+        "slug": "bayankhongor-mn64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN64",
+        "level": 1,
+        "name": {
+          "local": "Баянхонгор",
+          "en": "Bayankhongor",
+          "slug": "bayankhongor-mn64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.873",
+      "lon": "98.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6422",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баянцагаан",
+      "en": "Bayancagaan",
+      "slug": "bayancagaan-mn6422"
+    },
+    "code": {
+      "id": "MN6422",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN64",
+      "level": 1,
+      "name": {
+        "local": "Баянхонгор",
+        "en": "Bayankhongor",
+        "slug": "bayankhongor-mn64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN64",
+        "level": 1,
+        "name": {
+          "local": "Баянхонгор",
+          "en": "Bayankhongor",
+          "slug": "bayankhongor-mn64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.292",
+      "lon": "98.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6410",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баянговь",
+      "en": "Bayangovi",
+      "slug": "bayangovi-mn6410"
+    },
+    "code": {
+      "id": "MN6410",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN64",
+      "level": 1,
+      "name": {
+        "local": "Баянхонгор",
+        "en": "Bayankhongor",
+        "slug": "bayankhongor-mn64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN64",
+        "level": 1,
+        "name": {
+          "local": "Баянхонгор",
+          "en": "Bayankhongor",
+          "slug": "bayankhongor-mn64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.533",
+      "lon": "100.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6413",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баянлиг",
+      "en": "Bayanlig",
+      "slug": "bayanlig-mn6413"
+    },
+    "code": {
+      "id": "MN6413",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN64",
+      "level": 1,
+      "name": {
+        "local": "Баянхонгор",
+        "en": "Bayankhongor",
+        "slug": "bayankhongor-mn64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN64",
+        "level": 1,
+        "name": {
+          "local": "Баянхонгор",
+          "en": "Bayankhongor",
+          "slug": "bayankhongor-mn64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.405",
+      "lon": "100.913"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6401",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баянхонгор",
+      "en": "Bayanxongor",
+      "slug": "bayanxongor-mn6401"
+    },
+    "code": {
+      "id": "MN6401",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN64",
+      "level": 1,
+      "name": {
+        "local": "Баянхонгор",
+        "en": "Bayankhongor",
+        "slug": "bayankhongor-mn64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN64",
+        "level": 1,
+        "name": {
+          "local": "Баянхонгор",
+          "en": "Bayankhongor",
+          "slug": "bayankhongor-mn64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.188",
+      "lon": "100.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6428",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Бөмбөгөр",
+      "en": "Bo'mbogor",
+      "slug": "bombogor-mn6428"
+    },
+    "code": {
+      "id": "MN6428",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN64",
+      "level": 1,
+      "name": {
+        "local": "Баянхонгор",
+        "en": "Bayankhongor",
+        "slug": "bayankhongor-mn64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN64",
+        "level": 1,
+        "name": {
+          "local": "Баянхонгор",
+          "en": "Bayankhongor",
+          "slug": "bayankhongor-mn64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.245",
+      "lon": "99.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6425",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Богд",
+      "en": "Bogd",
+      "slug": "bogd-mn6425"
+    },
+    "code": {
+      "id": "MN6425",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN64",
+      "level": 1,
+      "name": {
+        "local": "Баянхонгор",
+        "en": "Bayankhongor",
+        "slug": "bayankhongor-mn64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN64",
+        "level": 1,
+        "name": {
+          "local": "Баянхонгор",
+          "en": "Bayankhongor",
+          "slug": "bayankhongor-mn64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.204",
+      "lon": "100.743"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6431",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Бууцагаан",
+      "en": "Buucagaan",
+      "slug": "buucagaan-mn6431"
+    },
+    "code": {
+      "id": "MN6431",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN64",
+      "level": 1,
+      "name": {
+        "local": "Баянхонгор",
+        "en": "Bayankhongor",
+        "slug": "bayankhongor-mn64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN64",
+        "level": 1,
+        "name": {
+          "local": "Баянхонгор",
+          "en": "Bayankhongor",
+          "slug": "bayankhongor-mn64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.209",
+      "lon": "98.793"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6458",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Эрдэнэцогт",
+      "en": "Erdenecogt",
+      "slug": "erdenecogt-mn6458"
+    },
+    "code": {
+      "id": "MN6458",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN64",
+      "level": 1,
+      "name": {
+        "local": "Баянхонгор",
+        "en": "Bayankhongor",
+        "slug": "bayankhongor-mn64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN64",
+        "level": 1,
+        "name": {
+          "local": "Баянхонгор",
+          "en": "Bayankhongor",
+          "slug": "bayankhongor-mn64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.548",
+      "lon": "101.013"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6434",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Галуут",
+      "en": "Galuut",
+      "slug": "galuut-mn6434"
+    },
+    "code": {
+      "id": "MN6434",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN64",
+      "level": 1,
+      "name": {
+        "local": "Баянхонгор",
+        "en": "Bayankhongor",
+        "slug": "bayankhongor-mn64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN64",
+        "level": 1,
+        "name": {
+          "local": "Баянхонгор",
+          "en": "Bayankhongor",
+          "slug": "bayankhongor-mn64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.754",
+      "lon": "100.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6437",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Гурванбулаг",
+      "en": "Gurvanbulag",
+      "slug": "gurvanbulag-mn6437"
+    },
+    "code": {
+      "id": "MN6437",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN64",
+      "level": 1,
+      "name": {
+        "local": "Баянхонгор",
+        "en": "Bayankhongor",
+        "slug": "bayankhongor-mn64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN64",
+        "level": 1,
+        "name": {
+          "local": "Баянхонгор",
+          "en": "Bayankhongor",
+          "slug": "bayankhongor-mn64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.279",
+      "lon": "98.628"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6440",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Жаргалант",
+      "en": "Jargalant",
+      "slug": "jargalant-mn6440"
+    },
+    "code": {
+      "id": "MN6440",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN64",
+      "level": 1,
+      "name": {
+        "local": "Баянхонгор",
+        "en": "Bayankhongor",
+        "slug": "bayankhongor-mn64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN64",
+        "level": 1,
+        "name": {
+          "local": "Баянхонгор",
+          "en": "Bayankhongor",
+          "slug": "bayankhongor-mn64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.128",
+      "lon": "99.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6443",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Жинст",
+      "en": "Jinst",
+      "slug": "jinst-mn6443"
+    },
+    "code": {
+      "id": "MN6443",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN64",
+      "level": 1,
+      "name": {
+        "local": "Баянхонгор",
+        "en": "Bayankhongor",
+        "slug": "bayankhongor-mn64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN64",
+        "level": 1,
+        "name": {
+          "local": "Баянхонгор",
+          "en": "Bayankhongor",
+          "slug": "bayankhongor-mn64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.422",
+      "lon": "100.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6449",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Өлзийт",
+      "en": "O'lziit",
+      "slug": "olziit-mn6449"
+    },
+    "code": {
+      "id": "MN6449",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN64",
+      "level": 1,
+      "name": {
+        "local": "Баянхонгор",
+        "en": "Bayankhongor",
+        "slug": "bayankhongor-mn64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN64",
+        "level": 1,
+        "name": {
+          "local": "Баянхонгор",
+          "en": "Bayankhongor",
+          "slug": "bayankhongor-mn64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.969",
+      "lon": "100.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6455",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Шинэжинст",
+      "en": "Shinejinst",
+      "slug": "shinejinst-mn6455"
+    },
+    "code": {
+      "id": "MN6455",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN64",
+      "level": 1,
+      "name": {
+        "local": "Баянхонгор",
+        "en": "Bayankhongor",
+        "slug": "bayankhongor-mn64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN64",
+        "level": 1,
+        "name": {
+          "local": "Баянхонгор",
+          "en": "Bayankhongor",
+          "slug": "bayankhongor-mn64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.725",
+      "lon": "99.154"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6452",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Хүрээмарал",
+      "en": "Xu'reemaral",
+      "slug": "xureemaral-mn6452"
+    },
+    "code": {
+      "id": "MN6452",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN64",
+      "level": 1,
+      "name": {
+        "local": "Баянхонгор",
+        "en": "Bayankhongor",
+        "slug": "bayankhongor-mn64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN64",
+        "level": 1,
+        "name": {
+          "local": "Баянхонгор",
+          "en": "Bayankhongor",
+          "slug": "bayankhongor-mn64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.491",
+      "lon": "98.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6446",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Заг",
+      "en": "Zag",
+      "slug": "zag-mn6446"
+    },
+    "code": {
+      "id": "MN6446",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN64",
+      "level": 1,
+      "name": {
+        "local": "Баянхонгор",
+        "en": "Bayankhongor",
+        "slug": "bayankhongor-mn64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN64",
+        "level": 1,
+        "name": {
+          "local": "Баянхонгор",
+          "en": "Bayankhongor",
+          "slug": "bayankhongor-mn64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.924",
+      "lon": "99.082"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

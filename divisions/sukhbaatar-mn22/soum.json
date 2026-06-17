@@ -1,0 +1,587 @@
+[
+  {
+    "id": "MN2204",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Асгат",
+      "en": "Asgat",
+      "slug": "asgat-mn2204"
+    },
+    "code": {
+      "id": "MN2204",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN22",
+      "level": 1,
+      "name": {
+        "local": "Сүхбаатар",
+        "en": "Sukhbaatar",
+        "slug": "sukhbaatar-mn22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN22",
+        "level": 1,
+        "name": {
+          "local": "Сүхбаатар",
+          "en": "Sukhbaatar",
+          "slug": "sukhbaatar-mn22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.127",
+      "lon": "113.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2201",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баруун-Урт",
+      "en": "Baruun-Urt",
+      "slug": "baruun-urt-mn2201"
+    },
+    "code": {
+      "id": "MN2201",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN22",
+      "level": 1,
+      "name": {
+        "local": "Сүхбаатар",
+        "en": "Sukhbaatar",
+        "slug": "sukhbaatar-mn22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN22",
+        "level": 1,
+        "name": {
+          "local": "Сүхбаатар",
+          "en": "Sukhbaatar",
+          "slug": "sukhbaatar-mn22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.658",
+      "lon": "113.3"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2207",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баяндэлгэр",
+      "en": "Bayandelger",
+      "slug": "bayandelger-mn2207"
+    },
+    "code": {
+      "id": "MN2207",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN22",
+      "level": 1,
+      "name": {
+        "local": "Сүхбаатар",
+        "en": "Sukhbaatar",
+        "slug": "sukhbaatar-mn22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN22",
+        "level": 1,
+        "name": {
+          "local": "Сүхбаатар",
+          "en": "Sukhbaatar",
+          "slug": "sukhbaatar-mn22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.628",
+      "lon": "112.338"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2210",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Дарьганга",
+      "en": "Dariganga",
+      "slug": "dariganga-mn2210"
+    },
+    "code": {
+      "id": "MN2210",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN22",
+      "level": 1,
+      "name": {
+        "local": "Сүхбаатар",
+        "en": "Sukhbaatar",
+        "slug": "sukhbaatar-mn22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN22",
+        "level": 1,
+        "name": {
+          "local": "Сүхбаатар",
+          "en": "Sukhbaatar",
+          "slug": "sukhbaatar-mn22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.444",
+      "lon": "114.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2237",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Эрдэнэцагаан",
+      "en": "Erdenecagaan",
+      "slug": "erdenecagaan-mn2237"
+    },
+    "code": {
+      "id": "MN2237",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN22",
+      "level": 1,
+      "name": {
+        "local": "Сүхбаатар",
+        "en": "Sukhbaatar",
+        "slug": "sukhbaatar-mn22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN22",
+        "level": 1,
+        "name": {
+          "local": "Сүхбаатар",
+          "en": "Sukhbaatar",
+          "slug": "sukhbaatar-mn22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.002",
+      "lon": "115.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2213",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Мөнххаан",
+      "en": "Mo'nxxaan",
+      "slug": "monxxaan-mn2213"
+    },
+    "code": {
+      "id": "MN2213",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN22",
+      "level": 1,
+      "name": {
+        "local": "Сүхбаатар",
+        "en": "Sukhbaatar",
+        "slug": "sukhbaatar-mn22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN22",
+        "level": 1,
+        "name": {
+          "local": "Сүхбаатар",
+          "en": "Sukhbaatar",
+          "slug": "sukhbaatar-mn22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.164",
+      "lon": "112.241"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2216",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Наран",
+      "en": "Naran",
+      "slug": "naran-mn2216"
+    },
+    "code": {
+      "id": "MN2216",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN22",
+      "level": 1,
+      "name": {
+        "local": "Сүхбаатар",
+        "en": "Sukhbaatar",
+        "slug": "sukhbaatar-mn22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN22",
+        "level": 1,
+        "name": {
+          "local": "Сүхбаатар",
+          "en": "Sukhbaatar",
+          "slug": "sukhbaatar-mn22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.133",
+      "lon": "113.634"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2219",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Онгон",
+      "en": "Ongon",
+      "slug": "ongon-mn2219"
+    },
+    "code": {
+      "id": "MN2219",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN22",
+      "level": 1,
+      "name": {
+        "local": "Сүхбаатар",
+        "en": "Sukhbaatar",
+        "slug": "sukhbaatar-mn22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN22",
+        "level": 1,
+        "name": {
+          "local": "Сүхбаатар",
+          "en": "Sukhbaatar",
+          "slug": "sukhbaatar-mn22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.447",
+      "lon": "113.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2222",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Сүхбаатар",
+      "en": "Su'xbaatar",
+      "slug": "suxbaatar-mn2222"
+    },
+    "code": {
+      "id": "MN2222",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN22",
+      "level": 1,
+      "name": {
+        "local": "Сүхбаатар",
+        "en": "Sukhbaatar",
+        "slug": "sukhbaatar-mn22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN22",
+        "level": 1,
+        "name": {
+          "local": "Сүхбаатар",
+          "en": "Sukhbaatar",
+          "slug": "sukhbaatar-mn22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47",
+      "lon": "113.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2228",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Түмэнцогт",
+      "en": "Tu'mencogt",
+      "slug": "tumencogt-mn2228"
+    },
+    "code": {
+      "id": "MN2228",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN22",
+      "level": 1,
+      "name": {
+        "local": "Сүхбаатар",
+        "en": "Sukhbaatar",
+        "slug": "sukhbaatar-mn22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN22",
+        "level": 1,
+        "name": {
+          "local": "Сүхбаатар",
+          "en": "Sukhbaatar",
+          "slug": "sukhbaatar-mn22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.552",
+      "lon": "112.387"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2225",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Түвшинширээ",
+      "en": "Tu'vshinshiree",
+      "slug": "tuvshinshiree-mn2225"
+    },
+    "code": {
+      "id": "MN2225",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN22",
+      "level": 1,
+      "name": {
+        "local": "Сүхбаатар",
+        "en": "Sukhbaatar",
+        "slug": "sukhbaatar-mn22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN22",
+        "level": 1,
+        "name": {
+          "local": "Сүхбаатар",
+          "en": "Sukhbaatar",
+          "slug": "sukhbaatar-mn22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.289",
+      "lon": "111.651"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2231",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Уулбаян",
+      "en": "Uulbayan",
+      "slug": "uulbayan-mn2231"
+    },
+    "code": {
+      "id": "MN2231",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN22",
+      "level": 1,
+      "name": {
+        "local": "Сүхбаатар",
+        "en": "Sukhbaatar",
+        "slug": "sukhbaatar-mn22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN22",
+        "level": 1,
+        "name": {
+          "local": "Сүхбаатар",
+          "en": "Sukhbaatar",
+          "slug": "sukhbaatar-mn22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.532",
+      "lon": "112.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN2234",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Халзан",
+      "en": "Xalzan",
+      "slug": "xalzan-mn2234"
+    },
+    "code": {
+      "id": "MN2234",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN22",
+      "level": 1,
+      "name": {
+        "local": "Сүхбаатар",
+        "en": "Sukhbaatar",
+        "slug": "sukhbaatar-mn22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN22",
+        "level": 1,
+        "name": {
+          "local": "Сүхбаатар",
+          "en": "Sukhbaatar",
+          "slug": "sukhbaatar-mn22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.323",
+      "lon": "113.003"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

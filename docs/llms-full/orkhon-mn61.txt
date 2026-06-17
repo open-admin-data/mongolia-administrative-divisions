@@ -1,0 +1,19 @@
+# Orkhon — Mongolia Administrative Divisions
+
+> 2 soums
+> Code: MN61
+> Coordinates: 49.041, 104.292
+> Last updated: 2026-06-17. License: CC-BY-4.0.
+
+## Soums
+
+### Баян-Өндөр (Bayan-O&#39;ndor)
+
+Code: MN6101, Coordinates: 49.057, 104.124
+
+
+### Жаргалант (Jargalant)
+
+Code: MN6104, Coordinates: 49.027, 104.384
+
+

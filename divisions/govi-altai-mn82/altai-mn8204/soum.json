@@ -1,0 +1,45 @@
+{
+  "id": "MN8204",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Алтай",
+    "en": "Altai",
+    "slug": "altai-mn8204"
+  },
+  "code": {
+    "id": "MN8204",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN82",
+    "level": 1,
+    "name": {
+      "local": "Говь-Алтай",
+      "en": "Govi-Altai",
+      "slug": "govi-altai-mn82"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN82",
+      "level": 1,
+      "name": {
+        "local": "Говь-Алтай",
+        "en": "Govi-Altai",
+        "slug": "govi-altai-mn82"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.111",
+    "lon": "95.82"
+  },
+  "metadata": {},
+  "source": {}
+}

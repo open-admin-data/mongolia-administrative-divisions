@@ -1,0 +1,33 @@
+{
+  "id": "MN21",
+  "level": 1,
+  "level_name": {
+    "local": "Аймаг",
+    "en": "Aimag"
+  },
+  "name": {
+    "local": "Дорнод",
+    "en": "Dornod",
+    "slug": "dornod-mn21"
+  },
+  "code": {
+    "id": "MN21",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "soum": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.274",
+    "lon": "114.158"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mn/aimags/dornod-mn21/",
+    "api": "https://openadmindata.org/api/mn/"
+  }
+}

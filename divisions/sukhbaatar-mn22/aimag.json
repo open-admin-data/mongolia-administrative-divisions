@@ -1,0 +1,33 @@
+{
+  "id": "MN22",
+  "level": 1,
+  "level_name": {
+    "local": "Аймаг",
+    "en": "Aimag"
+  },
+  "name": {
+    "local": "Сүхбаатар",
+    "en": "Sukhbaatar",
+    "slug": "sukhbaatar-mn22"
+  },
+  "code": {
+    "id": "MN22",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "soum": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.278",
+    "lon": "113.901"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mn/aimags/sukhbaatar-mn22/",
+    "api": "https://openadmindata.org/api/mn/"
+  }
+}

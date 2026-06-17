@@ -1,0 +1,45 @@
+{
+  "id": "MN8210",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Бигэр",
+    "en": "Biger",
+    "slug": "biger-mn8210"
+  },
+  "code": {
+    "id": "MN8210",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN82",
+    "level": 1,
+    "name": {
+      "local": "Говь-Алтай",
+      "en": "Govi-Altai",
+      "slug": "govi-altai-mn82"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN82",
+      "level": 1,
+      "name": {
+        "local": "Говь-Алтай",
+        "en": "Govi-Altai",
+        "slug": "govi-altai-mn82"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.718",
+    "lon": "97.163"
+  },
+  "metadata": {},
+  "source": {}
+}

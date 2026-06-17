@@ -1,0 +1,109 @@
+# Bayankhongor — Mongolia Administrative Divisions
+
+> 20 soums
+> Code: MN64
+> Coordinates: 45.172, 99.749
+> Last updated: 2026-06-17. License: CC-BY-4.0.
+
+## Soums
+
+### Баацагаан (Baacagaan)
+
+Code: MN6404, Coordinates: 45.617, 99.47
+
+
+### Баян-Өндөр (Bayan-O&#39;ndor)
+
+Code: MN6419, Coordinates: 43.835, 98.386
+
+
+### Баян-Овоо (Bayan-Ovoo)
+
+Code: MN6416, Coordinates: 46.172, 100.314
+
+
+### Баянбулаг (Bayanbulag)
+
+Code: MN6407, Coordinates: 46.873, 98.15
+
+
+### Баянцагаан (Bayancagaan)
+
+Code: MN6422, Coordinates: 45.292, 98.696
+
+
+### Баянговь (Bayangovi)
+
+Code: MN6410, Coordinates: 44.533, 100.012
+
+
+### Баянлиг (Bayanlig)
+
+Code: MN6413, Coordinates: 44.405, 100.913
+
+
+### Баянхонгор (Bayanxongor)
+
+Code: MN6401, Coordinates: 46.188, 100.71
+
+
+### Бөмбөгөр (Bo&#39;mbogor)
+
+Code: MN6428, Coordinates: 46.245, 99.655
+
+
+### Богд (Bogd)
+
+Code: MN6425, Coordinates: 45.204, 100.743
+
+
+### Бууцагаан (Buucagaan)
+
+Code: MN6431, Coordinates: 46.209, 98.793
+
+
+### Эрдэнэцогт (Erdenecogt)
+
+Code: MN6458, Coordinates: 46.548, 101.013
+
+
+### Галуут (Galuut)
+
+Code: MN6434, Coordinates: 46.754, 100.186
+
+
+### Гурванбулаг (Gurvanbulag)
+
+Code: MN6437, Coordinates: 47.279, 98.628
+
+
+### Жаргалант (Jargalant)
+
+Code: MN6440, Coordinates: 47.128, 99.601
+
+
+### Жинст (Jinst)
+
+Code: MN6443, Coordinates: 45.422, 100.408
+
+
+### Өлзийт (O&#39;lziit)
+
+Code: MN6449, Coordinates: 45.969, 100.929
+
+
+### Шинэжинст (Shinejinst)
+
+Code: MN6455, Coordinates: 43.725, 99.154
+
+
+### Хүрээмарал (Xu&#39;reemaral)
+
+Code: MN6452, Coordinates: 46.491, 98.289
+
+
+### Заг (Zag)
+
+Code: MN6446, Coordinates: 46.924, 99.082
+
+

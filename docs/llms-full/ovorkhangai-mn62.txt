@@ -1,0 +1,104 @@
+# Ovorkhangai — Mongolia Administrative Divisions
+
+> 19 soums
+> Code: MN62
+> Coordinates: 45.735, 102.526
+> Last updated: 2026-06-17. License: CC-BY-4.0.
+
+## Soums
+
+### Арвайхээр (Arvaixeer)
+
+Code: MN6201, Coordinates: 46.251, 102.792
+
+
+### Баруунбаян-Улаан (Baruunbayan-Ulaan)
+
+Code: MN6204, Coordinates: 45.207, 101.519
+
+
+### Бат-Өлзий (Bat-O&#39;lzii)
+
+Code: MN6207, Coordinates: 46.778, 101.884
+
+
+### Баян-Өндөр (Bayan-O&#39;ndor)
+
+Code: MN6213, Coordinates: 46.517, 104.161
+
+
+### Баянгол (Bayangol)
+
+Code: MN6210, Coordinates: 45.756, 103.342
+
+
+### Богд (Bogd)
+
+Code: MN6216, Coordinates: 44.532, 102.312
+
+
+### Бүрд (Bu&#39;rd)
+
+Code: MN6219, Coordinates: 47.08, 103.88
+
+
+### Гучин-Ус (Guchin-Us)
+
+Code: MN6222, Coordinates: 45.361, 102.279
+
+
+### Нарийнтээл (Nariinteel)
+
+Code: MN6231, Coordinates: 45.872, 101.562
+
+
+### Өлзийт (O&#39;lziit)
+
+Code: MN6234, Coordinates: 46.499, 103.431
+
+
+### Сант (Sant)
+
+Code: MN6237, Coordinates: 45.976, 103.924
+
+
+### Тарагт (Taragt)
+
+Code: MN6240, Coordinates: 46.089, 102.783
+
+
+### Төгрөг (To&#39;grog)
+
+Code: MN6243, Coordinates: 45.299, 103.228
+
+
+### Уянга (Uyanga)
+
+Code: MN6246, Coordinates: 46.408, 101.943
+
+
+### Хайрхандулаан (Xairxandulaan)
+
+Code: MN6249, Coordinates: 45.845, 102.149
+
+
+### Хархорин (Xarxorin)
+
+Code: MN6252, Coordinates: 47.16, 103.067
+
+
+### Хужирт (Xujirt)
+
+Code: MN6255, Coordinates: 46.907, 102.708
+
+
+### Есөн зүйл (Yeso&#39;nzu&#39;il)
+
+Code: MN6225, Coordinates: 46.62, 103.745
+
+
+### Зүүнбаян-Улаан (Zu&#39;unbayan-Ulaan)
+
+Code: MN6228, Coordinates: 46.43, 103.065
+
+

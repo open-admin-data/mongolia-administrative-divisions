@@ -1,0 +1,45 @@
+{
+  "id": "MN6246",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Уянга",
+    "en": "Uyanga",
+    "slug": "uyanga-mn6246"
+  },
+  "code": {
+    "id": "MN6246",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN62",
+    "level": 1,
+    "name": {
+      "local": "Өвөрхангай",
+      "en": "Ovorkhangai",
+      "slug": "ovorkhangai-mn62"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN62",
+      "level": 1,
+      "name": {
+        "local": "Өвөрхангай",
+        "en": "Ovorkhangai",
+        "slug": "ovorkhangai-mn62"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.408",
+    "lon": "101.943"
+  },
+  "metadata": {},
+  "source": {}
+}

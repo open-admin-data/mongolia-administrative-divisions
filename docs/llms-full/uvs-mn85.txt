@@ -1,0 +1,104 @@
+# Uvs — Mongolia Administrative Divisions
+
+> 19 soums
+> Code: MN85
+> Coordinates: 49.652, 92.832
+> Last updated: 2026-06-17. License: CC-BY-4.0.
+
+## Soums
+
+### Баруунтуруун (Baruunturuun)
+
+Code: MN8504, Coordinates: 49.795, 94.869
+
+
+### Бөхмөрөн (Bo&#39;xmoron)
+
+Code: MN8507, Coordinates: 49.813, 90.758
+
+
+### Цагаанхайрхан (Cagaanxairxan)
+
+Code: MN8555, Coordinates: 49.176, 94.16
+
+
+### Давст (Davst)
+
+Code: MN8510, Coordinates: 50.438, 92.638
+
+
+### Малчин (Malchin)
+
+Code: MN8522, Coordinates: 49.744, 93.284
+
+
+### Наранбулаг (Naranbulag)
+
+Code: MN8525, Coordinates: 49.45, 92.403
+
+
+### Өлгий (O&#39;lgii)
+
+Code: MN8528, Coordinates: 48.987, 92.146
+
+
+### Өмнөгөвь (O&#39;mnogovi)
+
+Code: MN8531, Coordinates: 49.1, 91.58
+
+
+### Өндөрхангай (O&#39;ndorxangai)
+
+Code: MN8534, Coordinates: 49.154, 94.836
+
+
+### Сагил (Sagil)
+
+Code: MN8537, Coordinates: 50.315, 91.332
+
+
+### Тариалан (Tarialan)
+
+Code: MN8540, Coordinates: 49.747, 91.838
+
+
+### Тэс (Tes)
+
+Code: MN8546, Coordinates: 50.387, 93.758
+
+
+### Түргэн (Tu&#39;rgen)
+
+Code: MN8543, Coordinates: 50.028, 91.513
+
+
+### Улаангом (Ulaangom)
+
+Code: MN8501, Coordinates: 50.307, 92.145
+
+
+### Ховд (Xovd)
+
+Code: MN8549, Coordinates: 49.365, 91.05
+
+
+### Хяргас (Xyargas)
+
+Code: MN8552, Coordinates: 49.509, 93.846
+
+
+### Завхан (Zavxan)
+
+Code: MN8513, Coordinates: 48.872, 93.196
+
+
+### Зүүнговь (Zu&#39;ungovi)
+
+Code: MN8516, Coordinates: 50.114, 93.944
+
+
+### Зүүнхангай (Zu&#39;unxangai)
+
+Code: MN8519, Coordinates: 49.26, 95.4
+
+

@@ -1,0 +1,45 @@
+{
+  "id": "MN2122",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Матад",
+    "en": "Matad",
+    "slug": "matad-mn2122"
+  },
+  "code": {
+    "id": "MN2122",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN21",
+    "level": 1,
+    "name": {
+      "local": "Дорнод",
+      "en": "Dornod",
+      "slug": "dornod-mn21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN21",
+      "level": 1,
+      "name": {
+        "local": "Дорнод",
+        "en": "Dornod",
+        "slug": "dornod-mn21"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.107",
+    "lon": "115.704"
+  },
+  "metadata": {},
+  "source": {}
+}

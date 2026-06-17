@@ -1,0 +1,84 @@
+# Dundgovi — Mongolia Administrative Divisions
+
+> 15 soums
+> Code: MN48
+> Coordinates: 45.481, 106.079
+> Last updated: 2026-06-17. License: CC-BY-4.0.
+
+## Soums
+
+### Адаацаг (Adaacag)
+
+Code: MN4804, Coordinates: 46.311, 105.691
+
+
+### Баянжаргалан (Bayanjargalan)
+
+Code: MN4807, Coordinates: 45.775, 108.111
+
+
+### Цагаандэлгэр (Cagaandelger)
+
+Code: MN4840, Coordinates: 46.401, 107.693
+
+
+### Дэлгэрцогт (Delgercogt)
+
+Code: MN4819, Coordinates: 46.256, 106.245
+
+
+### Дэлгэрхангай (Delgerxangai)
+
+Code: MN4816, Coordinates: 45.142, 104.666
+
+
+### Дэрэн (Deren)
+
+Code: MN4822, Coordinates: 46.204, 106.852
+
+
+### Эрдэнэдалай (Erdenedalai)
+
+Code: MN4843, Coordinates: 46.012, 104.807
+
+
+### Говь-Угтаал (Govi-Ugtaal)
+
+Code: MN4810, Coordinates: 45.998, 107.473
+
+
+### Гурвансайхан (Gurvansaixan)
+
+Code: MN4813, Coordinates: 45.564, 107.14
+
+
+### Луус (Luus)
+
+Code: MN4825, Coordinates: 45.605, 105.766
+
+
+### Өлзийт (O&#39;lziit)
+
+Code: MN4828, Coordinates: 44.792, 106.881
+
+
+### Өндөршил (O&#39;ndorshil)
+
+Code: MN4831, Coordinates: 45.26, 108.126
+
+
+### Сайнцагаан (Saintsagaan)
+
+Code: MN4801, Coordinates: 45.767, 106.41
+
+
+### Сайхан-Овоо (Saixan-Ovoo)
+
+Code: MN4834, Coordinates: 45.568, 104.103
+
+
+### Хулд (Xuld)
+
+Code: MN4837, Coordinates: 45.186, 105.611
+
+

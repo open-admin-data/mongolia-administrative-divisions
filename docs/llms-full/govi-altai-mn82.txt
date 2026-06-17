@@ -1,0 +1,99 @@
+# Govi-Altai — Mongolia Administrative Divisions
+
+> 18 soums
+> Code: MN82
+> Coordinates: 45.264, 95.792
+> Last updated: 2026-06-17. License: CC-BY-4.0.
+
+## Soums
+
+### Алтай (Altai)
+
+Code: MN8204, Coordinates: 44.111, 95.82
+
+
+### Баян-Уул (Bayan-Uul)
+
+Code: MN8207, Coordinates: 47.162, 95.106
+
+
+### Бигэр (Biger)
+
+Code: MN8210, Coordinates: 45.718, 97.163
+
+
+### Бугат (Bugat)
+
+Code: MN8213, Coordinates: 45.147, 94.12
+
+
+### Цээл (Ceel)
+
+Code: MN8243, Coordinates: 45.402, 95.592
+
+
+### Чандмань (Chandmani)
+
+Code: MN8246, Coordinates: 45.42, 97.998
+
+
+### Цогт (Cogt)
+
+Code: MN8240, Coordinates: 44.175, 96.611
+
+
+### Дарив (Darvi)
+
+Code: MN8216, Coordinates: 46.493, 94.252
+
+
+### Дэлгэр (Delger)
+
+Code: MN8219, Coordinates: 46.233, 97.333
+
+
+### Эрдэнэ (Erdene)
+
+Code: MN8252, Coordinates: 44.036, 97.451
+
+
+### Жаргалан (Jargalan)
+
+Code: MN8222, Coordinates: 47.064, 95.925
+
+
+### Шарга (Sharga)
+
+Code: MN8249, Coordinates: 46.487, 95.308
+
+
+### Тайшир (Taishir)
+
+Code: MN8225, Coordinates: 46.584, 96.469
+
+
+### Төгрөг (To&#39;grog)
+
+Code: MN8231, Coordinates: 45.722, 94.856
+
+
+### Тонхил (Tonkhil)
+
+Code: MN8228, Coordinates: 45.792, 93.682
+
+
+### Халиун (Xaliun)
+
+Code: MN8234, Coordinates: 46.014, 95.962
+
+
+### Хөхморьт (Xo&#39;xmorit)
+
+Code: MN8237, Coordinates: 47.38, 94.47
+
+
+### Есөнбулаг (Yeso&#39;nbulag)
+
+Code: MN8201, Coordinates: 46.21, 96.003
+
+

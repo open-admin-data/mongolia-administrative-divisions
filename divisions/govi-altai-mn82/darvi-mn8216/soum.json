@@ -1,0 +1,45 @@
+{
+  "id": "MN8216",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Дарив",
+    "en": "Darvi",
+    "slug": "darvi-mn8216"
+  },
+  "code": {
+    "id": "MN8216",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN82",
+    "level": 1,
+    "name": {
+      "local": "Говь-Алтай",
+      "en": "Govi-Altai",
+      "slug": "govi-altai-mn82"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN82",
+      "level": 1,
+      "name": {
+        "local": "Говь-Алтай",
+        "en": "Govi-Altai",
+        "slug": "govi-altai-mn82"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.493",
+    "lon": "94.252"
+  },
+  "metadata": {},
+  "source": {}
+}

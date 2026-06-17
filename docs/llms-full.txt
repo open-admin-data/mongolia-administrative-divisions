@@ -1,0 +1,55 @@
+# Mongolia Administrative Divisions — Full Reference
+
+> Last updated: 2026-06-17. License: CC-BY-4.0.
+
+## Per-Aimag Data Files
+
+- [Darkhan-Uul](https://github.com/open-admin-data/mongolia-administrative-divisions/blob/main/docs/llms-full/darkhan-uul-mn45.txt) — 4 soums
+- [Dornogovi](https://github.com/open-admin-data/mongolia-administrative-divisions/blob/main/docs/llms-full/dornogovi-mn44.txt) — 14 soums
+- [Dundgovi](https://github.com/open-admin-data/mongolia-administrative-divisions/blob/main/docs/llms-full/dundgovi-mn48.txt) — 15 soums
+- [Govisumber](https://github.com/open-admin-data/mongolia-administrative-divisions/blob/main/docs/llms-full/govisumber-mn42.txt) — 3 soums
+- [Omnogovi](https://github.com/open-admin-data/mongolia-administrative-divisions/blob/main/docs/llms-full/omnogovi-mn46.txt) — 15 soums
+- [Selenge](https://github.com/open-admin-data/mongolia-administrative-divisions/blob/main/docs/llms-full/selenge-mn43.txt) — 17 soums
+- [To&#39;v](https://github.com/open-admin-data/mongolia-administrative-divisions/blob/main/docs/llms-full/tov-mn41.txt) — 27 soums
+- [Dornod](https://github.com/open-admin-data/mongolia-administrative-divisions/blob/main/docs/llms-full/dornod-mn21.txt) — 14 soums
+- [Hentii](https://github.com/open-admin-data/mongolia-administrative-divisions/blob/main/docs/llms-full/hentii-mn23.txt) — 18 soums
+- [Sukhbaatar](https://github.com/open-admin-data/mongolia-administrative-divisions/blob/main/docs/llms-full/sukhbaatar-mn22.txt) — 13 soums
+- [Ulaanbaatar](https://github.com/open-admin-data/mongolia-administrative-divisions/blob/main/docs/llms-full/ulaanbaatar-mn11.txt) — 9 soums
+- [Arxangai](https://github.com/open-admin-data/mongolia-administrative-divisions/blob/main/docs/llms-full/arxangai-mn65.txt) — 19 soums
+- [Bayankhongor](https://github.com/open-admin-data/mongolia-administrative-divisions/blob/main/docs/llms-full/bayankhongor-mn64.txt) — 20 soums
+- [Bulgan](https://github.com/open-admin-data/mongolia-administrative-divisions/blob/main/docs/llms-full/bulgan-mn63.txt) — 16 soums
+- [Khovsgol](https://github.com/open-admin-data/mongolia-administrative-divisions/blob/main/docs/llms-full/khovsgol-mn67.txt) — 23 soums
+- [Orkhon](https://github.com/open-admin-data/mongolia-administrative-divisions/blob/main/docs/llms-full/orkhon-mn61.txt) — 2 soums
+- [Ovorkhangai](https://github.com/open-admin-data/mongolia-administrative-divisions/blob/main/docs/llms-full/ovorkhangai-mn62.txt) — 19 soums
+- [Bayan-Olgii](https://github.com/open-admin-data/mongolia-administrative-divisions/blob/main/docs/llms-full/bayan-olgii-mn83.txt) — 13 soums
+- [Govi-Altai](https://github.com/open-admin-data/mongolia-administrative-divisions/blob/main/docs/llms-full/govi-altai-mn82.txt) — 18 soums
+- [Khovd](https://github.com/open-admin-data/mongolia-administrative-divisions/blob/main/docs/llms-full/khovd-mn84.txt) — 17 soums
+- [Uvs](https://github.com/open-admin-data/mongolia-administrative-divisions/blob/main/docs/llms-full/uvs-mn85.txt) — 19 soums
+- [Zavkhan](https://github.com/open-admin-data/mongolia-administrative-divisions/blob/main/docs/llms-full/zavkhan-mn81.txt) — 24 soums
+
+## Summary
+
+| Aimag | Soums | 
+|---|---|
+| Darkhan-Uul | 4 | 
+| Dornogovi | 14 | 
+| Dundgovi | 15 | 
+| Govisumber | 3 | 
+| Omnogovi | 15 | 
+| Selenge | 17 | 
+| To&#39;v | 27 | 
+| Dornod | 14 | 
+| Hentii | 18 | 
+| Sukhbaatar | 13 | 
+| Ulaanbaatar | 9 | 
+| Arxangai | 19 | 
+| Bayankhongor | 20 | 
+| Bulgan | 16 | 
+| Khovsgol | 23 | 
+| Orkhon | 2 | 
+| Ovorkhangai | 19 | 
+| Bayan-Olgii | 13 | 
+| Govi-Altai | 18 | 
+| Khovd | 17 | 
+| Uvs | 19 | 
+| Zavkhan | 24 | 

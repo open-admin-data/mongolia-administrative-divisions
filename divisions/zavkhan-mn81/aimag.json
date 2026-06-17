@@ -1,0 +1,33 @@
+{
+  "id": "MN81",
+  "level": 1,
+  "level_name": {
+    "local": "Аймаг",
+    "en": "Aimag"
+  },
+  "name": {
+    "local": "Завхан",
+    "en": "Zavkhan",
+    "slug": "zavkhan-mn81"
+  },
+  "code": {
+    "id": "MN81",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "soum": 24
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.305",
+    "lon": "96.239"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mn/aimags/zavkhan-mn81/",
+    "api": "https://openadmindata.org/api/mn/"
+  }
+}

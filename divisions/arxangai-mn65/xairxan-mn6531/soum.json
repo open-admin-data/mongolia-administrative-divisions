@@ -1,0 +1,45 @@
+{
+  "id": "MN6531",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Хайрхан",
+    "en": "Xairxan",
+    "slug": "xairxan-mn6531"
+  },
+  "code": {
+    "id": "MN6531",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN65",
+    "level": 1,
+    "name": {
+      "local": "Архангай",
+      "en": "Arxangai",
+      "slug": "arxangai-mn65"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN65",
+      "level": 1,
+      "name": {
+        "local": "Архангай",
+        "en": "Arxangai",
+        "slug": "arxangai-mn65"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.55",
+    "lon": "101.932"
+  },
+  "metadata": {},
+  "source": {}
+}

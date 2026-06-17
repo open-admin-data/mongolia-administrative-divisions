@@ -1,0 +1,45 @@
+{
+  "id": "MN4104",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Алтанбулаг",
+    "en": "Altanbulag",
+    "slug": "altanbulag-mn4104"
+  },
+  "code": {
+    "id": "MN4104",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN41",
+    "level": 1,
+    "name": {
+      "local": "Төв",
+      "en": "To'v",
+      "slug": "tov-mn41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN41",
+      "level": 1,
+      "name": {
+        "local": "Төв",
+        "en": "To'v",
+        "slug": "tov-mn41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.464",
+    "lon": "106.061"
+  },
+  "metadata": {},
+  "source": {}
+}

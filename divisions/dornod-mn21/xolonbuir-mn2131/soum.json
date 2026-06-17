@@ -1,0 +1,45 @@
+{
+  "id": "MN2131",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Хөлөнбуйр",
+    "en": "Xo'lonbuir",
+    "slug": "xolonbuir-mn2131"
+  },
+  "code": {
+    "id": "MN2131",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN21",
+    "level": 1,
+    "name": {
+      "local": "Дорнод",
+      "en": "Dornod",
+      "slug": "dornod-mn21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN21",
+      "level": 1,
+      "name": {
+        "local": "Дорнод",
+        "en": "Dornod",
+        "slug": "dornod-mn21"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.93",
+    "lon": "113.032"
+  },
+  "metadata": {},
+  "source": {}
+}

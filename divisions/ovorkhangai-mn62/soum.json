@@ -1,0 +1,857 @@
+[
+  {
+    "id": "MN6201",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Арвайхээр",
+      "en": "Arvaixeer",
+      "slug": "arvaixeer-mn6201"
+    },
+    "code": {
+      "id": "MN6201",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN62",
+      "level": 1,
+      "name": {
+        "local": "Өвөрхангай",
+        "en": "Ovorkhangai",
+        "slug": "ovorkhangai-mn62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN62",
+        "level": 1,
+        "name": {
+          "local": "Өвөрхангай",
+          "en": "Ovorkhangai",
+          "slug": "ovorkhangai-mn62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.251",
+      "lon": "102.792"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6204",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баруунбаян-Улаан",
+      "en": "Baruunbayan-Ulaan",
+      "slug": "baruunbayan-ulaan-mn6204"
+    },
+    "code": {
+      "id": "MN6204",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN62",
+      "level": 1,
+      "name": {
+        "local": "Өвөрхангай",
+        "en": "Ovorkhangai",
+        "slug": "ovorkhangai-mn62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN62",
+        "level": 1,
+        "name": {
+          "local": "Өвөрхангай",
+          "en": "Ovorkhangai",
+          "slug": "ovorkhangai-mn62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.207",
+      "lon": "101.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6207",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Бат-Өлзий",
+      "en": "Bat-O'lzii",
+      "slug": "bat-olzii-mn6207"
+    },
+    "code": {
+      "id": "MN6207",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN62",
+      "level": 1,
+      "name": {
+        "local": "Өвөрхангай",
+        "en": "Ovorkhangai",
+        "slug": "ovorkhangai-mn62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN62",
+        "level": 1,
+        "name": {
+          "local": "Өвөрхангай",
+          "en": "Ovorkhangai",
+          "slug": "ovorkhangai-mn62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.778",
+      "lon": "101.884"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6213",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баян-Өндөр",
+      "en": "Bayan-O'ndor",
+      "slug": "bayan-ondor-mn6213"
+    },
+    "code": {
+      "id": "MN6213",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN62",
+      "level": 1,
+      "name": {
+        "local": "Өвөрхангай",
+        "en": "Ovorkhangai",
+        "slug": "ovorkhangai-mn62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN62",
+        "level": 1,
+        "name": {
+          "local": "Өвөрхангай",
+          "en": "Ovorkhangai",
+          "slug": "ovorkhangai-mn62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.517",
+      "lon": "104.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6210",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баянгол",
+      "en": "Bayangol",
+      "slug": "bayangol-mn6210"
+    },
+    "code": {
+      "id": "MN6210",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN62",
+      "level": 1,
+      "name": {
+        "local": "Өвөрхангай",
+        "en": "Ovorkhangai",
+        "slug": "ovorkhangai-mn62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN62",
+        "level": 1,
+        "name": {
+          "local": "Өвөрхангай",
+          "en": "Ovorkhangai",
+          "slug": "ovorkhangai-mn62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.756",
+      "lon": "103.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6216",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Богд",
+      "en": "Bogd",
+      "slug": "bogd-mn6216"
+    },
+    "code": {
+      "id": "MN6216",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN62",
+      "level": 1,
+      "name": {
+        "local": "Өвөрхангай",
+        "en": "Ovorkhangai",
+        "slug": "ovorkhangai-mn62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN62",
+        "level": 1,
+        "name": {
+          "local": "Өвөрхангай",
+          "en": "Ovorkhangai",
+          "slug": "ovorkhangai-mn62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.532",
+      "lon": "102.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6219",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Бүрд",
+      "en": "Bu'rd",
+      "slug": "burd-mn6219"
+    },
+    "code": {
+      "id": "MN6219",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN62",
+      "level": 1,
+      "name": {
+        "local": "Өвөрхангай",
+        "en": "Ovorkhangai",
+        "slug": "ovorkhangai-mn62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN62",
+        "level": 1,
+        "name": {
+          "local": "Өвөрхангай",
+          "en": "Ovorkhangai",
+          "slug": "ovorkhangai-mn62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.08",
+      "lon": "103.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6222",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Гучин-Ус",
+      "en": "Guchin-Us",
+      "slug": "guchin-us-mn6222"
+    },
+    "code": {
+      "id": "MN6222",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN62",
+      "level": 1,
+      "name": {
+        "local": "Өвөрхангай",
+        "en": "Ovorkhangai",
+        "slug": "ovorkhangai-mn62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN62",
+        "level": 1,
+        "name": {
+          "local": "Өвөрхангай",
+          "en": "Ovorkhangai",
+          "slug": "ovorkhangai-mn62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.361",
+      "lon": "102.279"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6231",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Нарийнтээл",
+      "en": "Nariinteel",
+      "slug": "nariinteel-mn6231"
+    },
+    "code": {
+      "id": "MN6231",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN62",
+      "level": 1,
+      "name": {
+        "local": "Өвөрхангай",
+        "en": "Ovorkhangai",
+        "slug": "ovorkhangai-mn62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN62",
+        "level": 1,
+        "name": {
+          "local": "Өвөрхангай",
+          "en": "Ovorkhangai",
+          "slug": "ovorkhangai-mn62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.872",
+      "lon": "101.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6234",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Өлзийт",
+      "en": "O'lziit",
+      "slug": "olziit-mn6234"
+    },
+    "code": {
+      "id": "MN6234",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN62",
+      "level": 1,
+      "name": {
+        "local": "Өвөрхангай",
+        "en": "Ovorkhangai",
+        "slug": "ovorkhangai-mn62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN62",
+        "level": 1,
+        "name": {
+          "local": "Өвөрхангай",
+          "en": "Ovorkhangai",
+          "slug": "ovorkhangai-mn62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.499",
+      "lon": "103.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6237",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Сант",
+      "en": "Sant",
+      "slug": "sant-mn6237"
+    },
+    "code": {
+      "id": "MN6237",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN62",
+      "level": 1,
+      "name": {
+        "local": "Өвөрхангай",
+        "en": "Ovorkhangai",
+        "slug": "ovorkhangai-mn62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN62",
+        "level": 1,
+        "name": {
+          "local": "Өвөрхангай",
+          "en": "Ovorkhangai",
+          "slug": "ovorkhangai-mn62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.976",
+      "lon": "103.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6240",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Тарагт",
+      "en": "Taragt",
+      "slug": "taragt-mn6240"
+    },
+    "code": {
+      "id": "MN6240",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN62",
+      "level": 1,
+      "name": {
+        "local": "Өвөрхангай",
+        "en": "Ovorkhangai",
+        "slug": "ovorkhangai-mn62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN62",
+        "level": 1,
+        "name": {
+          "local": "Өвөрхангай",
+          "en": "Ovorkhangai",
+          "slug": "ovorkhangai-mn62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.089",
+      "lon": "102.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6243",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Төгрөг",
+      "en": "To'grog",
+      "slug": "togrog-mn6243"
+    },
+    "code": {
+      "id": "MN6243",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN62",
+      "level": 1,
+      "name": {
+        "local": "Өвөрхангай",
+        "en": "Ovorkhangai",
+        "slug": "ovorkhangai-mn62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN62",
+        "level": 1,
+        "name": {
+          "local": "Өвөрхангай",
+          "en": "Ovorkhangai",
+          "slug": "ovorkhangai-mn62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.299",
+      "lon": "103.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6246",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Уянга",
+      "en": "Uyanga",
+      "slug": "uyanga-mn6246"
+    },
+    "code": {
+      "id": "MN6246",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN62",
+      "level": 1,
+      "name": {
+        "local": "Өвөрхангай",
+        "en": "Ovorkhangai",
+        "slug": "ovorkhangai-mn62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN62",
+        "level": 1,
+        "name": {
+          "local": "Өвөрхангай",
+          "en": "Ovorkhangai",
+          "slug": "ovorkhangai-mn62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.408",
+      "lon": "101.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6249",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Хайрхандулаан",
+      "en": "Xairxandulaan",
+      "slug": "xairxandulaan-mn6249"
+    },
+    "code": {
+      "id": "MN6249",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN62",
+      "level": 1,
+      "name": {
+        "local": "Өвөрхангай",
+        "en": "Ovorkhangai",
+        "slug": "ovorkhangai-mn62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN62",
+        "level": 1,
+        "name": {
+          "local": "Өвөрхангай",
+          "en": "Ovorkhangai",
+          "slug": "ovorkhangai-mn62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.845",
+      "lon": "102.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6252",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Хархорин",
+      "en": "Xarxorin",
+      "slug": "xarxorin-mn6252"
+    },
+    "code": {
+      "id": "MN6252",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN62",
+      "level": 1,
+      "name": {
+        "local": "Өвөрхангай",
+        "en": "Ovorkhangai",
+        "slug": "ovorkhangai-mn62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN62",
+        "level": 1,
+        "name": {
+          "local": "Өвөрхангай",
+          "en": "Ovorkhangai",
+          "slug": "ovorkhangai-mn62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.16",
+      "lon": "103.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6255",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Хужирт",
+      "en": "Xujirt",
+      "slug": "xujirt-mn6255"
+    },
+    "code": {
+      "id": "MN6255",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN62",
+      "level": 1,
+      "name": {
+        "local": "Өвөрхангай",
+        "en": "Ovorkhangai",
+        "slug": "ovorkhangai-mn62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN62",
+        "level": 1,
+        "name": {
+          "local": "Өвөрхангай",
+          "en": "Ovorkhangai",
+          "slug": "ovorkhangai-mn62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.907",
+      "lon": "102.708"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6225",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Есөн зүйл",
+      "en": "Yeso'nzu'il",
+      "slug": "yesonzuil-mn6225"
+    },
+    "code": {
+      "id": "MN6225",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN62",
+      "level": 1,
+      "name": {
+        "local": "Өвөрхангай",
+        "en": "Ovorkhangai",
+        "slug": "ovorkhangai-mn62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN62",
+        "level": 1,
+        "name": {
+          "local": "Өвөрхангай",
+          "en": "Ovorkhangai",
+          "slug": "ovorkhangai-mn62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.62",
+      "lon": "103.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6228",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Зүүнбаян-Улаан",
+      "en": "Zu'unbayan-Ulaan",
+      "slug": "zuunbayan-ulaan-mn6228"
+    },
+    "code": {
+      "id": "MN6228",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN62",
+      "level": 1,
+      "name": {
+        "local": "Өвөрхангай",
+        "en": "Ovorkhangai",
+        "slug": "ovorkhangai-mn62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN62",
+        "level": 1,
+        "name": {
+          "local": "Өвөрхангай",
+          "en": "Ovorkhangai",
+          "slug": "ovorkhangai-mn62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.43",
+      "lon": "103.065"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

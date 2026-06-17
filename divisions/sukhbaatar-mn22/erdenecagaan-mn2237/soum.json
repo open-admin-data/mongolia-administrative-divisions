@@ -1,0 +1,45 @@
+{
+  "id": "MN2237",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Эрдэнэцагаан",
+    "en": "Erdenecagaan",
+    "slug": "erdenecagaan-mn2237"
+  },
+  "code": {
+    "id": "MN2237",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN22",
+    "level": 1,
+    "name": {
+      "local": "Сүхбаатар",
+      "en": "Sukhbaatar",
+      "slug": "sukhbaatar-mn22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN22",
+      "level": 1,
+      "name": {
+        "local": "Сүхбаатар",
+        "en": "Sukhbaatar",
+        "slug": "sukhbaatar-mn22"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.002",
+    "lon": "115.388"
+  },
+  "metadata": {},
+  "source": {}
+}

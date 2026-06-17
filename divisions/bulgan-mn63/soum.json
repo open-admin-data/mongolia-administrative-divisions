@@ -1,0 +1,722 @@
+[
+  {
+    "id": "MN6304",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баян-Агт",
+      "en": "Bayan agt",
+      "slug": "bayan-agt-mn6304"
+    },
+    "code": {
+      "id": "MN6304",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN63",
+      "level": 1,
+      "name": {
+        "local": "Булган",
+        "en": "Bulgan",
+        "slug": "bulgan-mn63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN63",
+        "level": 1,
+        "name": {
+          "local": "Булган",
+          "en": "Bulgan",
+          "slug": "bulgan-mn63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.122",
+      "lon": "102.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6307",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баяннуур",
+      "en": "Bayannuur",
+      "slug": "bayannuur-mn6307"
+    },
+    "code": {
+      "id": "MN6307",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN63",
+      "level": 1,
+      "name": {
+        "local": "Булган",
+        "en": "Bulgan",
+        "slug": "bulgan-mn63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN63",
+        "level": 1,
+        "name": {
+          "local": "Булган",
+          "en": "Bulgan",
+          "slug": "bulgan-mn63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.855",
+      "lon": "104.498"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6313",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Бүрэгхангай",
+      "en": "Bu'regxangai",
+      "slug": "buregxangai-mn6313"
+    },
+    "code": {
+      "id": "MN6313",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN63",
+      "level": 1,
+      "name": {
+        "local": "Булган",
+        "en": "Bulgan",
+        "slug": "bulgan-mn63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN63",
+        "level": 1,
+        "name": {
+          "local": "Булган",
+          "en": "Bulgan",
+          "slug": "bulgan-mn63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.34",
+      "lon": "104.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6310",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Бугат",
+      "en": "Bugat",
+      "slug": "bugat-mn6310"
+    },
+    "code": {
+      "id": "MN6310",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN63",
+      "level": 1,
+      "name": {
+        "local": "Булган",
+        "en": "Bulgan",
+        "slug": "bulgan-mn63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN63",
+        "level": 1,
+        "name": {
+          "local": "Булган",
+          "en": "Bulgan",
+          "slug": "bulgan-mn63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.105",
+      "lon": "103.512"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6301",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Булган",
+      "en": "Bulgan",
+      "slug": "bulgan-mn6301"
+    },
+    "code": {
+      "id": "MN6301",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN63",
+      "level": 1,
+      "name": {
+        "local": "Булган",
+        "en": "Bulgan",
+        "slug": "bulgan-mn63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN63",
+        "level": 1,
+        "name": {
+          "local": "Булган",
+          "en": "Bulgan",
+          "slug": "bulgan-mn63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.802",
+      "lon": "103.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6319",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Дашинчилэн",
+      "en": "Dashinchilen",
+      "slug": "dashinchilen-mn6319"
+    },
+    "code": {
+      "id": "MN6319",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN63",
+      "level": 1,
+      "name": {
+        "local": "Булган",
+        "en": "Bulgan",
+        "slug": "bulgan-mn63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN63",
+        "level": 1,
+        "name": {
+          "local": "Булган",
+          "en": "Bulgan",
+          "slug": "bulgan-mn63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.859",
+      "lon": "104.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6316",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Гурван булаг",
+      "en": "Gurvanbulag",
+      "slug": "gurvanbulag-mn6316"
+    },
+    "code": {
+      "id": "MN6316",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN63",
+      "level": 1,
+      "name": {
+        "local": "Булган",
+        "en": "Bulgan",
+        "slug": "bulgan-mn63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN63",
+        "level": 1,
+        "name": {
+          "local": "Булган",
+          "en": "Bulgan",
+          "slug": "bulgan-mn63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.747",
+      "lon": "103.409"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6322",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Могод",
+      "en": "Mogod",
+      "slug": "mogod-mn6322"
+    },
+    "code": {
+      "id": "MN6322",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN63",
+      "level": 1,
+      "name": {
+        "local": "Булган",
+        "en": "Bulgan",
+        "slug": "bulgan-mn63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN63",
+        "level": 1,
+        "name": {
+          "local": "Булган",
+          "en": "Bulgan",
+          "slug": "bulgan-mn63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.25",
+      "lon": "102.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6325",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Орхон",
+      "en": "Orxon",
+      "slug": "orxon-mn6325"
+    },
+    "code": {
+      "id": "MN6325",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN63",
+      "level": 1,
+      "name": {
+        "local": "Булган",
+        "en": "Bulgan",
+        "slug": "bulgan-mn63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN63",
+        "level": 1,
+        "name": {
+          "local": "Булган",
+          "en": "Bulgan",
+          "slug": "bulgan-mn63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.721",
+      "lon": "103.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6328",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Рашаант",
+      "en": "Rashaant",
+      "slug": "rashaant-mn6328"
+    },
+    "code": {
+      "id": "MN6328",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN63",
+      "level": 1,
+      "name": {
+        "local": "Булган",
+        "en": "Bulgan",
+        "slug": "bulgan-mn63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN63",
+        "level": 1,
+        "name": {
+          "local": "Булган",
+          "en": "Bulgan",
+          "slug": "bulgan-mn63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.422",
+      "lon": "103.887"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6331",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Сайхан",
+      "en": "Saixan",
+      "slug": "saixan-mn6331"
+    },
+    "code": {
+      "id": "MN6331",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN63",
+      "level": 1,
+      "name": {
+        "local": "Булган",
+        "en": "Bulgan",
+        "slug": "bulgan-mn63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN63",
+        "level": 1,
+        "name": {
+          "local": "Булган",
+          "en": "Bulgan",
+          "slug": "bulgan-mn63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.596",
+      "lon": "102.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6334",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Сэлэнгэ",
+      "en": "Selenge",
+      "slug": "selenge-mn6334"
+    },
+    "code": {
+      "id": "MN6334",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN63",
+      "level": 1,
+      "name": {
+        "local": "Булган",
+        "en": "Bulgan",
+        "slug": "bulgan-mn63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN63",
+        "level": 1,
+        "name": {
+          "local": "Булган",
+          "en": "Bulgan",
+          "slug": "bulgan-mn63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.717",
+      "lon": "104.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6337",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Тэшиг",
+      "en": "Teshig",
+      "slug": "teshig-mn6337"
+    },
+    "code": {
+      "id": "MN6337",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN63",
+      "level": 1,
+      "name": {
+        "local": "Булган",
+        "en": "Bulgan",
+        "slug": "bulgan-mn63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN63",
+        "level": 1,
+        "name": {
+          "local": "Булган",
+          "en": "Bulgan",
+          "slug": "bulgan-mn63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.048",
+      "lon": "103.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6340",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Хангал",
+      "en": "Xangal",
+      "slug": "xangal-mn6340"
+    },
+    "code": {
+      "id": "MN6340",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN63",
+      "level": 1,
+      "name": {
+        "local": "Булган",
+        "en": "Bulgan",
+        "slug": "bulgan-mn63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN63",
+        "level": 1,
+        "name": {
+          "local": "Булган",
+          "en": "Bulgan",
+          "slug": "bulgan-mn63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.398",
+      "lon": "104.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6343",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Хишиг-өндөр",
+      "en": "Xishig-O'ndor",
+      "slug": "xishig-ondor-mn6343"
+    },
+    "code": {
+      "id": "MN6343",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN63",
+      "level": 1,
+      "name": {
+        "local": "Булган",
+        "en": "Bulgan",
+        "slug": "bulgan-mn63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN63",
+        "level": 1,
+        "name": {
+          "local": "Булган",
+          "en": "Bulgan",
+          "slug": "bulgan-mn63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.219",
+      "lon": "103.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN6346",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Хутаг-Өндөр",
+      "en": "Xutag-O'ndor",
+      "slug": "xutag-ondor-mn6346"
+    },
+    "code": {
+      "id": "MN6346",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN63",
+      "level": 1,
+      "name": {
+        "local": "Булган",
+        "en": "Bulgan",
+        "slug": "bulgan-mn63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN63",
+        "level": 1,
+        "name": {
+          "local": "Булган",
+          "en": "Bulgan",
+          "slug": "bulgan-mn63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.288",
+      "lon": "102.711"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

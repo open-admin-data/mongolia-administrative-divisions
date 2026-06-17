@@ -1,0 +1,857 @@
+[
+  {
+    "id": "MN8504",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Баруунтуруун",
+      "en": "Baruunturuun",
+      "slug": "baruunturuun-mn8504"
+    },
+    "code": {
+      "id": "MN8504",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN85",
+      "level": 1,
+      "name": {
+        "local": "Увс",
+        "en": "Uvs",
+        "slug": "uvs-mn85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN85",
+        "level": 1,
+        "name": {
+          "local": "Увс",
+          "en": "Uvs",
+          "slug": "uvs-mn85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.795",
+      "lon": "94.869"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8507",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Бөхмөрөн",
+      "en": "Bo'xmoron",
+      "slug": "boxmoron-mn8507"
+    },
+    "code": {
+      "id": "MN8507",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN85",
+      "level": 1,
+      "name": {
+        "local": "Увс",
+        "en": "Uvs",
+        "slug": "uvs-mn85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN85",
+        "level": 1,
+        "name": {
+          "local": "Увс",
+          "en": "Uvs",
+          "slug": "uvs-mn85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.813",
+      "lon": "90.758"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8555",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Цагаанхайрхан",
+      "en": "Cagaanxairxan",
+      "slug": "cagaanxairxan-mn8555"
+    },
+    "code": {
+      "id": "MN8555",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN85",
+      "level": 1,
+      "name": {
+        "local": "Увс",
+        "en": "Uvs",
+        "slug": "uvs-mn85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN85",
+        "level": 1,
+        "name": {
+          "local": "Увс",
+          "en": "Uvs",
+          "slug": "uvs-mn85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.176",
+      "lon": "94.16"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8510",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Давст",
+      "en": "Davst",
+      "slug": "davst-mn8510"
+    },
+    "code": {
+      "id": "MN8510",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN85",
+      "level": 1,
+      "name": {
+        "local": "Увс",
+        "en": "Uvs",
+        "slug": "uvs-mn85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN85",
+        "level": 1,
+        "name": {
+          "local": "Увс",
+          "en": "Uvs",
+          "slug": "uvs-mn85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.438",
+      "lon": "92.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8522",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Малчин",
+      "en": "Malchin",
+      "slug": "malchin-mn8522"
+    },
+    "code": {
+      "id": "MN8522",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN85",
+      "level": 1,
+      "name": {
+        "local": "Увс",
+        "en": "Uvs",
+        "slug": "uvs-mn85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN85",
+        "level": 1,
+        "name": {
+          "local": "Увс",
+          "en": "Uvs",
+          "slug": "uvs-mn85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.744",
+      "lon": "93.284"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8525",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Наранбулаг",
+      "en": "Naranbulag",
+      "slug": "naranbulag-mn8525"
+    },
+    "code": {
+      "id": "MN8525",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN85",
+      "level": 1,
+      "name": {
+        "local": "Увс",
+        "en": "Uvs",
+        "slug": "uvs-mn85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN85",
+        "level": 1,
+        "name": {
+          "local": "Увс",
+          "en": "Uvs",
+          "slug": "uvs-mn85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.45",
+      "lon": "92.403"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8528",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Өлгий",
+      "en": "O'lgii",
+      "slug": "olgii-mn8528"
+    },
+    "code": {
+      "id": "MN8528",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN85",
+      "level": 1,
+      "name": {
+        "local": "Увс",
+        "en": "Uvs",
+        "slug": "uvs-mn85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN85",
+        "level": 1,
+        "name": {
+          "local": "Увс",
+          "en": "Uvs",
+          "slug": "uvs-mn85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.987",
+      "lon": "92.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8531",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Өмнөгөвь",
+      "en": "O'mnogovi",
+      "slug": "omnogovi-mn8531"
+    },
+    "code": {
+      "id": "MN8531",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN85",
+      "level": 1,
+      "name": {
+        "local": "Увс",
+        "en": "Uvs",
+        "slug": "uvs-mn85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN85",
+        "level": 1,
+        "name": {
+          "local": "Увс",
+          "en": "Uvs",
+          "slug": "uvs-mn85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.1",
+      "lon": "91.58"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8534",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Өндөрхангай",
+      "en": "O'ndorxangai",
+      "slug": "ondorxangai-mn8534"
+    },
+    "code": {
+      "id": "MN8534",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN85",
+      "level": 1,
+      "name": {
+        "local": "Увс",
+        "en": "Uvs",
+        "slug": "uvs-mn85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN85",
+        "level": 1,
+        "name": {
+          "local": "Увс",
+          "en": "Uvs",
+          "slug": "uvs-mn85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.154",
+      "lon": "94.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8537",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Сагил",
+      "en": "Sagil",
+      "slug": "sagil-mn8537"
+    },
+    "code": {
+      "id": "MN8537",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN85",
+      "level": 1,
+      "name": {
+        "local": "Увс",
+        "en": "Uvs",
+        "slug": "uvs-mn85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN85",
+        "level": 1,
+        "name": {
+          "local": "Увс",
+          "en": "Uvs",
+          "slug": "uvs-mn85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.315",
+      "lon": "91.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8540",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Тариалан",
+      "en": "Tarialan",
+      "slug": "tarialan-mn8540"
+    },
+    "code": {
+      "id": "MN8540",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN85",
+      "level": 1,
+      "name": {
+        "local": "Увс",
+        "en": "Uvs",
+        "slug": "uvs-mn85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN85",
+        "level": 1,
+        "name": {
+          "local": "Увс",
+          "en": "Uvs",
+          "slug": "uvs-mn85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.747",
+      "lon": "91.838"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8546",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Тэс",
+      "en": "Tes",
+      "slug": "tes-mn8546"
+    },
+    "code": {
+      "id": "MN8546",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN85",
+      "level": 1,
+      "name": {
+        "local": "Увс",
+        "en": "Uvs",
+        "slug": "uvs-mn85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN85",
+        "level": 1,
+        "name": {
+          "local": "Увс",
+          "en": "Uvs",
+          "slug": "uvs-mn85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.387",
+      "lon": "93.758"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8543",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Түргэн",
+      "en": "Tu'rgen",
+      "slug": "turgen-mn8543"
+    },
+    "code": {
+      "id": "MN8543",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN85",
+      "level": 1,
+      "name": {
+        "local": "Увс",
+        "en": "Uvs",
+        "slug": "uvs-mn85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN85",
+        "level": 1,
+        "name": {
+          "local": "Увс",
+          "en": "Uvs",
+          "slug": "uvs-mn85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.028",
+      "lon": "91.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8501",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Улаангом",
+      "en": "Ulaangom",
+      "slug": "ulaangom-mn8501"
+    },
+    "code": {
+      "id": "MN8501",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN85",
+      "level": 1,
+      "name": {
+        "local": "Увс",
+        "en": "Uvs",
+        "slug": "uvs-mn85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN85",
+        "level": 1,
+        "name": {
+          "local": "Увс",
+          "en": "Uvs",
+          "slug": "uvs-mn85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.307",
+      "lon": "92.145"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8549",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Ховд",
+      "en": "Xovd",
+      "slug": "xovd-mn8549"
+    },
+    "code": {
+      "id": "MN8549",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN85",
+      "level": 1,
+      "name": {
+        "local": "Увс",
+        "en": "Uvs",
+        "slug": "uvs-mn85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN85",
+        "level": 1,
+        "name": {
+          "local": "Увс",
+          "en": "Uvs",
+          "slug": "uvs-mn85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.365",
+      "lon": "91.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8552",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Хяргас",
+      "en": "Xyargas",
+      "slug": "xyargas-mn8552"
+    },
+    "code": {
+      "id": "MN8552",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN85",
+      "level": 1,
+      "name": {
+        "local": "Увс",
+        "en": "Uvs",
+        "slug": "uvs-mn85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN85",
+        "level": 1,
+        "name": {
+          "local": "Увс",
+          "en": "Uvs",
+          "slug": "uvs-mn85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.509",
+      "lon": "93.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8513",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Завхан",
+      "en": "Zavxan",
+      "slug": "zavxan-mn8513"
+    },
+    "code": {
+      "id": "MN8513",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN85",
+      "level": 1,
+      "name": {
+        "local": "Увс",
+        "en": "Uvs",
+        "slug": "uvs-mn85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN85",
+        "level": 1,
+        "name": {
+          "local": "Увс",
+          "en": "Uvs",
+          "slug": "uvs-mn85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.872",
+      "lon": "93.196"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8516",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Зүүнговь",
+      "en": "Zu'ungovi",
+      "slug": "zuungovi-mn8516"
+    },
+    "code": {
+      "id": "MN8516",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN85",
+      "level": 1,
+      "name": {
+        "local": "Увс",
+        "en": "Uvs",
+        "slug": "uvs-mn85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN85",
+        "level": 1,
+        "name": {
+          "local": "Увс",
+          "en": "Uvs",
+          "slug": "uvs-mn85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.114",
+      "lon": "93.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MN8519",
+    "level": 2,
+    "level_name": {
+      "local": "Сум",
+      "en": "Soum"
+    },
+    "name": {
+      "local": "Зүүнхангай",
+      "en": "Zu'unxangai",
+      "slug": "zuunxangai-mn8519"
+    },
+    "code": {
+      "id": "MN8519",
+      "iso": null
+    },
+    "parent": {
+      "id": "MN85",
+      "level": 1,
+      "name": {
+        "local": "Увс",
+        "en": "Uvs",
+        "slug": "uvs-mn85"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MN85",
+        "level": 1,
+        "name": {
+          "local": "Увс",
+          "en": "Uvs",
+          "slug": "uvs-mn85"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.26",
+      "lon": "95.4"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

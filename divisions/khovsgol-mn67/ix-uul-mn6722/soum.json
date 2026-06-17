@@ -1,0 +1,45 @@
+{
+  "id": "MN6722",
+  "level": 2,
+  "level_name": {
+    "local": "Сум",
+    "en": "Soum"
+  },
+  "name": {
+    "local": "Их-Уул",
+    "en": "Ix-Uul",
+    "slug": "ix-uul-mn6722"
+  },
+  "code": {
+    "id": "MN6722",
+    "iso": null
+  },
+  "parent": {
+    "id": "MN67",
+    "level": 1,
+    "name": {
+      "local": "Хөвсгөл",
+      "en": "Khovsgol",
+      "slug": "khovsgol-mn67"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MN67",
+      "level": 1,
+      "name": {
+        "local": "Хөвсгөл",
+        "en": "Khovsgol",
+        "slug": "khovsgol-mn67"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.503",
+    "lon": "101.48"
+  },
+  "metadata": {},
+  "source": {}
+}

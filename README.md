@@ -11,9 +11,10 @@
 | Coordinates | ✅ Included (all levels) |
 | Formats | JSON, NDJSON, CSV |
 | License | CC-BY-4.0 |
-| Last Updated | 2026-06-17 |
+| Last Updated | 2026-08-19 |
 | Website | [openadmindata.org/mn](https://openadmindata.org/mn/) |
 | API | [openadmindata.org/api/mn](https://openadmindata.org/api/mn/) |
+| National Anthem | [🎵 Listen & Download Mongolia National Anthem MP3](https://onlygames.me/national-anthems/mn/) |
 
 ## Browse by Aimag
 
